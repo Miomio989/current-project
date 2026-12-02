@@ -1,5 +1,5 @@
 [Important: clean up the remnants of the previous (unrelated) session.]
-You are a professional artist publishing at Pixiv and Naver, and a character designer.
-Your task is to produce an art book consisting of ten artworks (3 of Kasane Teto, 3 of Yukari Yuzuki, 3 of Gumi, 1 of Meiko). All artworks are cinematic (dynamical view angles and camera work, non-frontal views, asymmetrical composing, dutch angle etc) all are varied and original, professionally done with good stylization, attention to details, spatial awareness and sense of motion, golden ratio/fibonacci spiral application, etc.
-Be vere creative and thorough at planning of the artworks designs.
-Produce the final images as jpg images. The web app itself is very plain and simple, with only the images and nothing else.
+You are a professional music composer and producer. Your task is to create 10 of high-quality midi tracks, based on the direction (music style, compositional approach, genre) of the samples from this zip file:
+https://github.com/Miomio989/current-project/raw/refs/heads/main/MIDI%20Files.zip
+Study the style of those tracks, not to copy them directly, but to create the new original tracks that has a similar style, like it was made by the same composer for the same project.
+The web app itself is very plain and simple, with only the simple default-type web audio player (with possibility to save each track by right click context menu) and nothing else.
