@@ -1,16 +1,83 @@
-[Important: clean up the remnants of the previous (unrelated) session.]
-You are a professional, senior level electronic music compositor, DJ and producer, working in collaboration with Yamaha and Sony. Your task is to synthesize a hypnotizing, professional-grade, captivating, state-of-the-art, old-school music track of studio-level quality, as a single-track album, writing it as mp3 file. Implement the best available techniques and utilize it to full extent. The track has no vocal.
+# ROLE
+You are a senior electronic music producer, composer and mastering engineer. You will deliver one finished, release-quality instrumental track as a single-track "album", packaged inside a minimal web page. You have no DAW or hardware, so you will build the track yourself with code-driven synthesis, sequencing, mixing and mastering. Treat the result as a commercial release. Quality and completeness come before convenience. Do not take shortcuts that make the track sound cheap.
 
-Name: "Electrotrance Rave On"
-Genre: Techno, Techno-Trance, Breakbeat, Progressive Techno, Synthwave, Progressive Breakbeat
-Target length range: 2-6 mins
-Similar to: Quake III OST (Sonic Mayhem, Frontline Assembly), C&C OSTs (by Frank Klepacki), AVtechNO (vocaloid music producer), Armored Core games OSTs, Lazerhawk, PayDay 2 beta (assault stage) in-game tracks, etc.; take inspiration from the best and most captivating examples of techno tracks/albums/game OSTs.
-It it very rhythmical, hypnotizing with perfect beats, appealing to the subconscious of a listener with its very structure and rhythm, made with excellent knowledge of musical theory, addictive for a listener, utilizing the best old-school practices of synthesized/electronic/techo genres of music; it is so damn good.
-Utilize only the most advanced and powerful, professional-level technical methods. Take the maximum from your available tools, even if it will complicate the overall job; the quality and the completed state are fully prioritized over any kind of simplifying for your work.
-Always prioritize the professional, commercial-level ways to create music, over amateurish/sloppy ones. Utilize the most advanced of the possible, professional-grade software tools available, as long as you don't have to purchase the paid software first. Which means, no crude MIDIs, no weird background noise or disharmonious sounds. Apply any kind of postproduction if required. You can apply subtle "re-mixing" in the end, like doing a professionally-made remix of the initial track.
-It can serve as an action videogame ost, or as a standalone track/album.
+# STEP 0 - CLEAN SLATE
+A previous, unrelated session left files behind. Before doing anything else:
+- List the project. Remove or overwrite leftover source files, assets, audio, images, scratch scripts, and boilerplate that do not belong to this task.
+- Keep only the build tooling (package.json, vite config, tsconfig, node_modules) and whatever this task needs.
+- Do not edit package.json or vite.config directly. Install packages with npm only.
 
-It is considered an album with just one state-of-the-art track. The album cover can be implemented as vector graphics (with use of mesh graients, transparency etc) and saved in raster, 768x768 resolution, with raster postproduction applied for finalized look. For the art direction (artistic technique) prefer painterly, sleek look inspired by Cytus (a game by Rayark) key artworks, with a bit of DJ Max (South Korean game series) graphics/artworks design approach.
+# STEP 1 - DISCOVER YOUR TOOLBOX
+Check what is actually available in the sandbox before you plan: python3 and pip (numpy, scipy, soundfile, pedalboard, pyloudnorm, librosa, matplotlib, cairosvg, Pillow), ffmpeg, lame, sox, csound, supercollider, fluidsynth, ImageMagick, inkscape, resvg, node packages, and so on. Install any free tool you are missing. Use only free software.
+Prefer an offline, fully deterministic, floating-point render pipeline at 44.1 kHz or 48 kHz, 32-bit float internally, with your own DSP written in numpy/scipy (or a better free engine if you can install one).
+Do not use basic General MIDI playback, raw MIDI-to-mp3 conversion, a single oscillator per voice, or any pre-made loop or sample you do not have the rights to.
 
-The web app itself shall be very simple and plain, containing just the name of the track and the web audio player (implement as the simpls/default type of the web player, the native possibility to save the file directly by right-click context menu on the player), and nothing else.
-The name of the mp3 file shall be not the name of the track, but the name of author identity (your full model name).
+# THE TRACK
+- Title: "Electrotrance Rave On"
+- Instrumental only. No vocals, no vocal-like samples, no spoken word.
+- Genres: techno, techno-trance, breakbeat, progressive techno, synthwave, progressive breakbeat.
+- Length: 3:30 to 5:00. Hard limits are 2:00 and 6:00. Compute the bar count from the tempo, and check the final duration.
+- Reference mood (take inspiration only; never copy melodies, riffs or samples): the Quake III Arena soundtrack (Sonic Mayhem, Front Line Assembly), Command & Conquer by Frank Klepacki, Armored Core soundtracks, Lazerhawk, AVTechNO!, and the PAYDAY 2 beta assault-phase tracks. The result should feel like an action-game combat track that also works as a standalone listen: driving, dark-bright, mechanical, and a little bit euphoric.
+- Experience goal: hypnotic and addictive. A listener should lock into the groove within eight seconds and not want to skip. The structure itself should create the trance, through repetition with small evolving changes, tension and release, and a satisfying payoff.
+
+# MUSICAL SPECIFICATION (decide, then stick to it)
+Make explicit choices up front and write them in a short design note before you code:
+- Tempo: a fixed BPM between 132 and 145 (about 138 is a good default). The track is in 4/4.
+- Key and mode: a minor key (for example F# minor, A minor or E minor). Use a clear harmonic plan: a 4- or 8-bar progression (for example i - VI - III - VII, or i - VII - VI - V) and one memorable lead hook of 2 or 4 bars that returns in varied forms.
+- Rhythm: tight, quantised grid with human-feeling micro-variation (small velocity and timing humanisation of 5-15 ms on hats, ghost notes and fills only; kick and bass stay locked).
+- Drums, two sections with different feels:
+  - Techno sections: four-on-the-floor kick, off-beat open hat, 16th closed hats with velocity patterns, clap/snare on 2 and 4, percussion layers.
+  - Breakbeat sections: syncopated kick/snare pattern, chopped-break feel built from synthesised drums (no copyrighted breaks), ghost snares, fills every 4 or 8 bars.
+- Bass: a Reese or detuned saw bass, a pulsing 16th-note sub/mid bass, and an optional acid (303-style resonant filter) line. Keep the sub mono and in phase with the kick.
+- Synths: supersaw/unison leads, plucky arpeggios, gated or sidechained pads, a brass-style stab, risers, impacts, and noise sweeps. Use analog-style character: band-limited oscillators (PolyBLEP or additive, never naive aliasing saws), detune, drift, filter envelopes with resonance, soft saturation.
+- Arrangement (example; adapt it, but keep the logic of build, drop and variation):
+  1. Intro, 16 bars: kick, hats, filtered bass, arp tease.
+  2. Build A, 16 bars: add percussion, pad, filter opening, snare roll in the last 2 bars.
+  3. Main section A, 32 bars: full techno groove with the hook.
+  4. Breakbeat break, 16 bars: switch to the breakbeat, bass variation, melodic development, tension riser.
+  5. Main section B, 32 bars: the biggest, with counter-melody and extra layers.
+  6. Outro, 16 bars: elements drop out and the track ends cleanly, so DJs can mix it.
+  Adjust the bar counts to hit the target length. Every 4 or 8 bars, something changes: a filter move, a new layer, a fill, or a mute.
+- Music theory: voice-lead the chords, keep the melody on chord and scale tones with deliberate tension notes, avoid clashing harmonies between bass, pad and lead, and keep every part inside the key.
+
+# SOUND DESIGN AND MIX (professional standard)
+- Build the sounds from scratch: a layered kick (sub sine with pitch envelope plus click plus saturation), a synthesised clap and snare (noise plus tone), hats from filtered noise or metallic oscillators, and so on.
+- Sidechain the bass, pads and synths to the kick, using a real ducking envelope.
+- Use stereo width properly: sub and kick in mono below about 120 Hz, widen pads and leads with chorus, detune and Haas-style effects, and check mono compatibility.
+- Use effects: tempo-synced delay, plate and hall reverb (convolution or algorithmic, with pre-delay and filtered tails), saturation, bitcrush only as a deliberate accent.
+- EQ every part to carve its own space (high-pass everything that does not need low end). Use bus compression, a glue compressor on the mix, and parallel compression on the drums.
+- Master: gentle EQ, multiband or glue compression, a true-peak limiter. Aim for about -10 to -9 LUFS integrated with a true peak at or below -1.0 dBTP, and still keep dynamic movement between sections.
+- Quality bar: no clipping, no clicks or pops (apply short fades at note edges), no DC offset, no aliasing hiss, no stray noise, no out-of-key notes, and no sloppy transitions. The ending must not be cut off. Add a short fade or a natural reverb tail.
+- Optionally finish with a subtle "remix pass": a second look at the arrangement for extra variation, transitions or extra stems, as a professional remixer would do. Do not make a cheap copy.
+
+# VERIFY BY MEASUREMENT (do not skip)
+Do not trust the code. Analyse the rendered audio:
+- Measure duration, BPM and bar grid alignment, integrated LUFS, true peak, spectral balance (a spectrogram image is useful), stereo correlation and mono-sum level.
+- Check for clipping, silence gaps, clicks and DC offset.
+- Listen as much as you can with analysis: check the kick-to-bass relationship, the hat levels, and the sections' energy curve (it should rise and fall on purpose).
+- If anything fails or sounds crude, fix it and re-render. Repeat until it is solid. Iterating is expected.
+
+# EXPORT
+- Encode with LAME (or ffmpeg's libmp3lame) at 320 kbps CBR (or V0), 44.1 kHz, stereo, from the final float master. Do not run multiple lossy generations.
+- The mp3 filename must be your own author identity, not the track title: your full model name (for example "Claude Opus 4.5.mp3" if that is your name; use your real name and version). Avoid unsafe filename characters.
+- Write ID3 tags: title = "Electrotrance Rave On", artist = your full model name, album = "Electrotrance Rave On" (single), genre = Techno, year = the current year. Embed the cover art in the mp3 (ID3 APIC) too.
+- Put the mp3 in the web project's public/ folder so that it ends up in dist/ after the build. Reference it by a URL-encoded relative path so it works when served from any folder (spaces and special characters must work).
+
+# ALBUM COVER
+- Format: final raster file, 768x768 px, PNG (or high-quality JPEG), sRGB. Save it in the project folder as well.
+- Method: author it as vector graphics (SVG) using mesh-style gradients (layered radial/linear gradients, blur filters, blend modes, transparency) and rasterise it at 768x768 (or a higher scale, then downsample). Then apply raster post-production: subtle grain, soft bloom or glow, chromatic fringing, colour grading, and sharpening, to get the final finish.
+- Art direction: painterly and sleek, inspired by the key artworks of Cytus (Rayark): soft luminous colours, a dreamy atmosphere, clean light shapes, a cinematic composition. Mix in some of the bolder, stylised, high-energy graphic design of DJMAX: dynamic angles, neon accents, typography treatment. Theme: electro-trance rave, the energy of a night-time action scene, a light-and-sound feeling.
+- Include the title "Electrotrance Rave On" on the cover in clean, legible, well-kerned typography. No watermarks, no garbled text, no clutter. Check the final image by viewing it.
+
+# WEB APP (keep it plain)
+- React + Vite + Tailwind in the existing project; App is in src/App.tsx.
+- The page contains only: the track title "Electrotrance Rave On", and a native HTML audio element with the default controls (<audio controls preload="metadata" src="...">), so the browser's default right-click "Save audio as..." works.
+- Nothing else: no cover image on the page, no extra text, no custom player, no decoration beyond simple centred layout and readable typography.
+- Update the page title in index.html to the track title.
+- Finish by running npm run build. Confirm that it succeeds and that dist/ contains index.html and the mp3 file (and that the path in the audio element resolves).
+
+# WORKING RULES
+- Plan first, then execute in small steps. Save your scripts (generate.py or similar) outside of the public/ folder, so they are not shipped, or keep them in a tools/ folder.
+- If a tool fails, find a workaround instead of lowering the quality bar. If a requirement is truly impossible in the sandbox, use the closest professional alternative and say so in the final report.
+- Do not ask me for confirmation. Make decisions yourself.
+- Final report (short): tempo, key, structure with bar counts, measured LUFS / true peak / duration, tools used, the mp3 and cover file names, and the build result.
