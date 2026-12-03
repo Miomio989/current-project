@@ -2,15 +2,14 @@
 You are a professional sofware engineer, programmer and UI/UX designer. Your task is to remake/improve the Horde Studio Lite app. Reimplement everything in much higher, corporate-tier quality standards, with a professional, production-ready, East Asia market-ready version. Keep it a single py file (data stored in subfolders). Prioritize everything preferred by an user from Japan, South Korea or China, over anything preferred/expected by a westerner. (However, English is the only language required for the UI. NO other languages.)
 [Note: for the web app itself, create just a page with plain text summary of the work done.]
 
-Check why the current defaults of the MOSS model can't generate for free, and update to meet the requirements for kudos-free generation with this model (whether it's sampler, steps or something else).
 Make everything better organized in the layout, with better visibility and navigation. Make any other improvements/adjustments for the LLM tab.
 Improve everything in the sound sets of the themes; make sure every one is original, distinctive and creatively-designed, with high-quality of sounds (not cheap, generic assets - but actual high-quality, studio-quality SFX assets). 
-Every set of sound is a continuation of the core art direction of the corresponding theme: sounds like in PS3/PS Vita firmware UIs for SeeStation; Nintendo-like UI sounds for Kreatendo; very relaxed and harmonious, nature-inspired effects for "Mint Serenity"; mysterious and echoing, slightly eerie Ico/SotC-like SFX, and Haibane-like piano sounds for Timeless Feel; synthpop/synthwave style SFX for the new Artwave Retro, etc. Think of it as sound effect sets shipped with "Windows Plus" themes for Windows 98, when various themes had their own styles for system sounds.
+Every set of sound is a continuation of the core art direction of the corresponding theme: sounds like in PS3/PS Vita firmware UIs for SeeStation; Nintendo-like UI sounds for Kreatendo; very relaxed and harmonious, nature-inspired effects for "Mint Serenity"; mysterious and echoing, slightly eerie Ico/SotC-like SFX, and Haibane-like piano sounds for Timeless Feel; synthpop/synthwave style SFX for Artwave Retro, etc. Think of it as sound effect sets shipped with "Windows Plus" themes for Windows 98, when various themes had their own styles for system sounds.
 
 Generally, study the app properly to find out what you can improve or adjust. Feel free to make any changes for the better and more professionally-done implementation of the app. Do NOT stop your work until everything is perfected.
 
-Implementation details: Python 3.10.0, single-file .py (with its data in the subfolders), good optimization for low-end laptops, good visibility (can work even in 800x600 screen resolution); assets (vector graphics and sounds) are stored in the same py; made for East Asia users (though the language stays English only); six UI themes (improve eath further with more distinctive and original, creatively-implemented designs): Deus Ex HR golden style / Asia-inspired black and red / Sony-inspired UI (as in PlayStation 3 firmware UIs/PSN etc./ A theme inspired by Nintendo software UIs (Nintendo Wii/Wii U/DS/3DS aesthetics with their distinctive feel and colorful accents, light theme)/ "Mint Serenity" theme which is dark but also with use of green colors, nature-inspired, and inspired by Linux Mint distro's desktop designs / "Timeless Feel": the aesthetics and vibes of Haibane Renmei, Ico, Shadow of the Colossus, and overall visual design approach by Rayark (though, do NOT mention any of those franchises anywhere!) / "Prestige" - a iOS/macOS/osX-inspired; generally with Apple software UI designing approach in its visual style / Artwave Retro - a new theme (dark theme, non-flat like the rest of them), stylized in the visual aesthetics of 80s multimedia (anime from that era, videogames, etc.) and 80s typical designs, of the synthpop and synthwave feel and vibe, but NOT 8-bit, NOT steretypical magenta+teal palette, NOT neon; avoid the most common tropes and instead, focus on the shapes and design solutions typical for the content/multimedia of 80s, like the common visual shapes of devices, cars, approach to details, approach to silhouettes/shapes/compositions etc., basically making it look like it were actually designed in 80s and in the synthpop era, video players era, arcade games era etc.
-Remake the UI themes for significantly higher quality of implementation, and the professionally-done, refined original designs that are consistent with the core ideas of each theme. Keep the UI themes cohesive and well-designed with original, creative, distinctive look and perfect UI/UX design approach, with non-flat look.
+Implementation details: Python 3.10.0, single-file .py (with its data in the subfolders), good optimization for low-end laptops, good visibility (can work even in 800x600 screen resolution); assets (vector graphics and sounds) are stored in the same py; made for East Asia users (though the language stays English only); six UI themes (improve eath further with more distinctive and original, creatively-implemented designs): Deus Ex HR golden style / Asia-inspired black and red / Sony-inspired UI (as in PlayStation 3 firmware UIs/PSN etc./ A theme inspired by Nintendo software UIs (Nintendo Wii/Wii U/DS/3DS aesthetics with their distinctive feel and colorful accents, light theme)/ "Mint Serenity" theme which is dark but also with use of green colors, nature-inspired, and inspired by Linux Mint distro's desktop designs / "Timeless Feel": the aesthetics and vibes of Haibane Renmei, Ico, Shadow of the Colossus, and overall visual design approach by Rayark (though, do NOT mention any of those franchises anywhere!) / "Prestige" - a iOS/macOS/osX-inspired; generally with Apple software UI designing approach in its visual style / Artwave Retro - stylized in the visual aesthetics of 80s multimedia (anime from that era, videogames, etc.) and 80s typical designs, of the synthpop and synthwave feel and vibe, but NOT 8-bit, NOT steretypical magenta+teal palette, NOT neon; avoid the most common tropes and instead, focus on the shapes and design solutions typical for the content/multimedia of 80s, like the common visual shapes of devices, cars, approach to details, approach to silhouettes/shapes/compositions etc., basically making it look like it were actually designed in 80s and in the synthpop era, video players era, arcade games era etc.
+Remake the UI themes for significantly higher quality of implementation (Artwave Retro especially, which need more of distinctive design for its unique art direction), and the professionally-done, refined original designs that are consistent with the core ideas of each theme. Keep the UI themes cohesive and well-designed with original, creative, distinctive look and perfect UI/UX design approach, with non-flat look.
 Improve/redesign the mouse cursor sets for better designs.
 Keep developing and improving/refining; do NOT stop until everything is implemented properly: you're finishing **when it's done** and only then. Keep everything well-optimized to prevent lags/freezes or crashes.
 
@@ -22,23 +21,27 @@ The old version code:
 
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Horde Studio Lite 25.0 - single-file desktop studio for the AI Horde.
+"""Horde Studio Lite 26.0 - corporate-grade single-file desktop studio for the AI Horde.
 
 Run:        python horde_studio_lite.py
 Requires:   Python 3.10+, PyQt6  (optional: requests, Pillow, dynamicprompts, PyQt6 QtMultimedia)
 Data:       ./data (settings, libraries, caches, rendered sound cues)  ./outputs (images)
-Assets:     all vector artwork, cursors and sound schemes are generated from code in this file.
+Assets:     all vector artwork, custom cursor packs and stereo studio sound schemes are
+            generated from code inside this file.
 
-25.0 highlights
-  * Sound Foundry: seven original theme sound schemes, each with its own synthesis
-    technique, scale and room; cues render off the GUI thread and persist to data/sounds.
-  * Settings sound TEST buttons fixed (Qt clicked(bool) no longer overwrites the cue name);
-    the same guard now protects every make_button() closure.
-  * Resolution presets: compact 4-column grid with an explicit "Mix" toggle that enables
-    several sizes for a random draw per image.
-  * LLM: reasoning is extracted from all common server dialects and shown in its own
-    panel, collapsed by default; optional reasoning-effort hint.
-  * A distinct arrow cursor silhouette for every theme.
+26.0 highlights
+  * Eight flagship non-flat UI design languages (including the new Artwave Retro 1980s
+    industrial/multimedia theme) engineered for East-Asia workstation ergonomics and
+    crystal-clear 800x600 legibility.
+  * MOSS-Image-SFT kudos-free defaults: er_sde / simple / 30 steps / CFG 2.5 (matches
+    official AI Horde model requirements, stays within worker limit_max_steps <= 37 and
+    fallback <= 40 budgets, eliminates CfgScaleMismatch, with live Free-Tier indicator).
+  * Sound Foundry 3.0: 32 kHz true-stereo studio DSP engine (8 original schemes x 28 cues)
+    with stereo chorus, ping-pong echo, decorrelated stereo rooms and soft-knee mastering.
+  * Complete theme-cohesive mouse cursor packs redesigned across all 8 themes & 22 roles.
+  * Upgraded LLM Studio: synced inline quick-model & sampling bar, East-Asia & AI Horde OAI
+    endpoint presets, expanded Forge quick tools + concept history + full prompt inspector,
+    and unified tabbed Reasoning / Raw Stream drawer reclaiming 800x600 height.
 """
 from __future__ import annotations
 
@@ -235,7 +238,7 @@ except Exception:  # pragma: no cover - non-Windows platforms
 #  1. Constants, Workspace Paths & Legacy Migration
 # =============================================================================
 APP_NAME = "Horde Studio Lite"
-APP_VERSION = "25.0.0"
+APP_VERSION = "26.0.0"
 CLIENT_AGENT = f"HordeStudioLite:{APP_VERSION}:local-desktop"
 HORDE_URL = "https://stablehorde.net/api/v2"
 ANON_KEY = "0000000000"
@@ -351,39 +354,115 @@ MODELS: Dict[str, Dict[str, Any]] = {
     "Krea2-Turbo_fp8": {
         "label": "KREA 2",
         "short": "KREA",
-        "hint": "Krea 2 Turbo (fp8) — photographic & generalist, natural-language stack prompts",
+        "hint": "Krea 2 Turbo (fp8) — photographic & generalist, natural-language prompts (kudos-free: er_sde / simple / 8 steps / CFG 1.0)",
         "sampler": "er_sde",
         "scheduler": "simple",
         "steps": 8,
         "cfg": 1.0,
+        "min_steps": 8,
+        "max_steps": 8,
+        "free_max_steps": 8,
+        "cfg_range": (1.0, 1.0),
+        "recommended_samplers": ("er_sde",),
+        "recommended_schedulers": ("simple",),
         "template_set": "krea",
     },
     "Anima-Turbo-v1.1": {
         "label": "ANIMA",
         "short": "ANIMA",
-        "hint": "Anima Turbo v1.1 — anime / illustration, Gelbooru tags + natural-language hybrid",
+        "hint": "Anima Turbo v1.1 — anime & illustration, Gelbooru tags + natural-language hybrid (kudos-free: er_sde / simple / 10 steps / CFG 1.0)",
         "sampler": "er_sde",
         "scheduler": "simple",
         "steps": 10,
         "cfg": 1.0,
+        "min_steps": 8,
+        "max_steps": 12,
+        "free_max_steps": 10,
+        "cfg_range": (1.0, 1.0),
+        "recommended_samplers": ("er_sde",),
+        "recommended_schedulers": ("simple",),
         "template_set": "anime",
     },
     "MOSS-Image-SFT": {
         "label": "MOSS-S",
         "short": "MOSS-S",
         "hint": (
-            "Moss-Image-SFT (OpenMOSS, supervised fine-tune) — natural-language scene captions "
-            "& JSON layout prompts; publisher defaults: flow-matching Euler (k_euler) / simple / "
-            "50 steps / CFG 3.0 / empty negative; v4.2 full creative stack: the MOSS preset "
-            "library, LoRAs and tag groups are all applied"
+            "MOSS-Image-SFT (OpenMOSS, supervised fine-tune) — natural-language scene captions "
+            "& JSON layout prompts. Kudos-free AI Horde defaults: er_sde / simple / 30 steps / "
+            "CFG 2.5 / empty negative (meets official cfg_scale=2.5, stays within worker "
+            "limit_max_steps <= 37 midpoint and <= 40 free-tier work budget; supports presets, "
+            "LoRAs & tag groups)"
         ),
-        "sampler": "k_euler",
+        "sampler": "er_sde",
         "scheduler": "simple",
-        "steps": 50,
-        "cfg": 3.0,
+        "steps": 30,
+        "cfg": 2.5,
+        "min_steps": 25,
+        "max_steps": 50,
+        "free_max_steps": 37,
+        "cfg_range": (2.5, 3.5),
+        "recommended_samplers": ("er_sde", "k_euler"),
+        "recommended_schedulers": ("simple",),
         "template_set": "moss",
     },
 }
+
+# Multi-pass samplers whose first-order-equivalent work units multiply requested steps
+_SAMPLER_WORK_MULTIPLIER: Dict[str, int] = {
+    "k_heun": 2,
+    "k_dpm_2": 2,
+    "k_dpm_2_a": 2,
+    "k_dpmpp_2s_a": 2,
+    "k_dpmpp_sde": 2,
+    "dpmpp_2m_sde": 2,
+    "dpmpp_2s_ancestral_cfg_pp": 2,
+    "seeds_2": 2,
+    "exp_heun_2_x0": 2,
+    "exp_heun_2_x0_sde": 2,
+    "heunpp2": 3,
+    "seeds_3": 3,
+    "dpmpp_2m_sde_heun": 3,
+}
+
+
+def evaluate_free_tier_status(
+    model_name: str,
+    steps: int,
+    width: int,
+    height: int,
+    sampler: str,
+    cfg: float,
+    slow_workers: bool = True,
+) -> Tuple[bool, str]:
+    """Check whether current generation parameters satisfy AI Horde kudos-free admission
+    and worker step-limit rules. Returns (is_free_safe, concise_reason)."""
+    spec = MODELS.get(model_name, {})
+    reasons: List[str] = []
+    if not slow_workers:
+        reasons.append("slow_workers disabled (requires upfront kudos)")
+    if width * height > MEGAPIXEL_BUDGET:
+        reasons.append(f"{width}\u00d7{height} exceeds 1 MP free cap")
+    mult = _SAMPLER_WORK_MULTIPLIER.get(str(sampler or ""), 1)
+    work_units = int(steps) * mult
+    if str(sampler or "") == "lcm" and work_units > 10:
+        reasons.append(f"LCM {work_units} work units > 10 free cap")
+    model_max = int(spec.get("max_steps", 40))
+    worker_mid = int(spec.get("free_max_steps", min(40, model_max)))
+    if work_units > model_max:
+        reasons.append(f"{work_units} work units > {model_max} model cap (upfront kudos)")
+    elif work_units > worker_mid:
+        reasons.append(f"{work_units} steps > {worker_mid} worker step-limit midpoint")
+    elif work_units > 40:
+        reasons.append(f"{work_units} work units > 40 free-tier cap")
+    rec_samplers = spec.get("recommended_samplers") or ()
+    if rec_samplers and sampler not in rec_samplers:
+        reasons.append(f"sampler '{sampler}' outside recommended {'/'.join(rec_samplers)}")
+    cfg_lo, cfg_hi = spec.get("cfg_range") or (0.0, 30.0)
+    if cfg < cfg_lo - 0.05 or cfg > cfg_hi + 0.05:
+        reasons.append(f"CFG {cfg:.1f} outside {cfg_lo:.1f}\u2013{cfg_hi:.1f}")
+    if reasons:
+        return False, "; ".join(reasons)
+    return True, f"Kudos-free ready ({work_units} work units, {width}\u00d7{height}, CFG {cfg:.1f})"
 DEFAULT_MODEL = "Krea2-Turbo_fp8"
 
 # Stack key of the MOSS-Image family (v4.2: MOSS-Image-SFT only — the base
@@ -1144,6 +1223,7 @@ DEFAULT_LLM_SETTINGS: Dict[str, Any] = {
     "context_length": DEFAULT_LLM_CONTEXT_LENGTH,
     "endpoint_visible": True,
     "active_subtab": 0,
+    "recent_concepts": [],
     "raw_drawer_visible": False,
     "si_user_input": "",
     "si_system_prompt": DEFAULT_SELF_IMPROVING_SYSTEM_PROMPT,
@@ -1417,23 +1497,25 @@ sys.excepthook = _global_excepthook
 
 
 # =============================================================================
-#  3. Seven Flagship East-Asian & Workstation Design Languages (v22.0 Remaster)
-#     - SeeStation      (Sony / SCE Japan Studio — PS3 XMB · PS4 · PS Vita OLED)
-#     - Sarif Gold      (Deus Ex: Human Revolution — chamfered carbon-amber HUD)
-#     - Oriental Spirit (Kuro-Urushi Japanese Shrine Lacquer — neutral obsidian
-#                        jet-black, pure vermilion-crimson red & kintsugi gold)
-#     - Kreatendo       (Nintendo Wii / Wii U / DS / 3DS LIGHT porcelain software UI —
-#                        bright ceramic channel glass, Wii Aqua-Sky pillows,
-#                        Miiverse Mint, Mario Coral & Star Gold colorful accents)
-#     - Mint Serenity   (Linux Mint Cinnamon / Mint-Y-Dark nature-inspired dark UI —
-#                        restful evergreen-charcoal panels, Linux Mint leaf-green
-#                        accents, eucalyptus-teal dew highlights & organic leaf motifs)
-#     - Timeless Feel   (Nostalgic, atmospheric, serene & gently surreal art-house
-#                        moderately-dark non-flat UI — weathered twilight limestone,
-#                        pale sunlit ochre, celadon-sage mist & refined hairline glass)
-#     - Prestige        (Late-2000s Apple OS X & classic iOS non-flat brushed-aluminum
-#                        & glossy Aqua sapphire balanced light UI — dark-room friendly,
-#                        tactile sculpted glass meniscus & precision anodized silver)
+#  3. Eight Flagship East-Asian & Workstation Design Languages (v26.0 Remaster)
+#     - SeeStation      (Console XMB / OLED sapphire glass — deep piano lacquer,
+#                        flowing silk-wave aurora, azure lightbar & glass pills)
+#     - Sarif Gold      (Cyber-Renaissance HUD — 45-deg chamfered carbon obsidian,
+#                        isometric facets & burnished Renaissance amber gold)
+#     - Oriental Spirit (Kuro-Urushi East-Asian Lacquer — mirror obsidian black,
+#                        ceremonial vermilion-crimson red & 24k kintsugi gold)
+#     - Kreatendo       (Playful Porcelain Light UI — bright ceramic channel glass,
+#                        glossy aqua-sky pillows & cheerful multi-color accents)
+#     - Mint Serenity   (Botanical Evergreen Dark UI — calm forest-charcoal bevels,
+#                        botanical leaf-green accents & alpine-jade dew highlights)
+#     - Timeless Feel   (Atmospheric Art-House Twilight Sanctuary — weathered stone,
+#                        pale sunlit ochre, celadon-sage mist & hairline glass)
+#     - Prestige        (Classic Brushed Aluminum & Glossy Aqua Workstation —
+#                        satin anodized silver grain & sculpted sapphire glass)
+#     - Artwave Retro   (1980s Industrial Multimedia & Synthpop Hardware Dark UI —
+#                        anodized gunmetal-titanium chassis, machined aluminum trims,
+#                        persimmon-tangerine & VFD-mint indicators, wedge chamfers,
+#                        louver vents & cassette-deck instrumentation — zero neon tropes)
 # =============================================================================
 THEME_ALIASES: Dict[str, str] = {
     "crimson": "oriental",
@@ -1465,6 +1547,14 @@ THEME_ALIASES: Dict[str, str] = {
     "classic_aqua": "prestige",
     "sarif": "gold",
     "sarif_gold": "gold",
+    "artwave_retro": "artwave",
+    "artwaveretro": "artwave",
+    "retro80s": "artwave",
+    "retro_80s": "artwave",
+    "80s": "artwave",
+    "synthpop": "artwave",
+    "synthwave": "artwave",
+    "hifi": "artwave",
 }
 
 
@@ -2106,61 +2196,160 @@ THEMES: Dict[str, Dict[str, str]] = {
         "svg_rim": "#78baff",
         "svg_watermark": "#2b7ce0",
     },
+    "artwave": {
+        "key": "artwave",
+        "label": "Artwave",
+        "name": "Artwave Retro",
+        "hint": "1980s industrial multimedia & synthpop hardware — anodized gunmetal-titanium chassis, machined silver trims, persimmon-amber controls, VFD mint meters & wedge chamfers",
+        "win": "#161920",
+        "win2": "#0c0e13",
+        "plate_hi": "#282c36",
+        "plate_lo": "#1a1e26",
+        "plate_edge": "#08090d",
+        "plate_edge_top": "#828c9e",
+        "plate_edge_left": "#4e5668",
+        "deep": "#0e1116",
+        "sunken_edge": "#06080b",
+        "sunken_bot": "#4b5566",
+        "field_top": "#0b0e13",
+        "field_bot": "#161a23",
+        "text": "#f0ece2",
+        "text_hi": "#fffdf7",
+        "muted": "#b8c0cf",
+        "dim": "#7b8597",
+        "ghost": "#9aa4b8",
+        "line": "#363d4c",
+        "line_hi": "#6c768a",
+        "focus": "#f58231",
+        "btn_hi": "#363c4a",
+        "btn_mid": "#262b36",
+        "btn_lo": "#191d25",
+        "btn_hov_hi": "#485061",
+        "btn_hov_mid": "#343b49",
+        "btn_hov_lo": "#222731",
+        "btn_pre_hi": "#13161d",
+        "btn_pre_lo": "#262b36",
+        "btn_edge": "#080a0e",
+        "btn_edge_top": "#909aac",
+        "btn_edge_hov": "#f27428",
+        "acc_spec": "#ffe1c2",
+        "acc_hi": "#f78838",
+        "acc_mid": "#db5816",
+        "acc_lo": "#9a3608",
+        "acc_deep": "#521a03",
+        "acc_hov_hi": "#ffa257",
+        "acc_hov_mid": "#ef6b22",
+        "acc_hov_lo": "#b5420c",
+        "acc_glow": "#f58231",
+        "acc_text": "#fffaf2",
+        "acc_edge": "#ffc694",
+        "acc_edge_lo": "#3f1503",
+        "tab_off_hi": "#242832",
+        "tab_off_lo": "#151820",
+        "tab_hov_hi": "#353c4a",
+        "tab_hov_lo": "#212630",
+        "tab_on_hi": "#3e3028",
+        "tab_on_lo": "#231b17",
+        "kicker": "#f5984c",
+        "hdr_line": "#b8521b",
+        "hdr_dot": "#f57d2c",
+        "ok": "#5ce0b8",
+        "warn": "#f2b949",
+        "err": "#ec4e45",
+        "info": "#6ca4eb",
+        "deck_hi": "#2b303b",
+        "deck_mid": "#1e222b",
+        "deck_lo": "#12151c",
+        "scroll_bg": "#0c0f14",
+        "scroll_hi": "#566073",
+        "scroll_lo": "#323845",
+        "scroll_hov_hi": "#7c879c",
+        "scroll_hov_lo": "#4c5566",
+        "scroll_pre_hi": "#e86820",
+        "scroll_pre_lo": "#9a3608",
+        "sel_bg": "#4f2a14",
+        "sel_border": "#f58231",
+        "tag_hover_bg": "#2b3442",
+        "tag_hover_border": "#5ce0b8",
+        "tag_sel_bg": "#592d14",
+        "tag_sel_border": "#ffc694",
+        "beacon": "#5ce0b8",
+        "svg_metal_1": "#ffe2c4",
+        "svg_metal_2": "#f27828",
+        "svg_metal_3": "#9c380a",
+        "svg_metal_4": "#331204",
+        "svg_body_1": "#3b4252",
+        "svg_body_2": "#222731",
+        "svg_body_3": "#0e1116",
+        "svg_bounce": "#5ce0b8",
+        "svg_glass": "#f2efe8",
+        "svg_rim": "#f59448",
+        "svg_watermark": "#db5816",
+    },
 }
 
-THEME_ORDER: Tuple[str, ...] = ("seestation", "gold", "oriental", "kreatendo", "mint", "timeless", "prestige")
+THEME_ORDER: Tuple[str, ...] = (
+    "seestation", "gold", "oriental", "kreatendo", "mint", "timeless", "prestige", "artwave"
+)
 
-# v22.0 Visual Theme Metadata — signature swatch palettes & architectural tags
-# powering the interactive Visual Theme Gallery Switcher and bespoke theme chrome.
+# v26.0 Visual Theme Metadata — signature swatch palettes & architectural tags
+# powering the interactive 8-Theme Visual Gallery Switcher and bespoke theme chrome.
 THEME_META: Dict[str, Dict[str, Any]] = {
     "seestation": {
         "short": "SeeStation",
         "tagline": "Sony PS3 XMB · PS4 Lightbar · PS Vita OLED Sapphire",
-        "sound_tagline": "Crystal Wave \u2014 FM crystal bells, slow detuned pads & soft bubble ticks",
+        "sound_tagline": "Crystal Wave HD \u2014 stereo XMB glass bells, liquid-bead clicks & silk pads",
         "swatches": ("#06142e", "#0078e0", "#5cc8ff", "#d4f2ff"),
         "badge": "CONSOLE",
     },
     "gold": {
         "short": "Sarif Gold",
         "tagline": "Deus Ex: Human Revolution · Chamfered Carbon & Amber HUD",
-        "sound_tagline": "Amber Circuit \u2014 resonant pulse stabs, relay ticks & scanning sweeps",
+        "sound_tagline": "Amber Circuit Pro \u2014 analog cyber-brass, gold optical relays & scans",
         "swatches": ("#120e07", "#8f5a07", "#de9614", "#ffd24c"),
         "badge": "CYBER HUD",
     },
     "oriental": {
         "short": "Oriental Spirit",
         "tagline": "Kuro-Urushi Obsidian Lacquer · Vermilion · Kintsugi Gold",
-        "sound_tagline": "Lacquer & Silk \u2014 plucked strings, wooden clappers, soft drum & shrine bells",
+        "sound_tagline": "Lacquer & Silk \u2014 physical koto/shamisen, hyoshigi wood, taiko & shrine bells",
         "swatches": ("#050505", "#990000", "#ff1c14", "#d8a84e"),
         "badge": "LACQUER",
     },
     "kreatendo": {
         "short": "Kreatendo",
         "tagline": "Nintendo Wii / Wii U / DS / 3DS Porcelain · Playful Accents",
-        "sound_tagline": "Plaza Pop \u2014 bouncy pitch-bent pops, wooden mallets & glockenspiel",
+        "sound_tagline": "Plaza Pop Deluxe \u2014 Wii ceramic pops, bright marimba & glockenspiel chimes",
         "swatches": ("#ffffff", "#009ce0", "#16b877", "#f5a600", "#e84152"),
         "badge": "LIGHT UI",
     },
     "mint": {
         "short": "Mint Serenity",
         "tagline": "Linux Mint Cinnamon · Evergreen Dark & Botanical Leaf Green",
-        "sound_tagline": "Morning Dew \u2014 water droplets, breathy flute, kalimba & wind chimes",
+        "sound_tagline": "Morning Dew Sanctuary \u2014 studio water drops, bamboo flute, kalimba & wind chimes",
         "swatches": ("#151f19", "#327f3b", "#87cf3e", "#4ec7b8"),
         "badge": "NATURE",
     },
     "timeless": {
         "short": "Timeless Feel",
         "tagline": "Twilight Stone & Ochre \u2014 weathered sanctuary, quiet dusk light",
-        "sound_tagline": "Hollow Stone \u2014 felt piano, far horn, wind & stone in a vast hall",
+        "sound_tagline": "Hollow Stone \u2014 intimate felt piano, distant horn, canyon wind & stone echoes",
         "swatches": ("#202227", "#7f6030", "#e6c888", "#91c1b6", "#faf4e6"),
         "badge": "ART HOUSE",
     },
     "prestige": {
         "short": "Prestige",
         "tagline": "Classic OS X & iOS · Satin Brushed Aluminum & Aqua Glass",
-        "sound_tagline": "Studio Glass \u2014 glass tink, marimba, soft pops & a woody tock",
+        "sound_tagline": "Studio Glass \u2014 crystal tink, warm studio marimba, air whoosh & woody tock",
         "swatches": ("#c9d0da", "#e5e9f0", "#7ec0fb", "#2677dc", "#18212e"),
         "badge": "AQUA OS",
+    },
+    "artwave": {
+        "short": "Artwave Retro",
+        "tagline": "1980s Industrial Hi-Fi & OVA Hardware · Gunmetal, Silver & Persimmon",
+        "sound_tagline": "FM Hi-Fi 1986 \u2014 DX7 digital chimes, chorused analog brass & tape-deck clicks",
+        "swatches": ("#191d25", "#828c9e", "#db5816", "#f2b949", "#5ce0b8"),
+        "badge": "80s HI-FI",
     },
 }
 
@@ -2319,6 +2508,13 @@ THEME_UI: Dict[str, Dict[str, str]] = {
         "panel_border": "border: 1px solid #8f99aa; border-top: 1px solid #f4f7fb;",
         "focus_ring": "border: 2px solid #2b7de0;",
     },
+    "artwave": {
+        "rad_lg": "2px", "rad_md": "2px", "rad_tab": "2px", "rad_pill": "2px",
+        "kick_ls": "0.75px", "btn_ls": "0.40px", "scroll_w": "18px",
+        "tab_accent": "border-top: 2px solid #f58231; border-bottom: 1px solid #5ce0b8;",
+        "panel_border": "border: 1px solid #3c4454; border-top: 2px solid #8590a3;",
+        "focus_ring": "border: 1px solid #f58231;",
+    },
 }
 
 _THEME_BACKDROP_CACHE: "collections.OrderedDict[Tuple[str, int, int, bool], QPixmap]" = collections.OrderedDict()
@@ -2341,6 +2537,23 @@ def _chamfer_path(r: QRectF, ch: float) -> QPainterPath:
     path.lineTo(r.left() + c, r.bottom())
     path.lineTo(r.left(), r.bottom() - c)
     path.lineTo(r.left(), r.top() + c)
+    path.closeSubpath()
+    return path
+
+
+def _wedge_path(r: QRectF, cut: float) -> QPainterPath:
+    """1980s asymmetric industrial hardware wedge bezel (upper-right & lower-left 45-deg cut)."""
+    c = max(0.0, min(cut, r.width() * 0.30, r.height() * 0.35))
+    c_sm = c * 0.32
+    path = QPainterPath()
+    path.moveTo(r.left() + c_sm, r.top())
+    path.lineTo(r.right() - c, r.top())
+    path.lineTo(r.right(), r.top() + c)
+    path.lineTo(r.right(), r.bottom() - c_sm)
+    path.lineTo(r.right() - c_sm, r.bottom())
+    path.lineTo(r.left() + c, r.bottom())
+    path.lineTo(r.left(), r.bottom() - c)
+    path.lineTo(r.left(), r.top() + c_sm)
     path.closeSubpath()
     return path
 
@@ -2373,6 +2586,8 @@ def _theme_frame_path(
         rad_p = min(r.width() * 0.32, r.height() * 0.44, max(5.5, rad_see + 1.0))
         path.addRoundedRect(r, rad_p, rad_p)
         return path
+    if k == "artwave":
+        return _wedge_path(r, max(4.0, ch_gold * 1.15))
     if k == "gold":
         return _chamfer_path(r, ch_gold)
     path.addRect(r)
@@ -2934,6 +3149,95 @@ def paint_theme_backdrop(painter: QPainter, rect: QRect, theme_key: Optional[str
                 p.setBrush(orb)
                 p.setPen(QPen(QColor(255, 255, 255, 135), 0.9))
                 p.drawEllipse(QPointF(bx + 13.0, by + 13.0), 6.0, 6.0)
+        elif k == "artwave":
+            # Artwave Retro: authentic 1980s industrial hi-fi / OVA cockpit / wedge-coupe chassis —
+            # brushed anodized titanium-charcoal, machined aluminum louvers, slanted 3-stripe
+            # cassette livery & dual-capstan recessed acrylic display emblem (zero neon tropes!)
+            bg.setColorAt(0.0, QColor("#1d212a"))
+            bg.setColorAt(0.46, QColor("#14171f"))
+            bg.setColorAt(1.0, QColor("#0b0d12"))
+            p.fillRect(0, 0, w, h, bg)
+            # Subtle warm tungsten upper-left panel sheen & cool VFD-mint instrumentation glow
+            warm = QRadialGradient(w * 0.16, h * 0.12, max(w, h) * 0.68)
+            warm.setColorAt(0.0, QColor(242, 120, 40, 42))
+            warm.setColorAt(0.45, QColor(180, 74, 18, 16))
+            warm.setColorAt(1.0, QColor(0, 0, 0, 0))
+            p.fillRect(0, 0, w, h, warm)
+            vfd = QRadialGradient(w * 0.84, h * 0.82, max(w, h) * 0.56)
+            vfd.setColorAt(0.0, QColor(92, 224, 184, 28))
+            vfd.setColorAt(0.55, QColor(93, 143, 230, 12))
+            vfd.setColorAt(1.0, QColor(0, 0, 0, 0))
+            p.fillRect(0, 0, w, h, vfd)
+            # Brushed anodized aluminum horizontal hairline grain (Sony ES / Nakamichi faceplate)
+            step_y = 5 if h <= 640 else 6
+            p.setPen(QPen(QColor(220, 230, 245, 10), 1.0))
+            for sy in range(3, h, step_y):
+                p.drawLine(0, sy, w, sy)
+            # Slanted 1980s heritage cassette / sports-coupe 3-stripe diagonal graphic (top-right)
+            if w >= 200 and h >= 120:
+                p.setPen(Qt.PenStyle.NoPen)
+                stripes = (
+                    (0.0, 11.0, QColor(219, 88, 22, 46)),    # persimmon tangerine
+                    (15.0, 8.0, QColor(242, 185, 73, 40)),   # champagne amber
+                    (27.0, 6.0, QColor(93, 143, 230, 38)),   # metallic cassette cobalt
+                )
+                sx_base = w * 0.72
+                for off, sw_s, scol in stripes:
+                    x0 = sx_base + off
+                    poly = QPolygonF([
+                        QPointF(x0 + 46.0, 0.0),
+                        QPointF(x0 + 46.0 + sw_s, 0.0),
+                        QPointF(x0 - h * 0.24 + sw_s, h),
+                        QPointF(x0 - h * 0.24, h),
+                    ])
+                    p.setBrush(scol)
+                    p.drawPolygon(poly)
+            # Precision 1980s wedge-panel drafting lines & upper-left cooling louver vents
+            p.setPen(QPen(QColor(152, 164, 184, 24), 1.0))
+            p.drawLine(QPointF(16, 12), QPointF(w - 40, 12))
+            p.drawLine(QPointF(w - 40, 12), QPointF(w - 16, 36))
+            if w >= 220:
+                for li in range(5):
+                    lx = 18.0 + li * 10.0
+                    p.setPen(Qt.PenStyle.NoPen)
+                    p.setBrush(QColor(8, 10, 14, 165))
+                    p.drawPolygon(QPolygonF([
+                        QPointF(lx + 2.5, 16.0), QPointF(lx + 8.0, 16.0),
+                        QPointF(lx + 5.5, 22.0), QPointF(lx, 22.0),
+                    ]))
+                    p.setBrush(QColor(170, 180, 196, 48))
+                    p.drawLine(QPointF(lx + 2.5, 16.0), QPointF(lx + 8.0, 16.0))
+            # Top machined-aluminum rail + persimmon & VFD-mint status horizon
+            p.setPen(QPen(QColor(168, 178, 196, 120), 1.0))
+            p.drawLine(QPointF(0, 0.8), QPointF(w, 0.8))
+            rail = QLinearGradient(0, 0, w, 0)
+            rail.setColorAt(0.0, QColor(242, 120, 40, 0))
+            rail.setColorAt(0.18, QColor(219, 88, 22, 195))
+            rail.setColorAt(0.50, QColor(242, 185, 73, 185))
+            rail.setColorAt(0.76, QColor(92, 224, 184, 165))
+            rail.setColorAt(1.0, QColor(93, 143, 230, 0))
+            p.setPen(QPen(QBrush(rail), 2.0))
+            p.drawLine(QPointF(16, 2.5), QPointF(w - 16, 2.5))
+            # Bottom-right 1980s Dual-Capstan Cassette Deck / VFD Meter Window emblem
+            if w >= 220 and h >= 140:
+                bx, by = w - 68.0, h - 38.0
+                win_p = _wedge_path(QRectF(bx, by, 54.0, 26.0), 5.0)
+                p.setBrush(QColor(10, 13, 18, 185))
+                p.setPen(QPen(QColor(138, 148, 168, 118), 1.15))
+                p.drawPath(win_p)
+                # Twin aluminum tape capstans
+                for cx_s in (bx + 15.0, bx + 37.0):
+                    p.setBrush(QColor(34, 39, 49, 210))
+                    p.setPen(QPen(QColor(178, 188, 204, 128), 1.1))
+                    p.drawEllipse(QPointF(cx_s, by + 13.0), 6.2, 6.2)
+                    p.setBrush(QColor(219, 88, 22, 130))
+                    p.setPen(Qt.PenStyle.NoPen)
+                    p.drawEllipse(QPointF(cx_s, by + 13.0), 2.2, 2.2)
+                # Recessed VFD meter micro-segments along bottom of emblem
+                for vi in range(7):
+                    vc = QColor(92, 224, 184, 140) if vi < 4 else (QColor(242, 185, 73, 150) if vi < 6 else QColor(236, 78, 69, 160))
+                    p.setBrush(vc)
+                    p.drawRect(QRectF(bx + 7.0 + vi * 5.6, by + 21.8, 3.8, 1.9))
         else:
             # Sarif Gold: Deus Ex: HR Neo-Baroque Cyber-Renaissance carbon & amber
             bg.setColorAt(0.0, QColor("#141007"))
@@ -3092,7 +3396,7 @@ def tab_rail_height(scale: float = 1.0, icon_px: Optional[int] = None) -> int:
     return max(26, px + 10)
 
 
-_GLYPH_CACHE_VER = "v22"
+_GLYPH_CACHE_VER = "v26"
 _GLYPHS_READY: Set[str] = set()
 _GLYPH_PATH_REGISTERED = False
 
@@ -3122,11 +3426,12 @@ def _ensure_theme_control_glyphs(theme_key: str) -> Dict[str, str]:
                 else ("#ffc93c" if tk == "gold"
                 else ("#ff3b30" if tk == "oriental"
                 else ("#87cf3e" if tk == "mint"
-                else ("#e4c685" if tk == "timeless" else "#74c8ff")))))
+                else ("#e4c685" if tk == "timeless"
+                else ("#f58231" if tk == "artwave" else "#74c8ff"))))))
             )
             check_col = QColor(pal.get("acc_text", "#ffffff"))
-            cap = Qt.PenCapStyle.FlatCap if tk in ("oriental", "gold") else Qt.PenCapStyle.RoundCap
-            join = Qt.PenJoinStyle.MiterJoin if tk in ("oriental", "gold") else Qt.PenJoinStyle.RoundJoin
+            cap = Qt.PenCapStyle.FlatCap if tk in ("oriental", "gold", "artwave") else Qt.PenCapStyle.RoundCap
+            join = Qt.PenJoinStyle.MiterJoin if tk in ("oriental", "gold", "artwave") else Qt.PenJoinStyle.RoundJoin
             for kind, fname in names.items():
                 fpath = os.path.join(UI_CACHE_DIR, fname)
                 if os.path.isfile(fpath) and os.path.getsize(fpath) > 64:
@@ -3295,6 +3600,53 @@ QLabel#Chip {{
     color: {C['text_hi']};
     font-size: {f_xs}pt;
     font-weight: bold;
+}}
+QLabel#FreeTierChip {{
+    background: qlineargradient(x1:0,y1:0,x2:0,y2:1, stop:0 {C['plate_hi']}, stop:1 {C['deep']});
+    border: 1px solid {C['ok']};
+    border-radius: {U['rad_md']};
+    padding: 1px {phs}px;
+    color: {C['ok']};
+    font-size: {f_xs}pt;
+    font-weight: bold;
+}}
+QLabel#FreeTierWarnChip {{
+    background: qlineargradient(x1:0,y1:0,x2:0,y2:1, stop:0 {C['plate_hi']}, stop:1 {C['deep']});
+    border: 1px solid {C['warn']};
+    border-radius: {U['rad_md']};
+    padding: 1px {phs}px;
+    color: {C['warn']};
+    font-size: {f_xs}pt;
+    font-weight: bold;
+}}
+QFrame#SettingsJumpBar {{
+    background: qlineargradient(x1:0,y1:0,x2:0,y2:1, stop:0 {C['plate_hi']}, stop:1 {C['plate_lo']});
+    border: 1px solid {C['line']};
+    border-top: 1px solid {C['plate_edge_top']};
+    border-radius: {U['rad_md']};
+}}
+QComboBox#LlmQuickModelCombo {{
+    background: qlineargradient(x1:0,y1:0,x2:0,y2:1, stop:0 {C['field_top']}, stop:1 {C['field_bot']});
+    border: 1px solid {C['line_hi']};
+    border-radius: {U['rad_md']};
+    padding: 1px 18px 1px 6px;
+    color: {C['text_hi']};
+    font-size: {f_xs}pt;
+    font-weight: bold;
+}}
+QComboBox#LlmQuickModelCombo:hover {{
+    border: 1px solid {C['acc_hi']};
+}}
+QTabWidget#LlmInspectorTabs::pane {{
+    border: 1px solid {C['line']};
+    border-top: 1px solid {C['line_hi']};
+    border-radius: {U['rad_md']};
+    background: {C['deep']};
+}}
+QTabWidget#LlmInspectorTabs > QTabBar::tab {{
+    padding: 2px 8px;
+    font-size: {f_xs}pt;
+    font-weight: 700;
 }}
 
 /* ---- Recessed Smoked-Glass Inputs ---- */
@@ -5630,6 +5982,212 @@ QSplitter#RootSplitter::handle {
 }
 """ + rail_pin
 
+    if k == "artwave":
+        return base_cards + """
+/* ============ Artwave Retro (1980s Industrial Hi-Fi & OVA Hardware Dark UI) ============ */
+QFrame#Plate, QFrame#StudioTabPane {
+    border-radius: 2px;
+    border: 1px solid #3c4454;
+    border-top: 2px solid #8a95a8;
+    border-bottom: 1px solid #090b10;
+    background: qlineargradient(x1:0,y1:0,x2:0,y2:1, stop:0 #292e38, stop:0.50 #1e222b, stop:1 #161920);
+}
+QTabWidget#RightTabs::pane {
+    border: 1px solid #3c4454;
+    border-top: 2px solid #db5816;
+    border-radius: 2px;
+    background: qlineargradient(x1:0,y1:0,x2:0,y2:1, stop:0 #181c24, stop:1 #0f1218);
+}
+QTabWidget#RightTabs > QTabBar::tab {
+    border-radius: 2px;
+    border: 1px solid #353c4b;
+    border-top: 1px solid #6b768a;
+    background: qlineargradient(x1:0,y1:0,x2:0,y2:1, stop:0 #262b36, stop:1 #161920);
+    color: #b8c0cf;
+    font-weight: 700;
+}
+QTabWidget#RightTabs > QTabBar::tab:hover {
+    border: 1px solid #f27828;
+    color: #fffdf7;
+}
+QTabWidget#RightTabs > QTabBar::tab:selected {
+    background: qlineargradient(x1:0,y1:0,x2:0,y2:1, stop:0 #473226, stop:0.50 #2d201a, stop:1 #1d1614);
+    border: 1px solid #d95c1c;
+    border-top: 2px solid #f78838;
+    border-bottom: 1px solid #5ce0b8;
+    color: #fffdf7;
+}
+QToolTip {
+    background: qlineargradient(x1:0,y1:0,x2:0,y2:1, stop:0 #1b1f29, stop:1 #0f1218);
+    color: #fffdf7;
+    border: 1px solid #db5816;
+    border-top: 2px solid #8c97ab;
+    border-radius: 2px;
+}
+QPlainTextEdit, QLineEdit, QSpinBox, QDoubleSpinBox, QComboBox {
+    background: qlineargradient(x1:0,y1:0,x2:0,y2:1, stop:0 #090c11, stop:0.18 #0e1219, stop:1 #161b24);
+    border-top: 1px solid #05070a;
+    border-left: 1px solid #07090e;
+    border-right: 1px solid #4d5668;
+    border-bottom: 1px solid #596378;
+    border-radius: 2px;
+    color: #f4f0e6;
+}
+QPlainTextEdit:focus, QLineEdit:focus, QSpinBox:focus, QDoubleSpinBox:focus, QComboBox:focus {
+    border: 1px solid #f58231;
+    border-bottom: 1px solid #5ce0b8;
+}
+QPushButton, QToolButton {
+    border-radius: 2px;
+    border: 1px solid #353d4d;
+    border-top: 1px solid #919cae;
+    border-bottom: 2px solid #0b0d12;
+    background: qlineargradient(x1:0,y1:0,x2:0,y2:1,
+        stop:0 #3c4352, stop:0.46 #2a303c, stop:0.52 #1f242e, stop:1 #151921);
+    color: #f0ece2;
+    font-weight: 700;
+}
+QPushButton:hover, QToolButton:hover {
+    border: 1px solid #f27828;
+    border-top: 1px solid #ffd8b5;
+    background: qlineargradient(x1:0,y1:0,x2:0,y2:1,
+        stop:0 #4d5566, stop:0.46 #363d4c, stop:0.52 #282d38, stop:1 #1c2029);
+    color: #fffdf7;
+}
+QPushButton:pressed, QToolButton:pressed {
+    border: 1px solid #db5816;
+    border-top: 1px solid #0a0c10;
+    border-bottom: 1px solid #6c768a;
+    background: qlineargradient(x1:0,y1:0,x2:0,y2:1, stop:0 #11141b, stop:1 #252b36);
+}
+QPushButton:checked, QToolButton:checked {
+    border: 1px solid #f27828;
+    border-top: 1px solid #ffe0be;
+    border-bottom: 2px solid #5ce0b8;
+    background: qlineargradient(x1:0,y1:0,x2:0,y2:1,
+        stop:0 #57331e, stop:0.48 #3e2315, stop:1 #26160e);
+    color: #fffaf2;
+}
+QPushButton#Small, QToolButton#Small { border-radius: 2px; }
+QPushButton#Accent, QToolButton#Accent, QPushButton#ActAccent {
+    border-radius: 2px;
+    border: 1px solid #ffba82;
+    border-top: 2px solid #ffe2c4;
+    border-bottom: 2px solid #4a1904;
+    background: qlineargradient(x1:0,y1:0,x2:0,y2:1,
+        stop:0 #f99042, stop:0.46 #db5816, stop:0.54 #b5410a, stop:1 #782705);
+    color: #fffaf2;
+    font-weight: 800;
+}
+QPushButton#Accent:hover, QToolButton#Accent:hover, QPushButton#ActAccent:hover {
+    border: 1px solid #ffe8d1;
+    border-top: 2px solid #ffffff;
+    background: qlineargradient(x1:0,y1:0,x2:0,y2:1,
+        stop:0 #ffa961, stop:0.46 #ef6b22, stop:0.54 #ca4d10, stop:1 #8c3007);
+    color: #ffffff;
+}
+QPushButton#Accent:pressed, QToolButton#Accent:pressed, QPushButton#ActAccent:pressed {
+    border: 1px solid #b5410a;
+    background: qlineargradient(x1:0,y1:0,x2:0,y2:1, stop:0 #662004, stop:0.50 #9e3708, stop:1 #c94e12);
+    color: #ffe8d4;
+}
+QPushButton#SegL, QPushButton#Seg, QPushButton#SegR { border-radius: 2px; }
+QPushButton#SegL:checked, QPushButton#Seg:checked, QPushButton#SegR:checked {
+    background: qlineargradient(x1:0,y1:0,x2:0,y2:1, stop:0 #f07628, stop:0.50 #bd470d, stop:1 #7a2905);
+    border: 1px solid #ffc999;
+    border-top: 2px solid #ffe4c9;
+    border-bottom: 2px solid #5ce0b8;
+    color: #fffaf2;
+    font-weight: 800;
+}
+QPushButton#Chip {
+    border-radius: 2px;
+    border-left: 3px solid #6c768a;
+}
+QPushButton#Chip:checked {
+    background: qlineargradient(x1:0,y1:0,x2:0,y2:1, stop:0 #4f2a15, stop:1 #2b170d);
+    border: 1px solid #f58231;
+    border-left: 3px solid #5ce0b8;
+    color: #fffaf2;
+}
+QComboBox#ScaleCombo, QComboBox#ThemeCombo {
+    border-radius: 2px;
+    border: 1px solid #667185;
+    border-top: 1px solid #9ba6ba;
+    background: qlineargradient(x1:0,y1:0,x2:0,y2:1, stop:0 #353b48, stop:0.50 #222732, stop:1 #161a22);
+    color: #fffdf7;
+    padding: 1px 16px 1px 6px;
+}
+QComboBox#ScaleCombo:hover, QComboBox#ThemeCombo:hover {
+    border: 1px solid #f58231;
+}
+QCheckBox::indicator {
+    border-radius: 2px;
+    border: 1px solid #6b768a;
+    background: #0d1016;
+}
+QCheckBox::indicator:checked {
+    border: 1px solid #ffd4ad;
+    background: qlineargradient(x1:0,y1:0,x2:0,y2:1, stop:0 #f78838, stop:1 #b5410a);
+}
+QRadioButton::indicator {
+    border-radius: 6px;
+    border: 1px solid #6b768a;
+    background: #0d1016;
+}
+QRadioButton::indicator:checked {
+    border: 2px solid #5ce0b8;
+    background: #f58231;
+}
+QSlider::groove:horizontal {
+    height: 6px;
+    border-radius: 1px;
+    background: #0a0d12;
+    border: 1px solid #444d5e;
+}
+QSlider::sub-page:horizontal {
+    border-radius: 1px;
+    background: qlineargradient(x1:0,y1:0,x2:1,y2:0, stop:0 #db5816, stop:0.65 #f2b949, stop:1 #5ce0b8);
+}
+QSlider::handle:horizontal {
+    width: 11px;
+    margin: -5px 0;
+    border-radius: 2px;
+    border: 1px solid #a2adc2;
+    border-top: 1px solid #e4ebf7;
+    background: qlineargradient(x1:0,y1:0,x2:0,y2:1, stop:0 #697387, stop:0.48 #424959, stop:0.52 #2a303b, stop:1 #1c2029);
+}
+QSlider::handle:horizontal:hover {
+    border: 1px solid #f78838;
+    background: qlineargradient(x1:0,y1:0,x2:0,y2:1, stop:0 #ffa052, stop:0.50 #db5816, stop:1 #8a2f06);
+}
+QProgressBar::chunk {
+    background: qlineargradient(x1:0,y1:0,x2:1,y2:0, stop:0 #db5816, stop:0.62 #f2b949, stop:1 #5ce0b8);
+    border-radius: 1px;
+}
+QFrame#LlmApiBanner, QFrame#StreamHud, QFrame#MemBanner, QFrame#SoundModeCard {
+    background: qlineargradient(x1:0,y1:0,x2:0,y2:1, stop:0 #232833, stop:1 #141820);
+    border: 1px solid #404859;
+    border-top: 1px solid #8a95a8;
+    border-left: 3px solid #db5816;
+    border-radius: 2px;
+}
+QScrollBar::handle:vertical, QScrollBar::handle:horizontal {
+    border-radius: 2px;
+    border: 1px solid #596378;
+    background: qlineargradient(x1:0,y1:0,x2:1,y2:0, stop:0 #4b5466, stop:0.50 #353c4b, stop:1 #252a36);
+}
+QScrollBar::handle:vertical:hover, QScrollBar::handle:horizontal:hover {
+    border: 1px solid #f78838;
+    background: qlineargradient(x1:0,y1:0,x2:1,y2:0, stop:0 #f58231, stop:1 #a83c09);
+}
+QSplitter#RootSplitter::handle {
+    background: qlineargradient(x1:0,y1:0,x2:1,y2:0,
+        stop:0 #0c0e13, stop:0.35 #4d5668, stop:0.50 #f58231, stop:0.65 #4d5668, stop:1 #0c0e13);
+    width: 7px;
+}
+""" + rail_pin
+
     return base_cards + """
 /* ============ Sarif Gold (Deus Ex: Human Revolution Carbon-Amber HUD) ============ */
 QTabWidget#RightTabs::pane {
@@ -5926,7 +6484,7 @@ def _seestation_four_symbols(cx: float = 32.0, cy: float = 32.0, size: float = 2
 
 
 def _icon_duotone(p: Dict[str, str]) -> Tuple[str, str, str]:
-    """Return crisp (primary_light, vivid_accent, deep_core) for clean icon readability across all 7 themes."""
+    """Return crisp (primary_light, vivid_accent, deep_core) for clean icon readability across all 8 themes."""
     k = resolve_theme_key(p.get("key", "seestation"))
     if k == "oriental":
         return ("#f5f5f5", "#ff1c14", "#080808")
@@ -5940,11 +6498,13 @@ def _icon_duotone(p: Dict[str, str]) -> Tuple[str, str, str]:
         return ("#f7f1e3", "#e4c685", "#1a1c21")
     if k == "prestige":
         return ("#1c2736", "#2b7ce0", "#eef2f8")
+    if k == "artwave":
+        return ("#f2efe8", "#f58231", "#141820")
     return ("#fff6d6", "#ffc83b", "#140f06")
 
 
 def _tab_shell_svg(p: Dict[str, str]) -> str:
-    """Restrained, high-contrast theme bezel (32x32 viewBox) for each of the 7 flagship themes."""
+    """Restrained, high-contrast theme bezel (32x32 viewBox) for each of the 8 flagship themes."""
     k = resolve_theme_key(p.get("key", "seestation"))
     if k == "seestation":
         return (
@@ -5983,6 +6543,14 @@ def _tab_shell_svg(p: Dict[str, str]) -> str:
             "<path d='M2.8,8.5 Q2.8,2.8 8.5,2.8 L23.5,2.8 Q29.2,2.8 29.2,8.5 L29.2,14.8 Q16.0,11.4 2.8,14.8 Z' fill='#ffffff' fill-opacity='0.78'/>"
             "<path d='M7.5,29.4 Q16,28.3 24.5,29.4' fill='none' stroke='#2b7ce0' stroke-opacity='0.88' stroke-width='1.6' stroke-linecap='round'/>"
         )
+    if k == "artwave":
+        return (
+            "<polygon points='2.5,1.0 25.0,1.0 31.0,7.0 31.0,29.5 29.5,31.0 7.0,31.0 1.0,25.0 1.0,2.5' "
+            "fill='#181c24' stroke='#6c768a' stroke-width='1.25'/>"
+            "<line x1='3.0' y1='2.3' x2='24.0' y2='2.3' stroke='#9ca7bc' stroke-width='1.0'/>"
+            "<polygon points='24.2,1.5 29.6,6.9 24.2,6.9' fill='#f58231' fill-opacity='0.90'/>"
+            "<line x1='8.0' y1='29.4' x2='23.5' y2='29.4' stroke='#5ce0b8' stroke-opacity='0.88' stroke-width='1.4'/>"
+        )
     return (
         "<polygon points='6.2,1.0 25.8,1.0 31.0,6.2 31.0,25.8 25.8,31.0 6.2,31.0 1.0,25.8 1.0,6.2' "
         "fill='#0b0904' stroke='#996d1a' stroke-width='1.2'/>"
@@ -6005,6 +6573,7 @@ def build_svg_document(asset_key: str, palette: Optional[Dict[str, str]] = None)
     is_mint = (k == "mint")
     is_timeless = (k == "timeless")
     is_prestige = (k == "prestige")
+    is_artwave = (k == "artwave")
 
     if asset_key == "app_emblem":
         if is_oriental:
@@ -6084,6 +6653,23 @@ def build_svg_document(asset_key: str, palette: Optional[Dict[str, str]] = None)
                 "<path d='M18,28 C21,18 43,18 46,28 C38,24 26,24 18,28 Z' fill='#ffffff' fill-opacity='0.72'/>"
                 "<polygon points='32,20 35.5,29.5 45,33 35.5,36.5 32,46 28.5,36.5 19,33 28.5,29.5' "
                 "fill='#ffffff' fill-opacity='0.94' stroke='#b8ddff' stroke-width='0.9'/>"
+            )
+        elif is_artwave:
+            outer_frame = (
+                "<polygon points='6,3 49,3 61,15 61,58 58,61 15,61 3,49 3,6' fill='url(#bodyLac)' stroke='#8a95a8' stroke-width='2.0'/>"
+                "<line x1='8' y1='6' x2='48' y2='6' stroke='#c4cee0' stroke-opacity='0.72' stroke-width='1.3'/>"
+                "<polygon points='46,4 60,18 54,18 46,10' fill='#db5816'/>"
+                "<polygon points='40,4 45,4 60,19 60,24' fill='#f2b949' fill-opacity='0.85'/>"
+            )
+            inner_motif = (
+                "<rect x='11' y='16' width='42' height='28' rx='2' fill='#0c0f15' stroke='#6c768a' stroke-width='1.5'/>"
+                "<circle cx='22' cy='30' r='7.8' fill='#202530' stroke='#b8c2d4' stroke-width='1.6'/>"
+                "<circle cx='22' cy='30' r='3.0' fill='#f58231'/>"
+                "<circle cx='42' cy='30' r='7.8' fill='#202530' stroke='#b8c2d4' stroke-width='1.6'/>"
+                "<circle cx='42' cy='30' r='3.0' fill='#5ce0b8'/>"
+                "<rect x='15' y='48' width='9' height='3.5' fill='#5ce0b8'/>"
+                "<rect x='27' y='48' width='9' height='3.5' fill='#f2b949'/>"
+                "<rect x='39' y='48' width='9' height='3.5' fill='#db5816'/>"
             )
         else:
             outer_frame = (
@@ -6367,6 +6953,20 @@ def build_svg_document(asset_key: str, palette: Optional[Dict[str, str]] = None)
                 "<ellipse cx='12' cy='9.8' rx='3.4' ry='1.7' fill='#ffffff' fill-opacity='0.68'/>"
                 "</svg>"
             )
+        if is_artwave:
+            return (
+                f"<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'>{defs}"
+                "<polygon points='2.2,1.6 18.2,1.6 22.4,5.8 22.4,21.8 21.8,22.4 5.8,22.4 1.6,18.2 1.6,2.2' fill='#191d26' stroke='#8a95a8' stroke-width='1.6'/>"
+                "<rect x='4.2' y='6.4' width='15.6' height='9.4' rx='1.0' fill='#0b0e14' stroke='#5d687d' stroke-width='0.9'/>"
+                "<circle cx='8.6' cy='11.1' r='2.8' fill='#2a303d' stroke='#c4cee0' stroke-width='1.0'/>"
+                "<circle cx='8.6' cy='11.1' r='1.1' fill='#f58231'/>"
+                "<circle cx='15.4' cy='11.1' r='2.8' fill='#2a303d' stroke='#c4cee0' stroke-width='1.0'/>"
+                "<circle cx='15.4' cy='11.1' r='1.1' fill='#5ce0b8'/>"
+                "<rect x='5.0' y='17.8' width='4.4' height='2.2' fill='#5ce0b8'/>"
+                "<rect x='10.2' y='17.8' width='4.0' height='2.2' fill='#f2b949'/>"
+                "<rect x='15.0' y='17.8' width='4.0' height='2.2' fill='#db5816'/>"
+                "</svg>"
+            )
         return (
             f"<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'>{defs}"
             "<polygon points='12,2 21,7 21,17 12,22 3,17 3,7' fill='#140f06' stroke='#ffc93c' stroke-width='1.8'/>"
@@ -6473,6 +7073,29 @@ def build_svg_document(asset_key: str, palette: Optional[Dict[str, str]] = None)
                 "<circle cx='120' cy='124' r='38' fill='url(#mVert)' fill-opacity='0.72' stroke='#ffffff' stroke-width='1.8'/>"
                 "<ellipse cx='120' cy='104' rx='24' ry='12' fill='#ffffff' fill-opacity='0.65'/>"
                 "<circle cx='120' cy='124' r='74' fill='none' stroke='#7c889d' stroke-opacity='0.34' stroke-width='1.2' stroke-dasharray='6 6'/>"
+                "</svg>"
+            )
+        if is_artwave:
+            return (
+                f"<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 240'>{defs}"
+                "<polygon points='26,38 192,38 216,62 216,196 206,204 48,204 24,180 24,46' fill='#151922' fill-opacity='0.88' stroke='#7f8a9e' stroke-width='2.4'/>"
+                "<line x1='34' y1='48' x2='186' y2='48' stroke='#bac5d8' stroke-opacity='0.52' stroke-width='1.4'/>"
+                "<polygon points='164,40 176,40 144,202 132,202' fill='#db5816' fill-opacity='0.28'/>"
+                "<polygon points='180,40 189,40 157,202 148,202' fill='#f2b949' fill-opacity='0.24'/>"
+                "<polygon points='193,42 200,48 168,202 161,202' fill='#5d8fe6' fill-opacity='0.24'/>"
+                "<rect x='46' y='74' width='148' height='80' rx='3' fill='#0a0d13' fill-opacity='0.92' stroke='#697488' stroke-width='2.0'/>"
+                "<circle cx='88' cy='114' r='26' fill='#1d222d' stroke='#adb8cc' stroke-width='2.4'/>"
+                "<circle cx='88' cy='114' r='16' fill='none' stroke='#f58231' stroke-opacity='0.75' stroke-width='1.6' stroke-dasharray='6 4'/>"
+                "<circle cx='88' cy='114' r='7.5' fill='#f58231'/>"
+                "<circle cx='152' cy='114' r='26' fill='#1d222d' stroke='#adb8cc' stroke-width='2.4'/>"
+                "<circle cx='152' cy='114' r='16' fill='none' stroke='#5ce0b8' stroke-opacity='0.75' stroke-width='1.6' stroke-dasharray='6 4'/>"
+                "<circle cx='152' cy='114' r='7.5' fill='#5ce0b8'/>"
+                "<rect x='54' y='168' width='18' height='8' fill='#5ce0b8' fill-opacity='0.82'/>"
+                "<rect x='76' y='168' width='18' height='8' fill='#5ce0b8' fill-opacity='0.82'/>"
+                "<rect x='98' y='168' width='18' height='8' fill='#5ce0b8' fill-opacity='0.82'/>"
+                "<rect x='120' y='168' width='18' height='8' fill='#f2b949' fill-opacity='0.85'/>"
+                "<rect x='142' y='168' width='18' height='8' fill='#f2b949' fill-opacity='0.85'/>"
+                "<rect x='164' y='168' width='18' height='8' fill='#db5816' fill-opacity='0.90'/>"
                 "</svg>"
             )
         return (
@@ -7037,7 +7660,7 @@ def _font(size: float, bold: bool = False, spacing: float = 0.0) -> QFont:
 
 
 # =============================================================================
-#  5B. Theme-Cohesive Custom Vector Mouse Cursor Engine (ALL States x 7 Themes)
+#  5B. Theme-Cohesive Custom Vector Mouse Cursor Engine (ALL States x 8 Themes)
 # =============================================================================
 # Every standard Qt cursor role PLUS specialized studio tool cursors is rendered
 # from bespoke, theme-stylized multi-layer SVG vector geometry stored directly
@@ -7121,133 +7744,251 @@ _QT_SHAPE_TO_CURSOR_ROLE: Dict[Any, str] = {
 
 
 def _cursor_theme_tokens(theme_key: str) -> Dict[str, str]:
-    """Cohesive high-contrast color & geometry tokens for each theme's cursor set."""
+    """Cohesive high-contrast color, specular & geometry tokens for each of the 8 theme cursor packs."""
     k = resolve_theme_key(theme_key)
     if k == "seestation":
         return {
-            "fill1": "#11284d", "fill2": "#061124", "rim": "#eaf7ff",
-            "acc": "#4db8ff", "acc2": "#0070d1", "gem": "#9ee0ff",
-            "shadow": "#02060f", "warn": "#ff6b6b", "join": "round",
+            "fill1": "#153262", "fill2": "#061124", "rim": "#eef8ff",
+            "acc": "#54c2ff", "acc2": "#006ed1", "gem": "#c8eeff",
+            "metal": "#8ecfff", "shadow": "#02060f", "warn": "#ff6464", "join": "round",
         }
     if k == "oriental":
         return {
-            "fill1": "#1a1a1a", "fill2": "#050505", "rim": "#ffffff",
-            "acc": "#ff1810", "acc2": "#b80000", "gem": "#ffd8d2",
-            "shadow": "#000000", "warn": "#ff1810", "join": "miter",
+            "fill1": "#1d1d1d", "fill2": "#050505", "rim": "#ffffff",
+            "acc": "#ff1e14", "acc2": "#a60000", "gem": "#e3b85e",
+            "metal": "#d8a84e", "shadow": "#000000", "warn": "#ff1e14", "join": "miter",
         }
     if k == "kreatendo":
         return {
-            "fill1": "#ffffff", "fill2": "#e2f1fc", "rim": "#0f2d4d",
-            "acc": "#009ce0", "acc2": "#19b87a", "gem": "#ffbe2e",
-            "shadow": "#0b223b", "warn": "#d62d3d", "join": "round",
+            "fill1": "#ffffff", "fill2": "#dff0fc", "rim": "#0f2e4f",
+            "acc": "#009ce0", "acc2": "#14b87a", "gem": "#ffbe2e",
+            "metal": "#72caff", "shadow": "#0c223c", "warn": "#e03445", "join": "round",
         }
     if k == "mint":
         return {
-            "fill1": "#283b30", "fill2": "#141f18", "rim": "#edf7f0",
-            "acc": "#6fd678", "acc2": "#358744", "gem": "#e8ffec",
-            "shadow": "#080f0b", "warn": "#ef645b", "join": "round",
+            "fill1": "#293e32", "fill2": "#121d17", "rim": "#f0faf2",
+            "acc": "#7ed65c", "acc2": "#358c44", "gem": "#52d1c0",
+            "metal": "#c9f5be", "shadow": "#070e0a", "warn": "#ee655c", "join": "round",
         }
     if k == "timeless":
         return {
-            "fill1": "#383a42", "fill2": "#1c1e24", "rim": "#f9f2e1",
-            "acc": "#e4c685", "acc2": "#91c1b6", "gem": "#fcf6e4",
-            "shadow": "#0e0f12", "warn": "#dc7d75", "join": "round",
+            "fill1": "#3a3c45", "fill2": "#1b1d23", "rim": "#faf3e3",
+            "acc": "#e4c685", "acc2": "#91c1b6", "gem": "#fcf6e6",
+            "metal": "#c7b999", "shadow": "#0d0e12", "warn": "#dc7d75", "join": "round",
         }
     if k == "prestige":
         return {
-            "fill1": "#232b36", "fill2": "#0d1219", "rim": "#ffffff",
+            "fill1": "#212732", "fill2": "#0c0f15", "rim": "#ffffff",
             "acc": "#4c98ec", "acc2": "#1a5cb8", "gem": "#d8eeff",
-            "shadow": "#101620", "warn": "#be262a", "join": "round",
+            "metal": "#c8d2e2", "shadow": "#0d121a", "warn": "#be262a", "join": "round",
+        }
+    if k == "artwave":
+        return {
+            "fill1": "#384050", "fill2": "#151921", "rim": "#f4f0e6",
+            "acc": "#f58231", "acc2": "#5ce0b8", "gem": "#ffe2c4",
+            "metal": "#b4bfd4", "shadow": "#07090d", "warn": "#ec4e45", "join": "miter",
         }
     # Sarif Gold (Deus Ex: HR)
     return {
-        "fill1": "#29200f", "fill2": "#0f0b05", "rim": "#fff3bf",
-        "acc": "#ffc93c", "acc2": "#c97d0c", "gem": "#fff8db",
-        "shadow": "#050401", "warn": "#ff5947", "join": "miter",
+        "fill1": "#2c2210", "fill2": "#0e0a04", "rim": "#fff3bf",
+        "acc": "#ffc93c", "acc2": "#b86f09", "gem": "#fff8db",
+        "metal": "#e6b84c", "shadow": "#050401", "warn": "#ff5947", "join": "miter",
     }
 
 
-def _cursor_arrow_body(k: str, t: Dict[str, str]) -> str:
-    """SVG body of the default arrow. Every theme owns a different silhouette (not a
-    recolor); all of them keep the hotspot on the tip at viewBox (3, 2)."""
+def _cursor_arrow_body(k: str, t: Dict[str, str], mini: bool = False) -> str:
+    """Redesigned, studio-craft arrow silhouette per theme (all 8 themes).
+    Every silhouette maintains exact pinpoint tip alignment at viewBox (3, 2) and
+    renders crisp dual-plane depth + guaranteed dark/light canvas contrast.
+    `mini=True` returns a scaled-down version used by `busy` and `whats_this`."""
 
-    def shape(d: str, fill: str, rim_w: float = 1.35, halo_w: float = 2.7, join: str = "round") -> str:
+    def shape(d: str, fill: str, rim_w: float = 1.4, halo_w: float = 2.9, join: str = "round") -> str:
         return (
+            f"<path d='{d}' transform='translate(0.7,1.1)' fill='#000000' stroke='#000000' "
+            f"stroke-width='{halo_w * 0.72:.2f}' stroke-linejoin='{join}' opacity='0.28'/>"
             f"<path d='{d}' fill='{t['shadow']}' stroke='{t['shadow']}' stroke-width='{halo_w}' "
-            f"stroke-linejoin='{join}' opacity='0.92'/>"
+            f"stroke-linejoin='{join}' opacity='0.94'/>"
             f"<path d='{d}' fill='{fill}' stroke='{t['rim']}' stroke-width='{rim_w}' stroke-linejoin='{join}'/>"
         )
 
     if k == "gold":
-        # Segmented faceted wedge: a two-tone cut-gem chevron with a detached tail bar.
-        return (
-            shape("M3,2 L22.5,11.5 L12.8,14.6 L8.6,24 Z", "url(#cb)", join="miter")
-            + f"<polygon points='3,2 22.5,11.5 12.8,14.6' fill='url(#ca)' opacity='0.95'/>"
-            + f"<polygon points='3,2 8.8,4.9 6.4,8.6' fill='{t['gem']}'/>"
-            + shape("M15.2,17.2 L18.6,15.9 L22.6,23.2 L19.2,24.6 Z", "url(#ca)", rim_w=1.1, halo_w=2.4, join="miter")
+        # Deus Ex HR chamfered cyber-renaissance stealth chevron: split carbon/burnished-gold prism + tail bar
+        core = (
+            shape("M3,2 L22.2,11.6 L13.4,14.8 L9.2,24.2 Z", "url(#cb)", rim_w=1.35, halo_w=2.8, join="miter")
+            + "<polygon points='3.6,2.8 20.6,11.3 12.8,14.1' fill='url(#ca)' opacity='0.96'/>"
+            + f"<polygon points='3.8,2.9 10.6,6.4 7.8,10.2' fill='{t['gem']}' opacity='0.90'/>"
+            + f"<line x1='3.6' y1='2.8' x2='12.8' y2='14.1' stroke='{t['rim']}' stroke-width='0.75' opacity='0.85'/>"
+            + shape("M14.8,17.2 L17.9,15.8 L22.0,23.2 L18.8,24.6 Z", "url(#ca)", rim_w=1.05, halo_w=2.4, join="miter")
         )
-    if k == "oriental":
-        # Curved lacquer blade (single brush stroke) with a vermilion edge and a seal stamp.
-        return (
-            shape("M3,2 Q14.5,4.5 20.2,14.5 Q22.8,20 21.8,27 Q17.6,22.4 12.6,20.4 Q5.6,17.2 3,2 Z", "#080808", rim_w=1.2)
-            + f"<path d='M4.4,3.8 Q14,6.4 19.3,15.2 Q21.3,19.4 21.1,23.8' fill='none' stroke='{t['acc']}' "
-            f"stroke-width='1.9' stroke-linecap='round'/>"
-            + f"<rect x='3.4' y='21.0' width='5.6' height='5.6' fill='{t['shadow']}' opacity='0.9'/>"
-            + f"<rect x='4.2' y='21.8' width='4.0' height='4.0' fill='{t['acc']}' stroke='{t['rim']}' stroke-width='0.8'/>"
+    elif k == "oriental":
+        # Kuro-Urushi katana-kissaki pointer: sleek obsidian blade, pure vermilion bevel ridge & 24k kintsugi collar
+        core = (
+            shape("M3,2 L21.4,12.4 L14.4,15.4 L18.2,23.8 L14.8,25.2 L11.0,17.0 L5.8,21.8 Z", "url(#cb)", rim_w=1.35, halo_w=2.9, join="miter")
+            + "<polygon points='3.6,2.7 19.6,11.9 13.4,14.6' fill='#0e0e0e'/>"
+            + f"<path d='M3.7,2.7 L19.9,12.0' fill='none' stroke='{t['acc']}' stroke-width='2.1' stroke-linecap='square'/>"
+            + f"<line x1='11.2' y1='16.4' x2='14.8' y2='14.9' stroke='{t['gem']}' stroke-width='1.5'/>"
+            + f"<polygon points='12.2,18.0 14.9,16.8 17.5,23.2 15.1,24.2' fill='{t['acc']}' opacity='0.92'/>"
         )
+    elif k == "kreatendo":
+        # Nintendo Wii / Wii U / 3DS glazed-porcelain pointer: rounded tactile silhouette, top sheen & aqua jewel
+        d = "M3.8,2.8 L3.8,20.8 L8.8,16.5 L12.4,24.4 L16.2,22.7 L12.6,15.0 L19.4,14.8 Z"
+        core = (
+            f"<path d='{d}' transform='translate(0.9,1.4)' fill='#0b223b' stroke='#0b223b' stroke-width='3.2' stroke-linejoin='round' opacity='0.28'/>"
+            f"<path d='{d}' fill='{t['rim']}' stroke='{t['rim']}' stroke-width='3.6' stroke-linejoin='round'/>"
+            f"<path d='{d}' fill='url(#cb)' stroke='#ffffff' stroke-width='1.0' stroke-linejoin='round'/>"
+            "<polygon points='4.8,4.6 4.8,13.6 12.8,10.0' fill='#ffffff' opacity='0.78'/>"
+            "<circle cx='8.4' cy='12.0' r='2.3' fill='#009ce0'/>"
+            "<circle cx='7.7' cy='11.3' r='0.8' fill='#ffffff'/>"
+            "<circle cx='12.1' cy='13.2' r='1.1' fill='#14b87a'/>"
+        )
+    elif k == "mint":
+        # Sleek sculpted botanical leaf-dart pointer (ergonomic directional tip + central mint vein + dewdrop)
+        core = (
+            shape("M3,2 C10.8,3.2 18.2,7.8 21.8,13.4 L14.0,15.2 L17.6,23.2 L14.4,24.6 L10.8,16.6 L6.2,21.6 C4.4,15.6 3.2,9.2 3,2 Z", "url(#cb)", rim_w=1.35, halo_w=2.8)
+            + "<path d='M3.8,3.0 C10.4,4.2 16.8,8.0 20.1,12.8 L13.1,14.4 Z' fill='url(#ca)' opacity='0.94'/>"
+            + f"<path d='M4.2,3.4 Q9.4,9.6 13.0,14.6' fill='none' stroke='{t['metal']}' stroke-width='1.15' stroke-linecap='round'/>"
+            + f"<circle cx='8.8' cy='11.8' r='1.5' fill='{t['gem']}'/>"
+            + "<circle cx='8.3' cy='11.3' r='0.55' fill='#ffffff'/>"
+        )
+    elif k == "timeless":
+        # Atmospheric architectural sanctuary compass-nib: twilight slate, pale sunlit-ochre plane & celadon inlay
+        core = (
+            shape("M3,2 L21.0,12.2 L13.4,14.8 L16.2,24.0 L13.2,25.0 L10.4,16.0 L5.8,21.2 Z", "url(#cb)", rim_w=1.3, halo_w=2.8)
+            + "<polygon points='3.8,2.9 19.4,11.9 12.6,14.2' fill='url(#ca)' opacity='0.90'/>"
+            + f"<line x1='3.8' y1='2.9' x2='13.6' y2='22.6' stroke='{t['gem']}' stroke-width='0.95' opacity='0.88'/>"
+            + f"<circle cx='10.2' cy='12.8' r='1.65' fill='{t['acc2']}' stroke='{t['rim']}' stroke-width='0.7'/>"
+        )
+    elif k == "prestige":
+        # Classic OS X / macOS precision pointer: razor-crisp jet body, bright pure-white rim & subtle sheen
+        d = "M3.2,2.2 L3.2,22.8 L8.4,18.2 L12.0,26.8 L15.4,25.3 L11.8,16.9 L18.8,16.9 Z"
+        core = (
+            f"<path d='{d}' transform='translate(1.0,1.5)' fill='#000000' stroke='#000000' stroke-width='1.9' stroke-linejoin='round' opacity='0.32'/>"
+            f"<path d='{d}' fill='#101318' stroke='#1b2028' stroke-width='3.5' stroke-linejoin='round' opacity='0.88'/>"
+            f"<path d='{d}' fill='#101318' stroke='#ffffff' stroke-width='1.85' stroke-linejoin='round'/>"
+            "<polygon points='4.7,5.2 4.7,14.8 10.6,10.4' fill='#ffffff' opacity='0.18'/>"
+            "<circle cx='7.4' cy='13.6' r='1.15' fill='#54a4f5' opacity='0.88'/>"
+        )
+    elif k == "artwave":
+        # 1980s industrial hi-fi / wedge-coupe / OVA cockpit pointer: asymmetric chamfered titanium + silver wing + persimmon & VFD-mint trim
+        core = (
+            shape("M3,2 L22.2,11.8 L19.6,14.6 L13.8,15.2 L17.8,23.6 L14.2,25.0 L10.2,16.6 L6.2,20.8 L3.8,18.4 Z", "url(#cb)", rim_w=1.35, halo_w=2.9, join="miter")
+            + f"<polygon points='3.8,2.9 20.6,11.6 18.6,13.6 12.6,14.2' fill='{t['metal']}' opacity='0.92'/>"
+            + f"<polygon points='3.8,2.9 13.4,7.9 10.2,10.8 4.4,7.4' fill='{t['acc']}'/>"
+            + f"<line x1='5.6' y1='11.0' x2='11.4' y2='11.0' stroke='{t['acc2']}' stroke-width='1.35'/>"
+            + f"<line x1='5.6' y1='13.6' x2='9.6' y2='13.6' stroke='{t['gem']}' stroke-width='1.0' opacity='0.85'/>"
+        )
+    else:
+        # SeeStation: PS3 XMB / PS Vita sculpted crystal-sapphire prism dart + floating glowing azure orb
+        core = (
+            shape("M3,2 L21.6,12.2 Q22.6,12.9 21.4,13.6 L13.6,15.5 L11.0,23.2 Q10.5,24.4 9.7,23.2 Z", "url(#cb)", rim_w=1.4, halo_w=2.9)
+            + "<polygon points='4.4,3.8 19.2,12.3 12.5,14.1' fill='url(#ca)' opacity='0.95'/>"
+            + "<polygon points='4.6,4.2 12.0,8.5 9.8,15.2 6.8,11.8' fill='#ffffff' opacity='0.26'/>"
+            + f"<circle cx='18.2' cy='21.0' r='3.7' fill='{t['shadow']}' opacity='0.90'/>"
+            + f"<circle cx='18.2' cy='21.0' r='2.6' fill='url(#ca)' stroke='{t['rim']}' stroke-width='0.95'/>"
+            + "<circle cx='17.4' cy='20.2' r='0.85' fill='#ffffff'/>"
+        )
+
+    if mini:
+        return f"<g transform='translate(3,2) scale(0.76) translate(-3,-2)'>{core}</g>"
+    return core
+
+
+def _cursor_wait_body(k: str, t: Dict[str, str], cx: float = 16.0, cy: float = 16.0, rad: float = 10.0) -> str:
+    """Bespoke theme-coherent waiting spinner medallion (used full-size in `wait` and compact in `busy`)."""
+    r_bg = rad + 1.4
     if k == "kreatendo":
-        # Chubby upright pointer: thick rounded navy outline around a porcelain body.
-        d = "M3.9,2.9 L3.9,20.5 L8.9,16.3 L12.3,23.9 L15.9,22.3 L12.5,14.9 L18.9,14.7 Z"
-        return (
-            f"<path d='{d}' fill='{t['shadow']}' stroke='{t['shadow']}' stroke-width='5.2' stroke-linejoin='round' opacity='0.35'/>"
-            f"<path d='{d}' fill='{t['rim']}' stroke='{t['rim']}' stroke-width='3.4' stroke-linejoin='round'/>"
-            f"<path d='{d}' fill='url(#cb)' stroke='#ffffff' stroke-width='0.8' stroke-linejoin='round'/>"
-            f"<circle cx='7.5' cy='11.7' r='2.0' fill='#009ce0'/>"
-            f"<circle cx='6.9' cy='11.1' r='0.7' fill='#ffffff'/>"
+        dots = (
+            (cx, cy - rad * 0.62, "#009ce0"),
+            (cx + rad * 0.62, cy, "#e63b4b"),
+            (cx, cy + rad * 0.62, "#f5a800"),
+            (cx - rad * 0.62, cy, "#14b87a"),
         )
-    if k == "mint":
-        # Veined leaf on a short stem.
+        dr = max(1.6, rad * 0.24)
+        pips = "".join(f"<circle cx='{x:.2f}' cy='{y:.2f}' r='{dr:.2f}' fill='{c}' stroke='#ffffff' stroke-width='0.7'/>" for x, y, c in dots)
         return (
-            f"<path d='M21.0,20.6 L26.0,26.4' stroke='{t['shadow']}' stroke-width='4.2' stroke-linecap='round'/>"
-            f"<path d='M21.0,20.6 L26.0,26.4' stroke='{t['rim']}' stroke-width='2.6' stroke-linecap='round'/>"
-            f"<path d='M21.0,20.6 L26.0,26.4' stroke='{t['acc2']}' stroke-width='1.3' stroke-linecap='round'/>"
-            + shape("M3,2 C12.5,1.6 21.6,8.6 22,21.6 C14.4,22 3.4,14.2 3,2 Z", "url(#ca)")
-            + f"<path d='M4.8,3.8 Q12,10 20.4,20.2' fill='none' stroke='{t['fill2']}' stroke-width='1.1' stroke-linecap='round'/>"
-            + f"<path d='M9.4,8.6 L13.6,7.4 M13.4,12.6 L18,11.8 M8.6,9.4 L7.6,13.6 M12.6,13.6 L11.8,18' "
-            f"fill='none' stroke='{t['fill2']}' stroke-width='0.8' stroke-linecap='round' opacity='0.8'/>"
-        )
-    if k == "timeless":
-        # Quill feather: nib at the hotspot, ochre shaft, soft barbs.
-        return (
-            shape("M3,2 L8.8,4.8 C15.4,7.4 21.2,13.4 23.4,21.4 L25.6,27.6 L19.8,24.2 C13.2,21.6 7.8,15.4 5.4,8.4 Z", "url(#cb)", rim_w=1.25)
-            + f"<path d='M3.8,3 L24.6,26.6' fill='none' stroke='{t['acc']}' stroke-width='1.3' stroke-linecap='round'/>"
-            + f"<path d='M9.5,8.5 L8.2,12.6 M13.4,12.2 L11.6,17 M17.2,16.4 L15.6,20.6 M11,9.2 L15,8.4 "
-            f"M15,13.2 L19.2,12.8 M18.6,17.6 L21.8,17.8' fill='none' stroke='{t['gem']}' stroke-width='0.7' "
-            f"stroke-linecap='round' opacity='0.75'/>"
+            f"<circle cx='{cx:.2f}' cy='{cy:.2f}' r='{r_bg:.2f}' fill='{t['shadow']}' opacity='0.36'/>"
+            f"<circle cx='{cx:.2f}' cy='{cy:.2f}' r='{rad:.2f}' fill='#ffffff' stroke='{t['rim']}' stroke-width='1.5'/>"
+            + pips
         )
     if k == "prestige":
-        # Classic sharp desktop arrow: black body, crisp white outline, soft offset shadow.
-        d = "M3.2,2.2 L3.2,22.6 L8.2,18.2 L11.8,26.6 L15.2,25.2 L11.6,17 L18.4,17 Z"
+        spokes = []
+        for si in range(8):
+            op = 0.28 + 0.72 * ((si + 1) / 8.0)
+            sc = "#2b7ce0" if si >= 5 else "#56667c"
+            spokes.append(
+                f"<line x1='{cx:.2f}' y1='{cy - rad * 0.74:.2f}' x2='{cx:.2f}' y2='{cy - rad * 0.34:.2f}' "
+                f"stroke='{sc}' stroke-opacity='{op:.2f}' stroke-width='{max(1.3, rad * 0.19):.2f}' "
+                f"stroke-linecap='round' transform='rotate({si * 45} {cx:.2f} {cy:.2f})'/>"
+            )
         return (
-            f"<path d='{d}' transform='translate(0.9,1.4)' fill='#000000' stroke='#000000' stroke-width='1.6' "
-            f"stroke-linejoin='round' opacity='0.30'/>"
-            f"<path d='{d}' fill='#101216' stroke='#1a1d22' stroke-width='3.3' stroke-linejoin='round' opacity='0.85'/>"
-            f"<path d='{d}' fill='#101216' stroke='#ffffff' stroke-width='1.7' stroke-linejoin='round'/>"
-            f"<polygon points='4.7,5.8 4.7,13.2 9.2,9.9' fill='#ffffff' opacity='0.16'/>"
+            f"<circle cx='{cx:.2f}' cy='{cy:.2f}' r='{r_bg:.2f}' fill='{t['shadow']}' opacity='0.45'/>"
+            f"<circle cx='{cx:.2f}' cy='{cy:.2f}' r='{rad:.2f}' fill='#edf2f8' stroke='#ffffff' stroke-width='1.4'/>"
+            f"<circle cx='{cx:.2f}' cy='{cy:.2f}' r='{rad:.2f}' fill='none' stroke='#78869c' stroke-width='0.8'/>"
+            + "".join(spokes)
         )
-    # SeeStation: tail-less glass dart with a trailing light orb.
+    if k == "artwave":
+        # 1980s machined aluminum 3-spoke tape capstan + persimmon & VFD-mint arcs
+        s1 = rad * 0.72
+        s2 = rad * 0.28
+        sp = "".join(
+            f"<line x1='{cx:.2f}' y1='{cy - s1:.2f}' x2='{cx:.2f}' y2='{cy - s2:.2f}' stroke='{t['metal']}' "
+            f"stroke-width='{max(1.3, rad * 0.18):.2f}' transform='rotate({a} {cx:.2f} {cy:.2f})'/>"
+            for a in (0, 120, 240)
+        )
+        return (
+            f"<circle cx='{cx:.2f}' cy='{cy:.2f}' r='{r_bg:.2f}' fill='{t['shadow']}' opacity='0.92'/>"
+            f"<circle cx='{cx:.2f}' cy='{cy:.2f}' r='{rad:.2f}' fill='url(#cb)' stroke='{t['rim']}' stroke-width='1.25'/>"
+            f"<path d='M{cx:.2f},{cy - rad * 0.80:.2f} A{rad * 0.80:.2f},{rad * 0.80:.2f} 0 0 1 {cx + rad * 0.80:.2f},{cy:.2f}' "
+            f"fill='none' stroke='{t['acc']}' stroke-width='{max(1.7, rad * 0.22):.2f}'/>"
+            f"<path d='M{cx:.2f},{cy + rad * 0.80:.2f} A{rad * 0.80:.2f},{rad * 0.80:.2f} 0 0 1 {cx - rad * 0.80:.2f},{cy:.2f}' "
+            f"fill='none' stroke='{t['acc2']}' stroke-width='{max(1.5, rad * 0.19):.2f}'/>"
+            + sp
+            + f"<circle cx='{cx:.2f}' cy='{cy:.2f}' r='{max(1.5, rad * 0.22):.2f}' fill='{t['acc']}' stroke='{t['gem']}' stroke-width='0.7'/>"
+        )
+    if k == "gold":
+        pts = " ".join(
+            f"{cx + rad * math.cos(math.radians(60 * i - 30)):.2f},{cy + rad * math.sin(math.radians(60 * i - 30)):.2f}"
+            for i in range(6)
+        )
+        return (
+            f"<polygon points='{pts}' fill='{t['shadow']}' stroke='{t['shadow']}' stroke-width='2.6' stroke-linejoin='miter'/>"
+            f"<polygon points='{pts}' fill='url(#cb)' stroke='{t['rim']}' stroke-width='1.2' stroke-linejoin='miter'/>"
+            f"<path d='M{cx:.2f},{cy - rad * 0.68:.2f} A{rad * 0.68:.2f},{rad * 0.68:.2f} 0 0 1 {cx + rad * 0.68:.2f},{cy:.2f}' "
+            f"fill='none' stroke='{t['acc']}' stroke-width='{max(1.7, rad * 0.22):.2f}'/>"
+            f"<polygon points='{cx:.2f},{cy - rad * 0.38:.2f} {cx + rad * 0.34:.2f},{cy + rad * 0.28:.2f} {cx - rad * 0.34:.2f},{cy + rad * 0.28:.2f}' fill='{t['acc']}'/>"
+        )
+    if k == "oriental":
+        return (
+            f"<circle cx='{cx:.2f}' cy='{cy:.2f}' r='{r_bg:.2f}' fill='{t['shadow']}' opacity='0.94'/>"
+            f"<circle cx='{cx:.2f}' cy='{cy:.2f}' r='{rad:.2f}' fill='#080808' stroke='{t['rim']}' stroke-width='1.15'/>"
+            f"<path d='M{cx:.2f},{cy - rad * 0.72:.2f} A{rad * 0.72:.2f},{rad * 0.72:.2f} 0 1 1 {cx - rad * 0.56:.2f},{cy + rad * 0.46:.2f}' "
+            f"fill='none' stroke='{t['acc']}' stroke-width='{max(1.9, rad * 0.24):.2f}' stroke-linecap='square'/>"
+            f"<polygon points='{cx:.2f},{cy - rad * 0.30:.2f} {cx + rad * 0.30:.2f},{cy:.2f} {cx:.2f},{cy + rad * 0.30:.2f} {cx - rad * 0.30:.2f},{cy:.2f}' fill='{t['gem']}'/>"
+        )
+    if k == "timeless":
+        return (
+            f"<circle cx='{cx:.2f}' cy='{cy:.2f}' r='{r_bg:.2f}' fill='{t['shadow']}' opacity='0.88'/>"
+            f"<circle cx='{cx:.2f}' cy='{cy:.2f}' r='{rad:.2f}' fill='url(#cb)' stroke='{t['rim']}' stroke-width='1.2'/>"
+            f"<circle cx='{cx:.2f}' cy='{cy:.2f}' r='{rad * 0.66:.2f}' fill='none' stroke='{t['acc2']}' stroke-width='1.2' stroke-dasharray='3.5 2.5'/>"
+            f"<path d='M{cx:.2f},{cy - rad * 0.78:.2f} A{rad * 0.78:.2f},{rad * 0.78:.2f} 0 0 1 {cx + rad * 0.78:.2f},{cy:.2f}' "
+            f"fill='none' stroke='{t['acc']}' stroke-width='{max(1.6, rad * 0.20):.2f}' stroke-linecap='round'/>"
+            f"<polygon points='{cx:.2f},{cy - rad * 0.28:.2f} {cx + rad * 0.28:.2f},{cy:.2f} {cx:.2f},{cy + rad * 0.28:.2f} {cx - rad * 0.28:.2f},{cy:.2f}' fill='{t['gem']}'/>"
+        )
+    # SeeStation & Mint Serenity: luminous dual-arc orbital ring with glowing core orb
     return (
-        shape("M3,2 L21.4,12.4 Q22.4,13.2 21.2,13.8 L13.6,15.6 L11.2,23 Q10.7,24.2 9.9,23.1 Z", "url(#cb)")
-        + f"<polygon points='5.4,5 17.8,12.4 12,13.8 10,19.6' fill='url(#ca)' opacity='0.9'/>"
-        + f"<circle cx='17.8' cy='20.8' r='3.6' fill='{t['shadow']}' opacity='0.9'/>"
-        + f"<circle cx='17.8' cy='20.8' r='2.5' fill='url(#ca)' stroke='{t['rim']}' stroke-width='0.9'/>"
-        + f"<circle cx='17.0' cy='20.0' r='0.8' fill='#ffffff'/>"
+        f"<circle cx='{cx:.2f}' cy='{cy:.2f}' r='{r_bg:.2f}' fill='{t['shadow']}' opacity='0.90'/>"
+        f"<circle cx='{cx:.2f}' cy='{cy:.2f}' r='{rad:.2f}' fill='url(#cb)' stroke='{t['rim']}' stroke-width='1.3'/>"
+        f"<path d='M{cx:.2f},{cy - rad * 0.78:.2f} A{rad * 0.78:.2f},{rad * 0.78:.2f} 0 0 1 {cx + rad * 0.78:.2f},{cy:.2f}' "
+        f"fill='none' stroke='{t['acc']}' stroke-width='{max(1.8, rad * 0.24):.2f}' stroke-linecap='round'/>"
+        f"<path d='M{cx:.2f},{cy + rad * 0.78:.2f} A{rad * 0.78:.2f},{rad * 0.78:.2f} 0 0 1 {cx - rad * 0.78:.2f},{cy:.2f}' "
+        f"fill='none' stroke='{t['gem'] if k == 'mint' else t['acc2']}' stroke-width='{max(1.6, rad * 0.21):.2f}' stroke-linecap='round'/>"
+        f"<circle cx='{cx:.2f}' cy='{cy:.2f}' r='{max(1.6, rad * 0.24):.2f}' fill='url(#ca)' stroke='{t['rim']}' stroke-width='0.75'/>"
     )
 
 
 def build_cursor_svg(role: str, theme_key: Optional[str] = None) -> str:
-    """Build a crisp, theme-stylized 32x32 vector SVG for the requested cursor state.
-    Every cursor carries a dark halo + luminous rim + theme accent core so it stays
+    """Build a crisp, theme-stylized 32x32 vector SVG for the requested cursor state (8 themes x 22 roles).
+    Every cursor carries a dark halo + luminous rim + multi-plane specular fill so it stays
     effortlessly legible over both dark chrome and bright artwork."""
     k = resolve_theme_key(theme_key or C.get("key", "seestation"))
     t = _cursor_theme_tokens(k)
@@ -7260,143 +8001,172 @@ def build_cursor_svg(role: str, theme_key: Optional[str] = None) -> str:
         "</linearGradient>"
         f"<linearGradient id='ca' x1='0%' y1='0%' x2='100%' y2='100%'>"
         f"<stop offset='0%' stop-color='{t['gem']}'/>"
-        f"<stop offset='45%' stop-color='{t['acc']}'/>"
+        f"<stop offset='48%' stop-color='{t['acc']}'/>"
         f"<stop offset='100%' stop-color='{t['acc2']}'/>"
         "</linearGradient>"
         "</defs>"
     )
     join = t["join"]
+    is_angular = k in ("gold", "oriental", "artwave")
 
     def _wrap(body: str) -> str:
         return f"<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'>{defs}{body}</svg>"
 
-    # ---- 1. Default Pointer Arrow: a different silhouette for every theme ----
+    # ---- 1. Default Pointer Arrow: a distinct bespoke silhouette for every theme ----
     if r == "arrow":
         return _wrap(_cursor_arrow_body(k, t))
 
-    # ---- 2. Interactive Pointing Hand ----
+    # ---- 2. Interactive Pointing Hand (Theme-Tailored Gloves & Cuffs) ----
     if r == "pointer":
-        glint = (
-            "<circle cx='10.2' cy='4.5' r='2.1' fill='#ffd43b' opacity='0.92'/>"
-            if k == "kreatendo"
-            else f"<circle cx='10.2' cy='4.5' r='1.6' fill='{t['acc']}'/>"
+        hand_d = (
+            "M10.2,3.0 C11.8,3.0 12.6,4.0 12.6,5.6 L12.6,12.2 C13.5,11.6 14.8,11.7 15.6,12.7 "
+            "C16.6,12.1 18.0,12.3 18.7,13.3 C19.8,12.9 21.4,13.6 21.4,15.5 L21.4,21.0 "
+            "C21.4,24.8 18.6,27.8 14.4,27.8 C10.6,27.8 8.3,25.5 6.5,22.1 L4.4,18.2 "
+            "C3.7,16.8 4.4,15.2 5.8,14.9 C6.9,14.7 7.7,15.4 8.2,16.4 L8.2,5.6 C8.2,4.0 8.8,3.0 10.2,3.0 Z"
         )
+        if k == "kreatendo":
+            # Iconic crisp white rounded Nintendo / Wii pointer glove with sky-blue fingertip & cuff trim
+            body = (
+                f"<path d='{hand_d}' transform='translate(0.9,1.3)' fill='#0c223c' stroke='#0c223c' stroke-width='2.6' opacity='0.28'/>"
+                f"<path d='{hand_d}' fill='#ffffff' stroke='#0f2e4f' stroke-width='3.2' stroke-linejoin='round'/>"
+                f"<path d='{hand_d}' fill='url(#cb)' stroke='#ffffff' stroke-width='0.7' stroke-linejoin='round'/>"
+                "<line x1='12.5' y1='13.2' x2='12.5' y2='17.8' stroke='#6690b8' stroke-width='1.1' stroke-linecap='round'/>"
+                "<line x1='15.5' y1='13.4' x2='15.5' y2='18.0' stroke='#6690b8' stroke-width='1.1' stroke-linecap='round'/>"
+                "<line x1='18.4' y1='14.2' x2='18.4' y2='18.2' stroke='#6690b8' stroke-width='1.1' stroke-linecap='round'/>"
+                "<rect x='10.2' y='24.4' width='8.8' height='2.3' rx='1.1' fill='#009ce0'/>"
+                "<circle cx='10.3' cy='4.8' r='1.7' fill='#14b87a' stroke='#ffffff' stroke-width='0.6'/>"
+            )
+            return _wrap(body)
+        if k == "prestige":
+            # Classic OS X crisp white gloved hand with articulated finger creases & Aqua cuff pip
+            body = (
+                f"<path d='{hand_d}' transform='translate(0.9,1.3)' fill='#000000' stroke='#000000' stroke-width='2.2' opacity='0.28'/>"
+                f"<path d='{hand_d}' fill='#ffffff' stroke='#141922' stroke-width='2.9' stroke-linejoin='round'/>"
+                f"<path d='{hand_d}' fill='#f7f9fc' stroke='#141922' stroke-width='1.35' stroke-linejoin='round'/>"
+                "<line x1='12.5' y1='13.2' x2='12.5' y2='18.2' stroke='#2b3442' stroke-width='1.15' stroke-linecap='round'/>"
+                "<line x1='15.6' y1='13.4' x2='15.6' y2='18.4' stroke='#2b3442' stroke-width='1.15' stroke-linecap='round'/>"
+                "<line x1='18.5' y1='14.2' x2='18.5' y2='18.4' stroke='#2b3442' stroke-width='1.15' stroke-linecap='round'/>"
+                "<rect x='10.4' y='24.3' width='8.4' height='2.2' rx='1.0' fill='#2b7ce0'/>"
+            )
+            return _wrap(body)
+        # Sculpted theme-coordinated pointing hand with bespoke wrist cuff & fingertip accent
+        cuff_col = t["acc2"] if k == "artwave" else t["acc"]
         body = (
-            f"<path d='M10.2,3.0 C11.8,3.0 12.6,4.0 12.6,5.6 L12.6,12.2 C13.5,11.6 14.8,11.7 15.6,12.7 "
-            f"C16.6,12.1 18.0,12.3 18.7,13.3 C19.8,12.9 21.4,13.6 21.4,15.5 L21.4,21.2 "
-            f"C21.4,25.2 18.5,28.2 14.2,28.2 C10.4,28.2 8.2,25.8 6.4,22.4 L4.3,18.4 "
-            f"C3.6,17.0 4.3,15.4 5.7,15.1 C6.8,14.9 7.6,15.6 8.2,16.5 L8.2,5.6 C8.2,4.0 8.8,3.0 10.2,3.0 Z' "
-            f"fill='{t['shadow']}' stroke='{t['shadow']}' stroke-width='2.6' stroke-linejoin='{join}'/>"
-            f"<path d='M10.2,3.0 C11.8,3.0 12.6,4.0 12.6,5.6 L12.6,12.2 C13.5,11.6 14.8,11.7 15.6,12.7 "
-            f"C16.6,12.1 18.0,12.3 18.7,13.3 C19.8,12.9 21.4,13.6 21.4,15.5 L21.4,21.2 "
-            f"C21.4,25.2 18.5,28.2 14.2,28.2 C10.4,28.2 8.2,25.8 6.4,22.4 L4.3,18.4 "
-            f"C3.6,17.0 4.3,15.4 5.7,15.1 C6.8,14.9 7.6,15.6 8.2,16.5 L8.2,5.6 C8.2,4.0 8.8,3.0 10.2,3.0 Z' "
-            f"fill='url(#cb)' stroke='{t['rim']}' stroke-width='1.4' stroke-linejoin='{join}'/>"
-            f"<path d='M11.6,17.0 L18.4,17.0 L17.6,24.4 C16.8,25.6 15.6,26.2 14.2,26.2 C12.4,26.2 11.4,25.2 10.6,23.6 Z' "
-            f"fill='url(#ca)' opacity='0.78'/>"
-            f"{glint}"
+            f"<path d='{hand_d}' transform='translate(0.7,1.1)' fill='#000000' stroke='#000000' stroke-width='2.2' opacity='0.28'/>"
+            f"<path d='{hand_d}' fill='{t['shadow']}' stroke='{t['shadow']}' stroke-width='2.8' stroke-linejoin='{join}'/>"
+            f"<path d='{hand_d}' fill='url(#cb)' stroke='{t['rim']}' stroke-width='1.4' stroke-linejoin='{join}'/>"
+            f"<path d='M11.4,17.2 L18.4,17.2 L17.6,24.0 C16.8,25.2 15.6,25.8 14.2,25.8 C12.4,25.8 11.4,24.8 10.6,23.2 Z' "
+            f"fill='url(#ca)' opacity='0.82'/>"
+            f"<line x1='12.6' y1='12.8' x2='12.6' y2='17.0' stroke='{t['rim']}' stroke-width='0.95' opacity='0.72'/>"
+            f"<line x1='15.6' y1='13.2' x2='15.6' y2='17.0' stroke='{t['rim']}' stroke-width='0.95' opacity='0.72'/>"
+            f"<rect x='10.4' y='24.4' width='8.2' height='2.2' rx='{0.4 if is_angular else 1.1}' fill='{cuff_col}' stroke='{t['rim']}' stroke-width='0.5'/>"
+            f"<circle cx='10.3' cy='4.7' r='1.6' fill='{t['acc']}' stroke='{t['gem']}' stroke-width='0.55'/>"
         )
         return _wrap(body)
 
     # ---- 3. Text Insertion I-Beam ----
     if r == "ibeam":
-        cap_style = (
-            f"<polygon points='10,4 22,4 19,7.5 13,7.5' fill='{t['acc']}' stroke='{t['rim']}' stroke-width='0.9'/>"
-            f"<polygon points='10,28 22,28 19,24.5 13,24.5' fill='{t['acc']}' stroke='{t['rim']}' stroke-width='0.9'/>"
-            if k in ("gold", "oriental")
-            else (
-                f"<path d='M10.5,5.0 Q16,7.4 21.5,5.0' fill='none' stroke='{t['acc']}' stroke-width='2.2' stroke-linecap='round'/>"
-                f"<path d='M10.5,27.0 Q16,24.6 21.5,27.0' fill='none' stroke='{t['acc2'] if k == 'kreatendo' else t['acc']}' stroke-width='2.2' stroke-linecap='round'/>"
+        if is_angular:
+            cap_style = (
+                f"<polygon points='9.5,4 22.5,4 19.5,7.4 12.5,7.4' fill='{t['acc']}' stroke='{t['rim']}' stroke-width='0.9'/>"
+                f"<polygon points='9.5,28 22.5,28 19.5,24.6 12.5,24.6' fill='{t['acc2'] if k == 'artwave' else t['acc']}' stroke='{t['rim']}' stroke-width='0.9'/>"
             )
-        )
+        elif k == "prestige":
+            cap_style = (
+                "<line x1='10.8' y1='5.0' x2='21.2' y2='5.0' stroke='#ffffff' stroke-width='3.2' stroke-linecap='round'/>"
+                "<line x1='10.8' y1='27.0' x2='21.2' y2='27.0' stroke='#ffffff' stroke-width='3.2' stroke-linecap='round'/>"
+                "<line x1='11.2' y1='5.0' x2='20.8' y2='5.0' stroke='#101318' stroke-width='1.7' stroke-linecap='round'/>"
+                "<line x1='11.2' y1='27.0' x2='20.8' y2='27.0' stroke='#101318' stroke-width='1.7' stroke-linecap='round'/>"
+            )
+        else:
+            cap_style = (
+                f"<path d='M10.2,4.8 Q16,7.6 21.8,4.8' fill='none' stroke='{t['acc']}' stroke-width='2.3' stroke-linecap='round'/>"
+                f"<path d='M10.2,27.2 Q16,24.4 21.8,27.2' fill='none' stroke='{t['acc2'] if k in ('kreatendo', 'timeless', 'mint') else t['acc']}' stroke-width='2.3' stroke-linecap='round'/>"
+            )
         body = (
-            f"<line x1='16' y1='5' x2='16' y2='27' stroke='{t['shadow']}' stroke-width='4.2' stroke-linecap='round'/>"
-            f"<line x1='10' y1='5' x2='22' y2='5' stroke='{t['shadow']}' stroke-width='3.8' stroke-linecap='round'/>"
-            f"<line x1='10' y1='27' x2='22' y2='27' stroke='{t['shadow']}' stroke-width='3.8' stroke-linecap='round'/>"
-            f"<line x1='16' y1='5.5' x2='16' y2='26.5' stroke='{t['rim']}' stroke-width='1.8' stroke-linecap='round'/>"
+            f"<line x1='16' y1='4.8' x2='16' y2='27.2' stroke='{t['shadow']}' stroke-width='4.4' stroke-linecap='round'/>"
+            f"<line x1='9.8' y1='4.8' x2='22.2' y2='4.8' stroke='{t['shadow']}' stroke-width='3.8' stroke-linecap='round'/>"
+            f"<line x1='9.8' y1='27.2' x2='22.2' y2='27.2' stroke='{t['shadow']}' stroke-width='3.8' stroke-linecap='round'/>"
+            f"<line x1='16' y1='5.4' x2='16' y2='26.6' stroke='{t['rim']}' stroke-width='1.9' stroke-linecap='round'/>"
             f"{cap_style}"
-            f"<line x1='13.2' y1='16' x2='18.8' y2='16' stroke='{t['gem']}' stroke-width='1.4' stroke-linecap='round'/>"
+            f"<line x1='13.0' y1='16' x2='19.0' y2='16' stroke='{t['gem']}' stroke-width='1.5' stroke-linecap='round'/>"
         )
         return _wrap(body)
 
     # ---- 4. Precision Optical Crosshair ----
     if r == "cross":
-        ring = (
-            f"<polygon points='16,8.5 23.5,16 16,23.5 8.5,16' fill='none' stroke='{t['acc']}' stroke-width='1.3'/>"
-            if k in ("gold", "oriental")
-            else f"<circle cx='16' cy='16' r='6.8' fill='none' stroke='{t['acc']}' stroke-width='1.35'/>"
-        )
+        if k == "artwave":
+            ring = (
+                f"<path d='M9.5,12.5 L9.5,9.5 L12.5,9.5 M19.5,9.5 L22.5,9.5 L22.5,12.5 "
+                f"M22.5,19.5 L22.5,22.5 L19.5,22.5 M12.5,22.5 L9.5,22.5 L9.5,19.5' "
+                f"fill='none' stroke='{t['acc']}' stroke-width='1.5'/>"
+                f"<circle cx='16' cy='16' r='5.0' fill='none' stroke='{t['acc2']}' stroke-width='1.0' opacity='0.85'/>"
+            )
+        elif k in ("gold", "oriental"):
+            ring = f"<polygon points='16,8.2 23.8,16 16,23.8 8.2,16' fill='none' stroke='{t['acc']}' stroke-width='1.45'/>"
+        elif k == "timeless":
+            ring = (
+                f"<circle cx='16' cy='16' r='7.4' fill='none' stroke='{t['acc']}' stroke-width='1.25'/>"
+                f"<circle cx='16' cy='16' r='4.6' fill='none' stroke='{t['acc2']}' stroke-width='1.0' stroke-dasharray='2.5 2.0'/>"
+            )
+        else:
+            ring = f"<circle cx='16' cy='16' r='6.8' fill='none' stroke='{t['acc']}' stroke-width='1.45'/>"
         body = (
-            f"<path d='M16,3 L16,11.5 M16,20.5 L16,29 M3,16 L11.5,16 M20.5,16 L29,16' "
-            f"stroke='{t['shadow']}' stroke-width='3.8' stroke-linecap='round'/>"
-            f"<path d='M16,3 L16,11.5 M16,20.5 L16,29 M3,16 L11.5,16 M20.5,16 L29,16' "
-            f"stroke='{t['rim']}' stroke-width='1.7' stroke-linecap='round'/>"
+            f"<path d='M16,2.8 L16,11.2 M16,20.8 L16,29.2 M2.8,16 L11.2,16 M20.8,16 L29.2,16' "
+            f"stroke='{t['shadow']}' stroke-width='4.0' stroke-linecap='round'/>"
+            f"<path d='M16,2.8 L16,11.2 M16,20.8 L16,29.2 M2.8,16 L11.2,16 M20.8,16 L29.2,16' "
+            f"stroke='{t['rim']}' stroke-width='1.75' stroke-linecap='round'/>"
             f"{ring}"
-            f"<circle cx='16' cy='16' r='1.7' fill='{t['gem']}' stroke='{t['shadow']}' stroke-width='0.8'/>"
+            f"<circle cx='16' cy='16' r='1.75' fill='{t['gem']}' stroke='{t['shadow']}' stroke-width='0.85'/>"
         )
         return _wrap(body)
 
-    # ---- 5. Wait / Hourglass-Orb Cursor ----
+    # ---- 5. Wait / Theme Signature Spinner Cursor ----
     if r == "wait":
-        body = (
-            f"<circle cx='16' cy='16' r='11.5' fill='{t['shadow']}' opacity='0.88'/>"
-            f"<circle cx='16' cy='16' r='10.2' fill='url(#cb)' stroke='{t['rim']}' stroke-width='1.4'/>"
-            f"<path d='M16,6.8 A9.2,9.2 0 0 1 25.2,16' fill='none' stroke='{t['acc']}' stroke-width='2.6' stroke-linecap='round'/>"
-            f"<path d='M16,25.2 A9.2,9.2 0 0 1 6.8,16' fill='none' stroke='{t['acc2']}' stroke-width='2.6' stroke-linecap='round'/>"
-            f"<polygon points='12.2,11.5 19.8,11.5 16,16 19.8,20.5 12.2,20.5 16,16' fill='url(#ca)' stroke='{t['rim']}' stroke-width='0.9'/>"
-        )
-        return _wrap(body)
+        return _wrap(_cursor_wait_body(k, t, 16.0, 16.0, 10.2))
 
-    # ---- 6. Busy (Arrow + Theme Working Spinner Badge) ----
+    # ---- 6. Busy (Theme Signature Mini Arrow + Theme Working Spinner Badge) ----
     if r == "busy":
         body = (
-            f"<polygon points='3,2 17.5,11.5 11.4,13.2 14.8,20.0 12.2,21.2 8.8,14.4 4.8,18.2' "
-            f"fill='{t['shadow']}' stroke='{t['shadow']}' stroke-width='2.4' stroke-linejoin='{join}'/>"
-            f"<polygon points='3,2 17.5,11.5 11.4,13.2 14.8,20.0 12.2,21.2 8.8,14.4 4.8,18.2' "
-            f"fill='url(#cb)' stroke='{t['rim']}' stroke-width='1.3' stroke-linejoin='{join}'/>"
-            f"<circle cx='22.5' cy='22.5' r='7.4' fill='{t['shadow']}'/>"
-            f"<circle cx='22.5' cy='22.5' r='6.2' fill='url(#cb)' stroke='{t['rim']}' stroke-width='1.1'/>"
-            f"<path d='M22.5,17.2 A5.3,5.3 0 0 1 27.8,22.5' fill='none' stroke='{t['acc']}' stroke-width='2.1' stroke-linecap='round'/>"
-            f"<path d='M22.5,27.8 A5.3,5.3 0 0 1 17.2,22.5' fill='none' stroke='{t['gem']}' stroke-width='2.1' stroke-linecap='round'/>"
-            f"<circle cx='22.5' cy='22.5' r='1.7' fill='{t['acc']}'/>"
+            _cursor_arrow_body(k, t, mini=True)
+            + _cursor_wait_body(k, t, 22.8, 22.8, 6.2)
         )
         return _wrap(body)
 
     # ---- 7. Open Hand (Pan Ready) ----
     if r == "open_hand":
+        d_open = (
+            "M9.5,14.5 L9.5,8.2 C9.5,7.0 11.5,7.0 11.5,8.2 L11.5,13.2 L12.8,13.2 L12.8,6.4 "
+            "C12.8,5.2 15.0,5.2 15.0,6.4 L15.0,13.0 L16.4,13.0 L16.4,7.0 C16.4,5.8 18.6,5.8 18.6,7.0 "
+            "L18.6,13.6 L19.9,13.6 L19.9,9.5 C19.9,8.4 22.0,8.4 22.0,9.5 L22.0,19.8 "
+            "C22.0,24.4 18.8,27.2 14.5,27.2 C10.4,27.2 8.2,24.6 6.4,20.8 L4.8,17.4 "
+            "C4.2,16.1 5.0,14.6 6.3,14.5 C7.5,14.4 8.3,15.3 9.5,17.2 Z"
+        )
+        fill_h = "#f7f9fc" if k in ("kreatendo", "prestige") else "url(#cb)"
+        rim_h = "#0f2e4f" if k == "kreatendo" else ("#141922" if k == "prestige" else t["rim"])
         body = (
-            f"<path d='M9.5,14.5 L9.5,8.2 C9.5,7.0 11.5,7.0 11.5,8.2 L11.5,13.2 L12.8,13.2 L12.8,6.4 "
-            f"C12.8,5.2 15.0,5.2 15.0,6.4 L15.0,13.0 L16.4,13.0 L16.4,7.0 C16.4,5.8 18.6,5.8 18.6,7.0 "
-            f"L18.6,13.6 L19.9,13.6 L19.9,9.5 C19.9,8.4 22.0,8.4 22.0,9.5 L22.0,19.8 "
-            f"C22.0,24.4 18.8,27.2 14.5,27.2 C10.4,27.2 8.2,24.6 6.4,20.8 L4.8,17.4 "
-            f"C4.2,16.1 5.0,14.6 6.3,14.5 C7.5,14.4 8.3,15.3 9.5,17.2 Z' "
-            f"fill='{t['shadow']}' stroke='{t['shadow']}' stroke-width='2.5' stroke-linejoin='{join}'/>"
-            f"<path d='M9.5,14.5 L9.5,8.2 C9.5,7.0 11.5,7.0 11.5,8.2 L11.5,13.2 L12.8,13.2 L12.8,6.4 "
-            f"C12.8,5.2 15.0,5.2 15.0,6.4 L15.0,13.0 L16.4,13.0 L16.4,7.0 C16.4,5.8 18.6,5.8 18.6,7.0 "
-            f"L18.6,13.6 L19.9,13.6 L19.9,9.5 C19.9,8.4 22.0,8.4 22.0,9.5 L22.0,19.8 "
-            f"C22.0,24.4 18.8,27.2 14.5,27.2 C10.4,27.2 8.2,24.6 6.4,20.8 L4.8,17.4 "
-            f"C4.2,16.1 5.0,14.6 6.3,14.5 C7.5,14.4 8.3,15.3 9.5,17.2 Z' "
-            f"fill='url(#cb)' stroke='{t['rim']}' stroke-width='1.35' stroke-linejoin='{join}'/>"
-            f"<rect x='11.2' y='18.0' width='7.6' height='5.2' rx='2.2' fill='url(#ca)' opacity='0.82'/>"
+            f"<path d='{d_open}' transform='translate(0.7,1.1)' fill='#000000' stroke='#000000' stroke-width='2.0' opacity='0.26'/>"
+            f"<path d='{d_open}' fill='{t['shadow']}' stroke='{t['shadow']}' stroke-width='2.7' stroke-linejoin='{join}'/>"
+            f"<path d='{d_open}' fill='{fill_h}' stroke='{rim_h}' stroke-width='1.45' stroke-linejoin='{join}'/>"
+            f"<rect x='11.0' y='18.2' width='7.8' height='4.8' rx='{0.8 if is_angular else 2.2}' fill='url(#ca)' opacity='0.86'/>"
         )
         return _wrap(body)
 
     # ---- 8. Closed Hand (Active Panning / Dragging) ----
     if r == "closed_hand":
+        d_cl = (
+            "M9.2,13.2 C9.2,11.2 11.4,11.0 12.2,12.2 C12.8,10.8 15.2,10.8 15.8,12.2 "
+            "C16.5,11.0 18.8,11.0 19.2,12.6 C20.4,12.2 22.0,13.0 22.0,15.0 L22.0,20.4 "
+            "C22.0,24.4 18.8,26.8 14.8,26.8 C10.6,26.8 8.0,24.2 6.8,20.4 L6.0,17.2 "
+            "C5.6,15.6 6.8,14.4 8.2,14.6 L9.2,15.0 Z"
+        )
         body = (
-            f"<path d='M9.2,13.2 C9.2,11.2 11.4,11.0 12.2,12.2 C12.8,10.8 15.2,10.8 15.8,12.2 "
-            f"C16.5,11.0 18.8,11.0 19.2,12.6 C20.4,12.2 22.0,13.0 22.0,15.0 L22.0,20.4 "
-            f"C22.0,24.4 18.8,26.8 14.8,26.8 C10.6,26.8 8.0,24.2 6.8,20.4 L6.0,17.2 "
-            f"C5.6,15.6 6.8,14.4 8.2,14.6 L9.2,15.0 Z' "
-            f"fill='{t['shadow']}' stroke='{t['shadow']}' stroke-width='2.6' stroke-linejoin='{join}'/>"
-            f"<path d='M9.2,13.2 C9.2,11.2 11.4,11.0 12.2,12.2 C12.8,10.8 15.2,10.8 15.8,12.2 "
-            f"C16.5,11.0 18.8,11.0 19.2,12.6 C20.4,12.2 22.0,13.0 22.0,15.0 L22.0,20.4 "
-            f"C22.0,24.4 18.8,26.8 14.8,26.8 C10.6,26.8 8.0,24.2 6.8,20.4 L6.0,17.2 "
-            f"C5.6,15.6 6.8,14.4 8.2,14.6 L9.2,15.0 Z' "
-            f"fill='url(#ca)' stroke='{t['rim']}' stroke-width='1.4' stroke-linejoin='{join}'/>"
-            f"<line x1='12.2' y1='13.2' x2='12.2' y2='18.2' stroke='{t['fill2']}' stroke-width='1.3'/>"
-            f"<line x1='15.6' y1='13.0' x2='15.6' y2='18.2' stroke='{t['fill2']}' stroke-width='1.3'/>"
-            f"<line x1='18.8' y1='13.6' x2='18.8' y2='18.2' stroke='{t['fill2']}' stroke-width='1.3'/>"
+            f"<path d='{d_cl}' transform='translate(0.7,1.1)' fill='#000000' stroke='#000000' stroke-width='2.0' opacity='0.26'/>"
+            f"<path d='{d_cl}' fill='{t['shadow']}' stroke='{t['shadow']}' stroke-width='2.8' stroke-linejoin='{join}'/>"
+            f"<path d='{d_cl}' fill='url(#ca)' stroke='{t['rim']}' stroke-width='1.45' stroke-linejoin='{join}'/>"
+            f"<line x1='12.2' y1='13.2' x2='12.2' y2='18.4' stroke='{t['fill2']}' stroke-width='1.35' stroke-linecap='round'/>"
+            f"<line x1='15.6' y1='13.0' x2='15.6' y2='18.4' stroke='{t['fill2']}' stroke-width='1.35' stroke-linecap='round'/>"
+            f"<line x1='18.8' y1='13.6' x2='18.8' y2='18.4' stroke='{t['fill2']}' stroke-width='1.35' stroke-linecap='round'/>"
         )
         return _wrap(body)
 
@@ -7405,29 +8175,33 @@ def build_cursor_svg(role: str, theme_key: Optional[str] = None) -> str:
         ang = {"size_ver": 0, "size_hor": 90, "size_fdiag": -45, "size_bdiag": 45}[r]
         body = (
             f"<g transform='rotate({ang} 16 16)'>"
-            f"<polygon points='16,2.5 22.5,10 18.5,10 18.5,22 22.5,22 16,29.5 9.5,22 13.5,22 13.5,10 9.5,10' "
-            f"fill='{t['shadow']}' stroke='{t['shadow']}' stroke-width='2.4' stroke-linejoin='{join}'/>"
-            f"<polygon points='16,2.5 22.5,10 18.5,10 18.5,22 22.5,22 16,29.5 9.5,22 13.5,22 13.5,10 9.5,10' "
-            f"fill='url(#cb)' stroke='{t['rim']}' stroke-width='1.35' stroke-linejoin='{join}'/>"
-            f"<polygon points='16,5.2 19.4,9.2 12.6,9.2' fill='{t['acc']}'/>"
-            f"<polygon points='16,26.8 19.4,22.8 12.6,22.8' fill='{t['acc2'] if k == 'kreatendo' else t['acc']}'/>"
-            f"<circle cx='16' cy='16' r='1.6' fill='{t['gem']}'/>"
+            f"<polygon points='16,2.2 22.8,10 18.6,10 18.6,22 22.8,22 16,29.8 9.2,22 13.4,22 13.4,10 9.2,10' "
+            f"fill='{t['shadow']}' stroke='{t['shadow']}' stroke-width='2.6' stroke-linejoin='{join}'/>"
+            f"<polygon points='16,2.2 22.8,10 18.6,10 18.6,22 22.8,22 16,29.8 9.2,22 13.4,22 13.4,10 9.2,10' "
+            f"fill='url(#cb)' stroke='{t['rim']}' stroke-width='1.4' stroke-linejoin='{join}'/>"
+            f"<polygon points='16,4.8 19.6,9.2 12.4,9.2' fill='{t['acc']}'/>"
+            f"<polygon points='16,27.2 19.6,22.8 12.4,22.8' fill='{t['acc2'] if k in ('kreatendo', 'artwave', 'mint', 'timeless') else t['acc']}'/>"
+            f"<circle cx='16' cy='16' r='1.7' fill='{t['gem']}'/>"
             "</g>"
         )
         return _wrap(body)
 
     # ---- 13. Four-Way Move Reticle ----
     if r == "size_all":
+        pts = (
+            "16,2.3 20.6,8 17.8,8 17.8,14.2 24,14.2 24,11.4 29.7,16 24,20.6 24,17.8 "
+            "17.8,17.8 17.8,24 20.6,24 16,29.7 11.4,24 14.2,24 14.2,17.8 8,17.8 8,20.6 2.3,16 "
+            "8,11.4 8,14.2 14.2,14.2 14.2,8 11.4,8"
+        )
+        center = (
+            f"<polygon points='16,13.0 19.0,16 16,19.0 13.0,16' fill='url(#ca)' stroke='{t['rim']}' stroke-width='0.9'/>"
+            if is_angular
+            else f"<circle cx='16' cy='16' r='2.8' fill='url(#ca)' stroke='{t['rim']}' stroke-width='0.95'/>"
+        )
         body = (
-            f"<polygon points='16,2.5 20.5,8 17.8,8 17.8,14.2 24,14.2 24,11.5 29.5,16 24,20.5 24,17.8 "
-            f"17.8,17.8 17.8,24 20.5,24 16,29.5 11.5,24 14.2,24 14.2,17.8 8,17.8 8,20.5 2.5,16 "
-            f"8,11.5 8,14.2 14.2,14.2 14.2,8 11.5,8' "
-            f"fill='{t['shadow']}' stroke='{t['shadow']}' stroke-width='2.2' stroke-linejoin='{join}'/>"
-            f"<polygon points='16,2.5 20.5,8 17.8,8 17.8,14.2 24,14.2 24,11.5 29.5,16 24,20.5 24,17.8 "
-            f"17.8,17.8 17.8,24 20.5,24 16,29.5 11.5,24 14.2,24 14.2,17.8 8,17.8 8,20.5 2.5,16 "
-            f"8,11.5 8,14.2 14.2,14.2 14.2,8 11.5,8' "
-            f"fill='url(#cb)' stroke='{t['rim']}' stroke-width='1.25' stroke-linejoin='{join}'/>"
-            f"<circle cx='16' cy='16' r='2.6' fill='url(#ca)' stroke='{t['rim']}' stroke-width='0.9'/>"
+            f"<polygon points='{pts}' fill='{t['shadow']}' stroke='{t['shadow']}' stroke-width='2.4' stroke-linejoin='{join}'/>"
+            f"<polygon points='{pts}' fill='url(#cb)' stroke='{t['rim']}' stroke-width='1.3' stroke-linejoin='{join}'/>"
+            f"{center}"
         )
         return _wrap(body)
 
@@ -7436,12 +8210,12 @@ def build_cursor_svg(role: str, theme_key: Optional[str] = None) -> str:
         rot = 0 if r == "split_h" else 90
         body = (
             f"<g transform='rotate({rot} 16 16)'>"
-            f"<rect x='13.5' y='4.5' width='5.0' height='23.0' rx='1.2' fill='{t['shadow']}' stroke='{t['shadow']}' stroke-width='2.0'/>"
-            f"<polygon points='2.5,16 9.5,10.5 9.5,14 13.5,14 13.5,18 9.5,18 9.5,21.5' fill='{t['shadow']}' stroke='{t['shadow']}' stroke-width='2.0'/>"
-            f"<polygon points='29.5,16 22.5,10.5 22.5,14 18.5,14 18.5,18 22.5,18 22.5,21.5' fill='{t['shadow']}' stroke='{t['shadow']}' stroke-width='2.0'/>"
-            f"<rect x='14.4' y='5.2' width='3.2' height='21.6' rx='1.0' fill='url(#ca)' stroke='{t['rim']}' stroke-width='1.0'/>"
-            f"<polygon points='3.2,16 9.5,11.2 9.5,14.4 13.6,14.4 13.6,17.6 9.5,17.6 9.5,20.8' fill='url(#cb)' stroke='{t['rim']}' stroke-width='1.2'/>"
-            f"<polygon points='28.8,16 22.5,11.2 22.5,14.4 18.4,14.4 18.4,17.6 22.5,17.6 22.5,20.8' fill='url(#cb)' stroke='{t['rim']}' stroke-width='1.2'/>"
+            f"<rect x='13.4' y='4.2' width='5.2' height='23.6' rx='{0.6 if is_angular else 1.4}' fill='{t['shadow']}' stroke='{t['shadow']}' stroke-width='2.2'/>"
+            f"<polygon points='2.4,16 9.6,10.2 9.6,13.8 13.5,13.8 13.5,18.2 9.6,18.2 9.6,21.8' fill='{t['shadow']}' stroke='{t['shadow']}' stroke-width='2.2' stroke-linejoin='{join}'/>"
+            f"<polygon points='29.6,16 22.4,10.2 22.4,13.8 18.5,13.8 18.5,18.2 22.4,18.2 22.4,21.8' fill='{t['shadow']}' stroke='{t['shadow']}' stroke-width='2.2' stroke-linejoin='{join}'/>"
+            f"<rect x='14.4' y='5.0' width='3.2' height='22.0' rx='{0.4 if is_angular else 1.1}' fill='url(#ca)' stroke='{t['rim']}' stroke-width='1.0'/>"
+            f"<polygon points='3.2,16 9.6,11.0 9.6,14.3 13.6,14.3 13.6,17.7 9.6,17.7 9.6,21.0' fill='url(#cb)' stroke='{t['rim']}' stroke-width='1.25' stroke-linejoin='{join}'/>"
+            f"<polygon points='28.8,16 22.4,11.0 22.4,14.3 18.4,14.3 18.4,17.7 22.4,17.7 22.4,21.0' fill='url(#cb)' stroke='{t['rim']}' stroke-width='1.25' stroke-linejoin='{join}'/>"
             "</g>"
         )
         return _wrap(body)
@@ -7449,25 +8223,22 @@ def build_cursor_svg(role: str, theme_key: Optional[str] = None) -> str:
     # ---- 16. Forbidden / No-Drop ----
     if r == "forbidden":
         body = (
-            f"<circle cx='16' cy='16' r='11.2' fill='{t['shadow']}'/>"
-            f"<circle cx='16' cy='16' r='9.8' fill='url(#cb)' stroke='{t['warn']}' stroke-width='2.5'/>"
-            f"<line x1='9.2' y1='9.2' x2='22.8' y2='22.8' stroke='{t['warn']}' stroke-width='2.6' stroke-linecap='round'/>"
-            f"<circle cx='16' cy='16' r='10.8' fill='none' stroke='{t['rim']}' stroke-width='0.9'/>"
+            f"<circle cx='16' cy='16' r='11.4' fill='{t['shadow']}'/>"
+            f"<circle cx='16' cy='16' r='9.8' fill='url(#cb)' stroke='{t['warn']}' stroke-width='2.6'/>"
+            f"<line x1='9.2' y1='9.2' x2='22.8' y2='22.8' stroke='{t['warn']}' stroke-width='2.7' stroke-linecap='round'/>"
+            f"<circle cx='16' cy='16' r='10.9' fill='none' stroke='{t['rim']}' stroke-width='0.95'/>"
         )
         return _wrap(body)
 
-    # ---- 17. WhatsThis / Help Cursor ----
+    # ---- 17. WhatsThis / Help Cursor (Theme Signature Mini Arrow + Help Medallion) ----
     if r == "whats_this":
         body = (
-            f"<polygon points='3,2 17.5,11.5 11.4,13.2 14.8,20.0 12.2,21.2 8.8,14.4 4.8,18.2' "
-            f"fill='{t['shadow']}' stroke='{t['shadow']}' stroke-width='2.4' stroke-linejoin='{join}'/>"
-            f"<polygon points='3,2 17.5,11.5 11.4,13.2 14.8,20.0 12.2,21.2 8.8,14.4 4.8,18.2' "
-            f"fill='url(#cb)' stroke='{t['rim']}' stroke-width='1.3' stroke-linejoin='{join}'/>"
-            f"<circle cx='22.8' cy='22.2' r='7.0' fill='{t['shadow']}'/>"
-            f"<circle cx='22.8' cy='22.2' r='5.8' fill='url(#ca)' stroke='{t['rim']}' stroke-width='1.1'/>"
-            f"<path d='M20.8,20.4 C20.8,18.8 24.8,18.8 24.8,20.6 C24.8,21.8 22.8,22.0 22.8,23.4' "
-            f"fill='none' stroke='{t['fill2']}' stroke-width='1.8' stroke-linecap='round'/>"
-            f"<circle cx='22.8' cy='25.5' r='1.0' fill='{t['fill2']}'/>"
+            _cursor_arrow_body(k, t, mini=True)
+            + f"<circle cx='22.8' cy='22.4' r='7.1' fill='{t['shadow']}'/>"
+            + f"<circle cx='22.8' cy='22.4' r='5.9' fill='url(#ca)' stroke='{t['rim']}' stroke-width='1.15'/>"
+            + f"<path d='M20.8,20.5 C20.8,18.9 24.8,18.9 24.8,20.7 C24.8,21.9 22.8,22.1 22.8,23.5' "
+            + f"fill='none' stroke='{t['fill2']}' stroke-width='1.85' stroke-linecap='round'/>"
+            + f"<circle cx='22.8' cy='25.6' r='1.05' fill='{t['fill2']}'/>"
         )
         return _wrap(body)
 
@@ -7476,9 +8247,9 @@ def build_cursor_svg(role: str, theme_key: Optional[str] = None) -> str:
         body = (
             f"<path d='M4.0,27.2 L7.2,20.2 L19.2,8.2 L17.6,6.6 L19.6,4.6 L21.8,6.8 L24.6,4.0 "
             f"C26.0,2.6 28.4,5.0 27.0,6.4 L24.2,9.2 L26.4,11.4 L24.4,13.4 L22.8,11.8 L10.8,23.8 Z' "
-            f"fill='{t['shadow']}' stroke='{t['shadow']}' stroke-width='2.5' stroke-linejoin='round'/>"
+            f"fill='{t['shadow']}' stroke='{t['shadow']}' stroke-width='2.6' stroke-linejoin='round'/>"
             f"<path d='M4.0,27.2 L7.2,20.2 L19.2,8.2 L22.8,11.8 L10.8,23.8 Z' "
-            f"fill='url(#cb)' stroke='{t['rim']}' stroke-width='1.3' stroke-linejoin='round'/>"
+            f"fill='url(#cb)' stroke='{t['rim']}' stroke-width='1.35' stroke-linejoin='round'/>"
             f"<path d='M18.0,7.2 L24.8,14.0' stroke='{t['rim']}' stroke-width='2.0' stroke-linecap='round'/>"
             f"<path d='M20.2,8.8 L24.6,4.4 C25.8,3.2 27.8,5.2 26.6,6.4 L22.2,10.8 Z' fill='url(#ca)' stroke='{t['rim']}' stroke-width='1.1'/>"
             f"<polygon points='4.5,26.6 7.8,21.6 9.6,23.4' fill='{t['acc']}'/>"
@@ -7488,11 +8259,11 @@ def build_cursor_svg(role: str, theme_key: Optional[str] = None) -> str:
     # ---- 19. Studio Flare Aim Reticle ----
     if r == "flare_aim":
         body = (
-            f"<line x1='2' y1='16' x2='30' y2='16' stroke='{t['shadow']}' stroke-width='3.6' stroke-linecap='round'/>"
-            f"<line x1='16' y1='5' x2='16' y2='27' stroke='{t['shadow']}' stroke-width='3.4' stroke-linecap='round'/>"
-            f"<line x1='2.5' y1='16' x2='29.5' y2='16' stroke='{t['acc']}' stroke-width='1.8' stroke-linecap='round'/>"
-            f"<line x1='16' y1='6' x2='16' y2='26' stroke='{t['rim']}' stroke-width='1.5' stroke-linecap='round'/>"
-            f"<circle cx='16' cy='16' r='5.8' fill='url(#cb)' fill-opacity='0.65' stroke='{t['rim']}' stroke-width='1.3'/>"
+            f"<line x1='2' y1='16' x2='30' y2='16' stroke='{t['shadow']}' stroke-width='3.8' stroke-linecap='round'/>"
+            f"<line x1='16' y1='5' x2='16' y2='27' stroke='{t['shadow']}' stroke-width='3.5' stroke-linecap='round'/>"
+            f"<line x1='2.5' y1='16' x2='29.5' y2='16' stroke='{t['acc']}' stroke-width='1.9' stroke-linecap='round'/>"
+            f"<line x1='16' y1='6' x2='16' y2='26' stroke='{t['rim']}' stroke-width='1.55' stroke-linecap='round'/>"
+            f"<circle cx='16' cy='16' r='5.8' fill='url(#cb)' fill-opacity='0.72' stroke='{t['rim']}' stroke-width='1.3'/>"
             f"<circle cx='16' cy='16' r='2.3' fill='{t['gem']}'/>"
         )
         return _wrap(body)
@@ -7500,10 +8271,10 @@ def build_cursor_svg(role: str, theme_key: Optional[str] = None) -> str:
     # ---- 20. Studio Tilt / Rotate Cursor ----
     if r == "rotate_tool":
         body = (
-            f"<path d='M8.5,13.5 A8.5,8.5 0 0 1 23.5,13.5' fill='none' stroke='{t['shadow']}' stroke-width='4.2' stroke-linecap='round'/>"
-            f"<path d='M23.5,18.5 A8.5,8.5 0 0 1 8.5,18.5' fill='none' stroke='{t['shadow']}' stroke-width='4.2' stroke-linecap='round'/>"
-            f"<path d='M8.5,13.5 A8.5,8.5 0 0 1 23.5,13.5' fill='none' stroke='{t['acc']}' stroke-width='2.0' stroke-linecap='round'/>"
-            f"<path d='M23.5,18.5 A8.5,8.5 0 0 1 8.5,18.5' fill='none' stroke='{t['rim']}' stroke-width='2.0' stroke-linecap='round'/>"
+            f"<path d='M8.5,13.5 A8.5,8.5 0 0 1 23.5,13.5' fill='none' stroke='{t['shadow']}' stroke-width='4.4' stroke-linecap='round'/>"
+            f"<path d='M23.5,18.5 A8.5,8.5 0 0 1 8.5,18.5' fill='none' stroke='{t['shadow']}' stroke-width='4.4' stroke-linecap='round'/>"
+            f"<path d='M8.5,13.5 A8.5,8.5 0 0 1 23.5,13.5' fill='none' stroke='{t['acc']}' stroke-width='2.1' stroke-linecap='round'/>"
+            f"<path d='M23.5,18.5 A8.5,8.5 0 0 1 8.5,18.5' fill='none' stroke='{t['rim']}' stroke-width='2.1' stroke-linecap='round'/>"
             f"<polygon points='24.8,9.2 26.0,15.5 20.2,13.5' fill='{t['acc']}' stroke='{t['shadow']}' stroke-width='0.9'/>"
             f"<polygon points='7.2,22.8 6.0,16.5 11.8,18.5' fill='{t['rim']}' stroke='{t['shadow']}' stroke-width='0.9'/>"
             f"<circle cx='16' cy='16' r='2.0' fill='{t['gem']}' stroke='{t['shadow']}' stroke-width='0.8'/>"
@@ -7513,16 +8284,17 @@ def build_cursor_svg(role: str, theme_key: Optional[str] = None) -> str:
     # ---- 21 & 22. Studio Zoom In / Zoom Out Magnifier ----
     if r in ("zoom_in", "zoom_out"):
         plus_v = (
-            f"<line x1='13' y1='9.2' x2='13' y2='16.8' stroke='{t['gem']}' stroke-width='2.0' stroke-linecap='round'/>"
+            f"<line x1='13' y1='9.2' x2='13' y2='16.8' stroke='{t['gem']}' stroke-width='2.1' stroke-linecap='round'/>"
             if r == "zoom_in"
             else ""
         )
         body = (
-            f"<line x1='19' y1='19' x2='28' y2='28' stroke='{t['shadow']}' stroke-width='5.2' stroke-linecap='round'/>"
-            f"<circle cx='13' cy='13' r='9.2' fill='{t['shadow']}'/>"
-            f"<line x1='19' y1='19' x2='27.5' y2='27.5' stroke='url(#ca)' stroke-width='3.0' stroke-linecap='round'/>"
-            f"<circle cx='13' cy='13' r='8.0' fill='url(#cb)' stroke='{t['rim']}' stroke-width='1.5'/>"
-            f"<line x1='9.2' y1='13' x2='16.8' y2='13' stroke='{t['gem']}' stroke-width='2.0' stroke-linecap='round'/>"
+            f"<line x1='19' y1='19' x2='28' y2='28' stroke='{t['shadow']}' stroke-width='5.4' stroke-linecap='round'/>"
+            f"<circle cx='13' cy='13' r='9.4' fill='{t['shadow']}'/>"
+            f"<line x1='19' y1='19' x2='27.5' y2='27.5' stroke='url(#ca)' stroke-width='3.1' stroke-linecap='round'/>"
+            f"<circle cx='13' cy='13' r='8.0' fill='url(#cb)' stroke='{t['rim']}' stroke-width='1.55'/>"
+            f"<path d='M7.8,10.2 A6.0,6.0 0 0 1 13.8,6.8' fill='none' stroke='#ffffff' stroke-opacity='0.45' stroke-width='1.2' stroke-linecap='round'/>"
+            f"<line x1='9.2' y1='13' x2='16.8' y2='13' stroke='{t['gem']}' stroke-width='2.1' stroke-linecap='round'/>"
             f"{plus_v}"
         )
         return _wrap(body)
@@ -7533,7 +8305,7 @@ def build_cursor_svg(role: str, theme_key: Optional[str] = None) -> str:
 class VectorCursorEngine:
     """DPR-aware, LRU-cached theme-cohesive custom vector cursor engine.
     Renders sharp SVG cursors (with pure QPainter vector fallback if QtSvg is
-    absent) for every cursor state across all 7 themes."""
+    absent) for every cursor state across all 8 themes."""
 
     _CUSTOM_PROP = "_hsl_cursor_role"
 
@@ -7863,6 +8635,22 @@ def build_animated_svg(
                     f"transform='rotate({si * 30} 16 16)'/>"
                 )
             return _svg("".join(spokes))
+        if k == "artwave":
+            # Artwave Retro: rotating 1980s machined-aluminum 3-spoke tape capstan + VFD pulse core
+            r_hub = 3.0 + 0.8 * pulse
+            return _svg(
+                f"<polygon points='6,3.5 23,3.5 28.5,9 28.5,26 26,28.5 9,28.5 3.5,23 3.5,6' "
+                f"fill='#12161e' stroke='#7f8a9e' stroke-width='1.3'/>"
+                f"<g transform='rotate({ang:.1f} 16 16)'>"
+                f"<circle cx='16' cy='16' r='9.6' fill='none' stroke='#5b667a' stroke-width='1.2'/>"
+                f"<path d='M16,6.4 A9.6,9.6 0 0 1 25.0,12.8' fill='none' stroke='#f58231' stroke-width='2.5'/>"
+                f"<path d='M16,25.6 A9.6,9.6 0 0 1 7.0,19.2' fill='none' stroke='#5ce0b8' stroke-width='2.1'/>"
+                f"<line x1='16' y1='7.2' x2='16' y2='12.2' stroke='#d4dce8' stroke-width='2.0'/>"
+                f"<line x1='16' y1='7.2' x2='16' y2='12.2' stroke='#d4dce8' stroke-width='2.0' transform='rotate(120 16 16)'/>"
+                f"<line x1='16' y1='7.2' x2='16' y2='12.2' stroke='#d4dce8' stroke-width='2.0' transform='rotate(240 16 16)'/>"
+                f"</g>"
+                f"<circle cx='16' cy='16' r='{r_hub:.2f}' fill='#f58231' stroke='#ffe1c2' stroke-width='1.0'/>"
+            )
         if k == "oriental":
             # Spinning vermilion Enso lacquer ring + sacred pulse diamond
             r_c = 2.8 + 1.0 * pulse
@@ -8244,6 +9032,19 @@ def load_settings() -> Dict[str, Any]:
             ui_cfg = merged.get("ui")
             if isinstance(ui_cfg, dict) and "theme" in ui_cfg:
                 ui_cfg["theme"] = resolve_theme_key(str(ui_cfg.get("theme") or "seestation"))
+            # v26.0 migration: upgrade legacy MOSS-Image-SFT override (50 steps / CFG 3.0 / k_euler)
+            # that exceeded worker limit_max_steps (37) and triggered CfgScaleMismatch.
+            gen_cfg = merged.get("gen")
+            if isinstance(gen_cfg, dict) and merged.get("model") == "MOSS-Image-SFT":
+                if (
+                    int(gen_cfg.get("steps") or 0) == 50
+                    and abs(float(gen_cfg.get("cfg") or 0.0) - 3.0) < 0.05
+                    and str(gen_cfg.get("sampler") or "") in ("k_euler", "er_sde")
+                ):
+                    gen_cfg["sampler"] = "er_sde"
+                    gen_cfg["scheduler"] = "simple"
+                    gen_cfg["steps"] = 35
+                    gen_cfg["cfg"] = 2.5
             return merged
     except (OSError, ValueError):
         pass
@@ -9646,55 +10447,70 @@ def resolve_sound_mode(raw: Any, legacy_enabled: Optional[bool] = None) -> str:
 
 
 # =============================================================================
-#  6a. Sound Foundry (v25.0) — Seven Original Theme Sound Schemes
-#      100% embedded pure-Python DSP. Every scheme uses its OWN synthesis
-#      technique, scale and room so no two themes share a sonic signature:
-#        seestation  Crystal Wave    FM glass bells, detuned pads, bubble pops
-#        gold        Amber Circuit   resonant filtered pulse, relay ticks, scans
-#        oriental    Lacquer & Silk  Karplus-Strong plucked strings, wood, bells
-#        kreatendo   Plaza Pop       pitch-bent pops, mallets, glockenspiel
-#        mint        Morning Dew     water droplets, breath flute, kalimba
-#        timeless    Hollow Stone    felt piano, far horn, wind, stone cavern
-#        prestige    Studio Glass    inharmonic FM "tink", marimba, soft tock
-#      Cues are rendered once, peak-balanced per event class, cached in RAM and
-#      persisted to data/sounds/ so low-end laptops never re-synthesize them.
+#  6a. Sound Foundry 3.0 (v26.0) — Eight Studio-Mastered Stereo Theme Sound Sets
+#      100% embedded pure-Python 32 kHz true-stereo DSP. Every theme owns a
+#      distinctive Windows-Plus!-grade acoustic identity, scale, voice bank
+#      and decorrelated stereo room:
+#        seestation  Crystal Wave HD     PS3/Vita XMB glass chimes, liquid beads, silk pads
+#        gold        Amber Circuit Pro   cyber-renaissance analog brass, optical relays, scans
+#        oriental    Lacquer & Silk      Karplus-Strong koto/shamisen, hyoshigi wood, taiko, bells
+#        kreatendo   Plaza Pop Deluxe    Wii ceramic pops, stereo marimba, glockenspiel fanfares
+#        mint        Morning Dew         cavitation water drops, bamboo flute, kalimba, wind chimes
+#        timeless    Hollow Stone        intimate felt piano, far horn, canyon wind & stone echoes
+#        prestige    Studio Glass        near-dry crystal "tink", tuned marimba, air whoosh, tock
+#        artwave     FM Hi-Fi 1986       DX7 digital bells/EP, Juno chorused brass & deck clicks
+#      Cues render once off the GUI thread, undergo DC-block + soft-knee studio
+#      mastering, and persist to data/sounds/ so low-end laptops stay instant.
 # =============================================================================
-_SF_RATE = 22050
-_SF_VERSION = "sf2"
+_SF_RATE = 32000
+_SF_VERSION = "sf3"
 _SF_TWO_PI = 2.0 * math.pi
-_SF_NYQUIST_SAFE = _SF_RATE * 0.46
+_SF_NYQUIST_SAFE = _SF_RATE * 0.45
 
 # Partial tables: (frequency ratio, amplitude, decay multiplier)
 _P_SINE = ((1.0, 1.0, 1.0),)
-_P_SOFT = ((1.0, 1.0, 1.0), (2.0, 0.12, 1.6))
-_P_PAD = ((1.0, 1.0, 1.0), (1.004, 0.70, 1.0), (2.0, 0.22, 1.3), (0.5, 0.25, 1.0))
-_P_PIANO = ((1.0, 1.0, 1.0), (2.002, 0.42, 1.5), (3.007, 0.22, 2.1), (4.016, 0.11, 2.9), (5.03, 0.05, 3.8))
-_P_MARIMBA = ((1.0, 1.0, 1.0), (3.93, 0.28, 3.2), (9.5, 0.07, 6.5))
-_P_KALIMBA = ((1.0, 1.0, 1.0), (5.42, 0.16, 4.5), (2.0, 0.07, 2.0))
-_P_BOWL = ((1.0, 1.0, 1.0), (2.71, 0.40, 1.2), (5.15, 0.18, 1.8))
-_P_TRI = ((1.0, 1.0, 1.0), (3.0, 0.111, 1.2), (5.0, 0.04, 1.5))
-_P_FLUTE = ((1.0, 1.0, 1.0), (2.0, 0.16, 1.2), (3.0, 0.05, 1.5))
-_P_HORN = ((1.0, 1.0, 1.0), (2.0, 0.34, 1.1), (3.0, 0.20, 1.2), (4.0, 0.08, 1.5))
+_P_SOFT = ((1.0, 1.0, 1.0), (2.0, 0.14, 1.65), (3.0, 0.035, 2.4))
+_P_PAD = ((1.0, 1.0, 1.0), (1.0038, 0.72, 1.02), (0.9965, 0.66, 1.02), (2.0, 0.24, 1.35), (3.0, 0.07, 1.9), (0.5, 0.26, 0.95))
+_P_PIANO = (
+    (1.0, 1.0, 1.0), (2.0012, 0.46, 1.45), (3.0045, 0.24, 2.05),
+    (4.0110, 0.12, 2.75), (5.0210, 0.055, 3.60), (6.0340, 0.024, 4.60),
+)
+_P_MARIMBA = ((1.0, 1.0, 1.0), (3.96, 0.30, 3.1), (9.62, 0.08, 6.2), (2.0, 0.05, 2.4))
+_P_KALIMBA = ((1.0, 1.0, 1.0), (5.38, 0.18, 4.2), (2.0, 0.08, 2.1), (10.8, 0.03, 7.5))
+_P_BOWL = ((1.0, 1.0, 1.0), (2.756, 0.42, 1.25), (5.404, 0.19, 1.85), (8.93, 0.06, 2.8))
+_P_TRI = ((1.0, 1.0, 1.0), (3.0, 0.111, 1.25), (5.0, 0.04, 1.6), (7.0, 0.02, 2.1))
+_P_FLUTE = ((1.0, 1.0, 1.0), (2.0, 0.19, 1.2), (3.0, 0.065, 1.6), (4.0, 0.02, 2.3))
+_P_HORN = ((1.0, 1.0, 1.0), (2.0, 0.38, 1.08), (3.0, 0.23, 1.22), (4.0, 0.11, 1.55), (5.0, 0.045, 2.0))
+_P_GLASS = ((1.0, 1.0, 1.0), (2.0, 0.22, 1.4), (3.01, 0.12, 2.0), (4.24, 0.09, 2.8), (6.12, 0.04, 4.0))
 
 
-def _sf_span(buf: List[float], t0: float, dur: float) -> Tuple[int, int]:
-    """Clamp a (start, duration) pair to the buffer; returns (first index, sample count)."""
+def _sf_pan_gains(pan: float) -> Tuple[float, float]:
+    """Constant-power stereo panner (-1.0 = full left, 0.0 = center, +1.0 = full right)."""
+    cl = max(-1.0, min(1.0, float(pan)))
+    ang = (cl + 1.0) * (math.pi * 0.25)
+    return math.cos(ang), math.sin(ang)
+
+
+def _sf_span(buf_l: List[float], t0: float, dur: float) -> Tuple[int, int]:
+    """Clamp a (start, duration) pair to the stereo buffer; returns (first index, sample count)."""
     i0 = max(0, int(t0 * _SF_RATE))
-    return i0, min(int(dur * _SF_RATE), len(buf) - i0)
+    return i0, min(int(dur * _SF_RATE), len(buf_l) - i0)
 
 
 def _sf_tone(
-    buf: List[float], freq: float, t0: float, dur: float, gain: float,
+    buf_l: List[float], buf_r: List[float], freq: float, t0: float, dur: float, gain: float,
     parts: Sequence[Sequence[float]] = _P_SINE, atk: float = 0.004, dec: float = 7.0,
     gl: float = 0.0, bend: float = 0.0, bend_t: float = 0.02, vib: float = 0.0, vib_hz: float = 5.2,
+    pan: float = 0.0, spread: float = 0.0,
 ) -> None:
-    """Additive voice. `gl` glides N semitones across the note, `bend` is a start
-    pitch offset (semitones) that relaxes within `bend_t` seconds, `vib` is vibrato depth."""
-    i0, n = _sf_span(buf, t0, dur)
+    """Studio multi-partial additive voice with raised-cosine attack, glide, pitch-bend,
+    vibrato, constant-power stereo panning, and optional stereo detuned unison (`spread`)."""
+    i0, n = _sf_span(buf_l, t0, dur)
     if n < 8 or freq <= 0.0:
         return
+    gl_l, gl_r = _sf_pan_gains(pan)
     na = max(1, int(atk * _SF_RATE))
-    nr = max(8, min(int(0.010 * _SF_RATE), n // 4))
+    nr = max(12, min(int(0.014 * _SF_RATE), n // 4))
     rel0 = n - nr
     inv_na, inv_nr = 1.0 / na, 1.0 / nr
     glide_k = 2.0 ** (gl / 12.0 / n) if gl else 1.0
@@ -9703,6 +10519,7 @@ def _sf_tone(
     vw = _SF_TWO_PI * vib_hz / _SF_RATE
     top = max(1.0, 2.0 ** (gl / 12.0), 1.0 + b0)
     modulated = bool(gl or bend or vib)
+    det = float(spread) * 0.0042
     sin = math.sin
     for part in parts:
         ratio = float(part[0])
@@ -9711,47 +10528,74 @@ def _sf_tone(
         a = gain * float(part[1])
         k = math.exp(-dec * (float(part[2]) if len(part) > 2 else 1.0) / _SF_RATE)
         w = _SF_TWO_PI * freq * ratio / _SF_RATE
-        ph = 0.0
-        if not modulated:
+        w_l = w * (1.0 - det)
+        w_r = w * (1.0 + det)
+        ph_l = 0.0
+        ph_r = 0.35 if det else 0.0
+        if not modulated and not det:
             for i in range(n):
                 if i < na:
-                    e = a * i * inv_na
+                    u = i * inv_na
+                    e = a * u * u * (3.0 - 2.0 * u)
                 elif i >= rel0:
-                    e = a * (n - i) * inv_nr
+                    u = (n - i) * inv_nr
+                    e = a * u * u * (3.0 - 2.0 * u)
                 else:
                     e = a
-                buf[i0 + i] += e * sin(ph)
-                ph += w
+                v = e * sin(ph_l)
+                idx_s = i0 + i
+                buf_l[idx_s] += v * gl_l
+                buf_r[idx_s] += v * gl_r
+                ph_l += w
                 a *= k
         else:
             b = b0
             for i in range(n):
                 if i < na:
-                    e = a * i * inv_na
+                    u = i * inv_na
+                    e = a * u * u * (3.0 - 2.0 * u)
                 elif i >= rel0:
-                    e = a * (n - i) * inv_nr
+                    u = (n - i) * inv_nr
+                    e = a * u * u * (3.0 - 2.0 * u)
                 else:
                     e = a
-                buf[i0 + i] += e * sin(ph)
-                ph += w * (1.0 + b) * ((1.0 + vib * sin(vw * i)) if vib else 1.0)
-                w *= glide_k
+                idx_s = i0 + i
+                if det:
+                    buf_l[idx_s] += e * sin(ph_l) * gl_l
+                    buf_r[idx_s] += e * sin(ph_r) * gl_r
+                else:
+                    v = e * sin(ph_l)
+                    buf_l[idx_s] += v * gl_l
+                    buf_r[idx_s] += v * gl_r
+                m_mul = (1.0 + b) * ((1.0 + vib * sin(vw * i)) if vib else 1.0)
+                ph_l += w_l * m_mul
+                if det:
+                    ph_r += w_r * m_mul
+                w_l *= glide_k
+                w_r *= glide_k
                 b *= b_k
                 a *= k
 
 
 def _sf_fm(
-    buf: List[float], freq: float, t0: float, dur: float, gain: float,
+    buf_l: List[float], buf_r: List[float], freq: float, t0: float, dur: float, gain: float,
     ratio: float = 2.0, index: float = 1.5, idx_dec: float = 18.0, atk: float = 0.002, dec: float = 8.0,
     gl: float = 0.0, bend: float = 0.0, bend_t: float = 0.02,
+    ratio2: float = 0.0, index2: float = 0.0, idx2_dec: float = 24.0,
+    pan: float = 0.0, spread: float = 0.0,
 ) -> None:
-    """Two-operator FM voice (bells, glass, metallic glints). The modulation index is
-    clamped so sidebands stay below Nyquist, then decays for a natural 'strike'."""
-    i0, n = _sf_span(buf, t0, dur)
+    """2/3-operator DX7-class FM voice (glass bells, electric piano, crystalline chimes,
+    metal glints). Second modulator (`ratio2`, `index2`) adds silky DX7 bell/EP tine sheen."""
+    i0, n = _sf_span(buf_l, t0, dur)
     if n < 8 or freq <= 0.0:
         return
-    index = min(index, max(0.2, (_SF_NYQUIST_SAFE / freq - 1.0) / max(0.5, ratio) - 1.0))
+    gl_l, gl_r = _sf_pan_gains(pan)
+    index = min(index, max(0.15, (_SF_NYQUIST_SAFE / freq - 1.0) / max(0.5, ratio) - 1.0))
+    use_m2 = bool(ratio2 > 0.0 and index2 > 0.0 and freq * ratio2 < _SF_NYQUIST_SAFE)
+    if use_m2:
+        index2 = min(index2, max(0.1, (_SF_NYQUIST_SAFE / freq - 1.0) / max(0.5, ratio2) - 1.0))
     na = max(1, int(atk * _SF_RATE))
-    nr = max(8, min(int(0.010 * _SF_RATE), n // 4))
+    nr = max(12, min(int(0.014 * _SF_RATE), n // 4))
     rel0 = n - nr
     inv_na, inv_nr = 1.0 / na, 1.0 / nr
     w = _SF_TWO_PI * freq / _SF_RATE
@@ -9760,49 +10604,161 @@ def _sf_fm(
     b_k = math.exp(-1.0 / (max(0.002, bend_t) * _SF_RATE))
     a_k = math.exp(-dec / _SF_RATE)
     i_k = math.exp(-idx_dec / _SF_RATE)
-    a, idx, phc, phm = gain, index, 0.0, 0.0
+    i2_k = math.exp(-idx2_dec / _SF_RATE)
+    det = float(spread) * 0.0032
+    a, idx, idx2 = gain, index, index2
+    phc_l = phc_r = phm = phm2 = 0.0
     sin = math.sin
     for i in range(n):
         if i < na:
-            e = a * i * inv_na
+            u = i * inv_na
+            e = a * u * u * (3.0 - 2.0 * u)
         elif i >= rel0:
-            e = a * (n - i) * inv_nr
+            u = (n - i) * inv_nr
+            e = a * u * u * (3.0 - 2.0 * u)
         else:
             e = a
-        buf[i0 + i] += e * sin(phc + idx * sin(phm))
+        mod = idx * sin(phm) + (idx2 * sin(phm2) if use_m2 else 0.0)
+        idx_s = i0 + i
+        if det:
+            buf_l[idx_s] += e * sin(phc_l + mod) * gl_l
+            buf_r[idx_s] += e * sin(phc_r + mod * 0.96) * gl_r
+        else:
+            v = e * sin(phc_l + mod)
+            buf_l[idx_s] += v * gl_l
+            buf_r[idx_s] += v * gl_r
         step = w * (1.0 + b)
-        phc += step
+        phc_l += step * (1.0 - det)
+        if det:
+            phc_r += step * (1.0 + det)
         phm += step * ratio
+        if use_m2:
+            phm2 += step * ratio2
+            idx2 *= i2_k
         w *= glide_k
         b *= b_k
         a *= a_k
         idx *= i_k
 
 
-def _sf_pluck(
-    buf: List[float], freq: float, t0: float, dur: float, gain: float,
-    bright: float = 0.6, damp: float = 0.997, pick: float = 0.7, seed: int = 7,
+def _sf_analog(
+    buf_l: List[float], buf_r: List[float], freq: float, t0: float, dur: float, gain: float,
+    wave_mix: float = 0.5, duty: float = 0.48, cut: float = 1800.0, cut_gl: float = 0.0,
+    q: float = 1.4, atk: float = 0.006, dec: float = 6.0, gl: float = 0.0,
+    detune: float = 0.004, pan: float = 0.0,
 ) -> None:
-    """Karplus-Strong plucked string with fractional-delay tuning (koto / shamisen)."""
-    i0, n = _sf_span(buf, t0, dur)
+    """Warm dual-oscillator analog poly-synth voice (saw/pulse blend through resonant 2-pole
+    sweeping SVF with stereo unison detune — Roland Juno / Prophet / CS brass & pads)."""
+    i0, n = _sf_span(buf_l, t0, dur)
     if n < 8 or freq <= 0.0:
         return
+    gl_l, gl_r = _sf_pan_gains(pan)
+    na = max(1, int(atk * _SF_RATE))
+    nr = max(12, min(int(0.016 * _SF_RATE), n // 4))
+    rel0 = n - nr
+    inv_na, inv_nr = 1.0 / na, 1.0 / nr
+    a = gain
+    a_k = math.exp(-dec / _SF_RATE)
+    step1 = (freq * (1.0 - detune)) / _SF_RATE
+    step2 = (freq * (1.0 + detune)) / _SF_RATE
+    step_k = 2.0 ** (gl / 12.0 / n) if gl else 1.0
+    f = 2.0 * math.sin(math.pi * min(max(65.0, cut), 5800.0) / _SF_RATE)
+    f_max = 2.0 * math.sin(math.pi * 5800.0 / _SF_RATE)
+    f_min = 2.0 * math.sin(math.pi * 65.0 / _SF_RATE)
+    f_k = 2.0 ** (cut_gl / 12.0 / n) if cut_gl else 1.0
+    q_damp = 1.0 / max(0.55, q)
+    wm = max(0.0, min(1.0, float(wave_mix)))  # 0 = pure pulse, 1 = pure saw
+    ph1, ph2 = 0.0, 0.27
+    low_l = band_l = low_r = band_r = 0.0
+    for i in range(n):
+        p1 = 1.0 if ph1 < duty else -1.0
+        s1 = 2.0 * ph1 - 1.0
+        x1 = p1 * (1.0 - wm) + s1 * wm
+        p2 = 1.0 if ph2 < duty else -1.0
+        s2 = 2.0 * ph2 - 1.0
+        x2 = p2 * (1.0 - wm) + s2 * wm
+        ph1 += step1
+        if ph1 >= 1.0:
+            ph1 -= 1.0
+        ph2 += step2
+        if ph2 >= 1.0:
+            ph2 -= 1.0
+        low_l += f * band_l
+        band_l += f * (x1 - low_l - q_damp * band_l)
+        low_r += f * band_r
+        band_r += f * (x2 - low_r - q_damp * band_r)
+        if i < na:
+            u = i * inv_na
+            e = a * u * u * (3.0 - 2.0 * u)
+        elif i >= rel0:
+            u = (n - i) * inv_nr
+            e = a * u * u * (3.0 - 2.0 * u)
+        else:
+            e = a
+        idx_s = i0 + i
+        buf_l[idx_s] += e * (low_l * 0.72 + low_r * 0.28) * gl_l
+        buf_r[idx_s] += e * (low_r * 0.72 + low_l * 0.28) * gl_r
+        a *= a_k
+        step1 *= step_k
+        step2 *= step_k
+        if cut_gl:
+            f = max(f_min, min(f_max, f * f_k))
+
+
+def _sf_piano(
+    buf_l: List[float], buf_r: List[float], freq: float, t0: float, dur: float, gain: float,
+    felt: float = 0.65, dec: float = 2.8, pan: float = 0.0,
+) -> None:
+    """Expressive intimate felt/studio piano voice: stiff-string inharmonic partials
+    plus soft damped felt-hammer impact and warm stereo body width."""
+    # Scale upper harmonics gently down when `felt` is high for a warm muted upright feel
+    f_damp = max(0.0, min(1.0, float(felt)))
+    parts = (
+        (1.0, 1.00, 1.00),
+        (2.0014, 0.48 * (1.0 - 0.30 * f_damp), 1.42),
+        (3.0052, 0.25 * (1.0 - 0.45 * f_damp), 2.00),
+        (4.0128, 0.13 * (1.0 - 0.58 * f_damp), 2.75),
+        (5.0240, 0.06 * (1.0 - 0.68 * f_damp), 3.60),
+        (0.5, 0.07, 1.20),
+    )
+    _sf_tone(buf_l, buf_r, freq, t0, dur, gain, parts=parts, atk=0.005 + 0.004 * f_damp, dec=dec, pan=pan, spread=0.38)
+    # Soft mechanical felt-hammer knock right at strike onset
+    _sf_noise(
+        buf_l, buf_r, min(1200.0, max(240.0, freq * 1.45)), t0, min(0.032, dur * 0.3),
+        gain * (0.14 + 0.08 * f_damp), q=1.1, atk=0.001, dec=95.0, mode="lp", seed=19, pan=pan,
+    )
+
+
+def _sf_pluck(
+    buf_l: List[float], buf_r: List[float], freq: float, t0: float, dur: float, gain: float,
+    bright: float = 0.6, damp: float = 0.997, pick: float = 0.7, pick_pos: float = 0.24,
+    seed: int = 7, pan: float = 0.0,
+) -> None:
+    """Physical Karplus-Strong plucked string with pick-position comb shaping and
+    exact fractional-delay tuning (koto, shamisen, acoustic harp)."""
+    i0, n = _sf_span(buf_l, t0, dur)
+    if n < 8 or freq <= 0.0:
+        return
+    gl_l, gl_r = _sf_pan_gains(pan)
     period = _SF_RATE / freq
     size = int(period)
     if size < 2:
         return
     frac = period - size
     lcg = (seed * 2654435761 + int(freq * 97.0)) & 0xFFFFFFFF
-    line: List[float] = []
+    raw_exc: List[float] = []
     prev = 0.0
     for _ in range(size + 1):
         lcg = (lcg * 1664525 + 1013904223) & 0xFFFFFFFF
         prev += pick * (((lcg >> 8) / 8388608.0 - 1.0) - prev)
-        line.append(prev)
+        raw_exc.append(prev)
+    # Apply pick-position comb filter for authentic string timbre
+    pk_off = max(1, min(size - 1, int(round(size * max(0.05, min(0.48, pick_pos))))))
+    line = [raw_exc[k] - 0.55 * raw_exc[(k - pk_off) % (size + 1)] for k in range(size + 1)]
     mean = sum(line) / len(line)
     line = [v - mean for v in line]
     ln = size + 1
-    nr = max(8, min(int(0.012 * _SF_RATE), n // 4))
+    nr = max(12, min(int(0.015 * _SF_RATE), n // 4))
     rel0 = n - nr
     inv_nr = 1.0 / nr
     p, z = 0, 0.0
@@ -9815,126 +10771,197 @@ def _sf_pluck(
         z += bright * ((one_minus * line[q] + frac * oldest) * damp - z)
         line[p] = z
         p = q
-        buf[i0 + i] += z * gain * ((n - i) * inv_nr if i >= rel0 else 1.0)
+        e = gain * ((n - i) * inv_nr if i >= rel0 else 1.0)
+        v = z * e
+        idx_s = i0 + i
+        buf_l[idx_s] += v * gl_l
+        buf_r[idx_s] += v * gl_r
+
+
+def _sf_water(
+    buf_l: List[float], buf_r: List[float], freq: float, t0: float, dur: float, gain: float,
+    rise: float = 11.0, dec: float = 34.0, splash: float = 0.0, pan: float = 0.0,
+) -> None:
+    """Physical bubble-cavitation water droplet / liquid-crystal chirp: upward resonant
+    frequency glide with delicate harmonic sparkle and optional micro-splash air."""
+    _sf_tone(
+        buf_l, buf_r, freq * 0.78, t0, dur, gain,
+        parts=((1.0, 1.0, 1.0), (2.02, 0.14, 1.9)),
+        atk=0.0018, dec=dec, gl=rise, pan=pan,
+    )
+    if splash > 0.0:
+        _sf_noise(
+            buf_l, buf_r, min(7200.0, freq * 3.2), t0 + 0.002, min(0.036, dur * 0.6),
+            gain * splash, q=2.4, atk=0.001, dec=68.0, mode="bp", seed=13, pan=pan,
+        )
+
+
+def _sf_drum(
+    buf_l: List[float], buf_r: List[float], freq: float, t0: float, dur: float, gain: float,
+    bend: float = 12.0, bend_t: float = 0.028, dec: float = 9.5, slap: float = 0.25,
+    slap_hz: float = 280.0, pan: float = 0.0,
+) -> None:
+    """Pitched membrane / taiko / 80s synth-tom voice: pitch-dropping resonant body
+    layered with damped noise transient slap."""
+    _sf_tone(
+        buf_l, buf_r, freq, t0, dur, gain,
+        parts=((1.0, 1.0, 1.0), (1.59, 0.18, 2.2), (2.14, 0.07, 3.4)),
+        atk=0.0015, dec=dec, bend=bend, bend_t=bend_t, pan=pan,
+    )
+    if slap > 0.0:
+        _sf_noise(
+            buf_l, buf_r, slap_hz, t0, min(0.09, dur * 0.45), gain * slap,
+            q=1.2, atk=0.0008, dec=45.0, mode="lp", seed=23, pan=pan,
+        )
 
 
 def _sf_noise(
-    buf: List[float], freq: float, t0: float, dur: float, gain: float,
-    q: float = 1.5, gl: float = 0.0, atk: float = 0.002, dec: float = 30.0, mode: str = "bp", seed: int = 3,
+    buf_l: List[float], buf_r: List[float], freq: float, t0: float, dur: float, gain: float,
+    q: float = 1.5, gl: float = 0.0, atk: float = 0.002, dec: float = 30.0, mode: str = "bp",
+    seed: int = 3, pan: float = 0.0, stereo_w: float = 0.25,
 ) -> None:
-    """Filtered noise voice: 'bp' / 'lp' use a state-variable filter (sweepable with
-    `gl` semitones), 'hp' is an airy one-pole high-pass for breath, leaves and air."""
-    i0, n = _sf_span(buf, t0, dur)
+    """Stereo filtered noise voice: 'bp' / 'lp' use a sweepable state-variable filter;
+    'hp' uses a silky one-pole high-pass for breath, foliage, wind and mechanical air."""
+    i0, n = _sf_span(buf_l, t0, dur)
     if n < 8:
         return
+    gl_l, gl_r = _sf_pan_gains(pan)
     na = max(1, int(atk * _SF_RATE))
-    nr = max(8, min(int(0.012 * _SF_RATE), n // 4))
+    nr = max(12, min(int(0.014 * _SF_RATE), n // 4))
     rel0 = n - nr
     inv_na, inv_nr = 1.0 / na, 1.0 / nr
     a = gain
     a_k = math.exp(-dec / _SF_RATE)
-    lcg = (seed * 40503 + int(freq)) & 0xFFFFFFFF
+    lcg_l = (seed * 40503 + int(freq)) & 0xFFFFFFFF
+    lcg_r = (seed * 71933 + int(freq * 1.37) + 17) & 0xFFFFFFFF
+    sw = max(0.0, min(1.0, float(stereo_w)))
     if mode == "hp":
-        coef = math.exp(-_SF_TWO_PI * min(freq, 9000.0) / _SF_RATE)
-        lp = 0.0
+        coef = math.exp(-_SF_TWO_PI * min(freq, 11000.0) / _SF_RATE)
+        lp_l = lp_r = 0.0
         for i in range(n):
-            lcg = (lcg * 1664525 + 1013904223) & 0xFFFFFFFF
-            x = (lcg >> 8) / 8388608.0 - 1.0
-            lp = x + coef * (lp - x)
+            lcg_l = (lcg_l * 1664525 + 1013904223) & 0xFFFFFFFF
+            lcg_r = (lcg_r * 1664525 + 1013904223) & 0xFFFFFFFF
+            xl = (lcg_l >> 8) / 8388608.0 - 1.0
+            xr = (lcg_r >> 8) / 8388608.0 - 1.0
+            lp_l = xl + coef * (lp_l - xl)
+            lp_r = xr + coef * (lp_r - xr)
             if i < na:
-                e = a * i * inv_na
+                u = i * inv_na
+                e = a * u * u * (3.0 - 2.0 * u)
             elif i >= rel0:
-                e = a * (n - i) * inv_nr
+                u = (n - i) * inv_nr
+                e = a * u * u * (3.0 - 2.0 * u)
             else:
                 e = a
-            buf[i0 + i] += e * (x - lp)
+            hl, hr = xl - lp_l, xr - lp_r
+            idx_s = i0 + i
+            buf_l[idx_s] += e * (hl * (1.0 - 0.5 * sw) + hr * (0.5 * sw)) * gl_l
+            buf_r[idx_s] += e * (hr * (1.0 - 0.5 * sw) + hl * (0.5 * sw)) * gl_r
             a *= a_k
         return
-    f = 2.0 * math.sin(math.pi * min(max(40.0, freq), 3400.0) / _SF_RATE)
-    f_max = 2.0 * math.sin(math.pi * 3400.0 / _SF_RATE)
+    f = 2.0 * math.sin(math.pi * min(max(40.0, freq), 5400.0) / _SF_RATE)
+    f_max = 2.0 * math.sin(math.pi * 5400.0 / _SF_RATE)
     f_k = 2.0 ** (gl / 12.0 / n) if gl else 1.0
     q_damp = 1.0 / max(0.5, q)
-    comp = 0.55 + 0.45 * max(0.5, q) if mode == "bp" else 1.0
-    low = band = 0.0
+    comp = 0.58 + 0.42 * max(0.5, q) if mode == "bp" else 1.0
+    low_l = band_l = low_r = band_r = 0.0
     is_bp = mode == "bp"
     for i in range(n):
-        lcg = (lcg * 1664525 + 1013904223) & 0xFFFFFFFF
-        x = (lcg >> 8) / 8388608.0 - 1.0
-        low += f * band
-        band += f * (x - low - q_damp * band)
+        lcg_l = (lcg_l * 1664525 + 1013904223) & 0xFFFFFFFF
+        lcg_r = (lcg_r * 1664525 + 1013904223) & 0xFFFFFFFF
+        xl = (lcg_l >> 8) / 8388608.0 - 1.0
+        xr = (lcg_r >> 8) / 8388608.0 - 1.0
+        low_l += f * band_l
+        band_l += f * (xl - low_l - q_damp * band_l)
+        low_r += f * band_r
+        band_r += f * (xr - low_r - q_damp * band_r)
         if i < na:
-            e = a * i * inv_na
+            u = i * inv_na
+            e = a * u * u * (3.0 - 2.0 * u)
         elif i >= rel0:
-            e = a * (n - i) * inv_nr
+            u = (n - i) * inv_nr
+            e = a * u * u * (3.0 - 2.0 * u)
         else:
             e = a
-        buf[i0 + i] += e * comp * (band if is_bp else low)
+        vl = band_l if is_bp else low_l
+        vr = band_r if is_bp else low_r
+        idx_s = i0 + i
+        buf_l[idx_s] += e * comp * (vl * (1.0 - 0.5 * sw) + vr * (0.5 * sw)) * gl_l
+        buf_r[idx_s] += e * comp * (vr * (1.0 - 0.5 * sw) + vl * (0.5 * sw)) * gl_r
         a *= a_k
         if gl:
             f = min(f_max, f * f_k)
 
 
 def _sf_pulse(
-    buf: List[float], freq: float, t0: float, dur: float, gain: float,
+    buf_l: List[float], buf_r: List[float], freq: float, t0: float, dur: float, gain: float,
     duty: float = 0.5, cut: float = 2000.0, cut_gl: float = 0.0, q: float = 1.2,
-    atk: float = 0.002, dec: float = 10.0, gl: float = 0.0,
+    atk: float = 0.002, dec: float = 10.0, gl: float = 0.0, pan: float = 0.0,
 ) -> None:
-    """Pulse oscillator through a resonant sweeping low-pass (analog HUD / chip voice)."""
-    i0, n = _sf_span(buf, t0, dur)
-    if n < 8 or freq <= 0.0:
+    """Backward-compatible resonant pulse voice routed through the stereo analog engine."""
+    _sf_analog(
+        buf_l, buf_r, freq, t0, dur, gain, wave_mix=0.18, duty=duty, cut=cut, cut_gl=cut_gl,
+        q=q, atk=atk, dec=dec, gl=gl, detune=0.0022, pan=pan,
+    )
+
+
+def _sf_chorus(
+    buf_l: List[float], buf_r: List[float], mix: float = 0.28, rate: float = 0.85, depth_ms: float = 3.2,
+) -> None:
+    """Lush 1980s BBD-style stereo chorus (opposite-phase LFO modulated delay on L & R)."""
+    n = len(buf_l)
+    base_d = int(0.011 * _SF_RATE)
+    dep = max(2.0, depth_ms * _SF_RATE / 1000.0)
+    if base_d + int(dep) + 4 >= n:
         return
-    na = max(1, int(atk * _SF_RATE))
-    nr = max(8, min(int(0.010 * _SF_RATE), n // 4))
-    rel0 = n - nr
-    inv_na, inv_nr = 1.0 / na, 1.0 / nr
-    a = gain
-    a_k = math.exp(-dec / _SF_RATE)
-    step = freq / _SF_RATE
-    step_k = 2.0 ** (gl / 12.0 / n) if gl else 1.0
-    f = 2.0 * math.sin(math.pi * min(max(60.0, cut), 3400.0) / _SF_RATE)
-    f_max = 2.0 * math.sin(math.pi * 3400.0 / _SF_RATE)
-    f_min = 2.0 * math.sin(math.pi * 60.0 / _SF_RATE)
-    f_k = 2.0 ** (cut_gl / 12.0 / n) if cut_gl else 1.0
-    q_damp = 1.0 / max(0.5, q)
-    ph = low = band = 0.0
+    src_l = list(buf_l)
+    src_r = list(buf_r)
+    w = _SF_TWO_PI * rate / _SF_RATE
+    sin = math.sin
+    m = float(mix)
+    for i in range(base_d + int(dep) + 2, n):
+        mod = dep * sin(w * i)
+        dl = i - (base_d + mod)
+        dr = i - (base_d - mod)
+        il = int(dl)
+        ir = int(dr)
+        fl = dl - il
+        fr = dr - ir
+        wl = src_l[il] * (1.0 - fl) + src_l[il + 1] * fl
+        wr = src_r[ir] * (1.0 - fr) + src_r[ir + 1] * fr
+        buf_l[i] += wr * m
+        buf_r[i] += wl * m
+
+
+def _sf_echo(
+    buf_l: List[float], buf_r: List[float], ms: float = 105.0, fb: float = 0.30,
+    lp: float = 0.45, pingpong: bool = True,
+) -> None:
+    """Stereo tape echo with darkening low-pass and optional L<->R ping-pong cross-feedback."""
+    d_l = int(ms * _SF_RATE / 1000.0)
+    d_r = int((ms * (1.18 if pingpong else 1.03)) * _SF_RATE / 1000.0)
+    n = len(buf_l)
+    if d_l < 1 or d_l >= n:
+        return
+    zl = zr = 0.0
     for i in range(n):
-        x = 1.0 if ph < duty else -1.0
-        ph += step
-        if ph >= 1.0:
-            ph -= 1.0
-        low += f * band
-        band += f * (x - low - q_damp * band)
-        if i < na:
-            e = a * i * inv_na
-        elif i >= rel0:
-            e = a * (n - i) * inv_nr
-        else:
-            e = a
-        buf[i0 + i] += e * low
-        a *= a_k
-        step *= step_k
-        if cut_gl:
-            f = max(f_min, min(f_max, f * f_k))
+        if i >= d_l:
+            src_a = buf_r[i - d_l] if pingpong else buf_l[i - d_l]
+            zl += lp * (src_a - zl)
+            buf_l[i] += zl * fb
+        if i >= d_r:
+            src_b = buf_l[i - d_r] if pingpong else buf_r[i - d_r]
+            zr += lp * (src_b - zr)
+            buf_r[i] += zr * fb
 
 
-def _sf_echo(buf: List[float], ms: float = 90.0, fb: float = 0.3, lp: float = 0.5) -> None:
-    """In-place recirculating echo with a darkening low-pass in the feedback path."""
-    d = int(ms * _SF_RATE / 1000.0)
-    if d < 1 or d >= len(buf):
-        return
-    z = 0.0
-    for i in range(d, len(buf)):
-        z += lp * (buf[i - d] - z)
-        buf[i] += z * fb
-
-
-def _sf_reverb(buf: List[float], mix: float = 0.2, room: float = 0.8, damp: float = 0.35, lite: bool = False) -> None:
-    """Compact Schroeder reverb (damped parallel combs -> series all-pass diffusers).
-    `lite` halves the work for short UI micro-cues."""
-    n = len(buf)
+def _sf_reverb_channel(
+    src: List[float], combs: Tuple[int, ...], aps: Tuple[int, ...], mix: float, room: float, damp: float,
+) -> None:
+    n = len(src)
     wet = [0.0] * n
     keep = 1.0 - damp
-    for d in ((557, 673) if lite else (557, 613, 673, 743)):
+    for d in combs:
         if d >= n:
             continue
         comb = [0.0] * d
@@ -9942,12 +10969,14 @@ def _sf_reverb(buf: List[float], mix: float = 0.2, room: float = 0.8, damp: floa
         for i in range(n):
             y = comb[p]
             z = y * keep + z * damp
-            comb[p] = buf[i] + z * room
+            comb[p] = src[i] + z * room
             wet[i] += y
             p += 1
             if p == d:
                 p = 0
-    for d in ((139,) if lite else (139, 89)):
+    for d in aps:
+        if d >= n:
+            continue
         ap = [0.0] * d
         p = 0
         for i in range(n):
@@ -9958,13 +10987,87 @@ def _sf_reverb(buf: List[float], mix: float = 0.2, room: float = 0.8, damp: floa
             p += 1
             if p == d:
                 p = 0
-    g = mix * (0.5 if lite else 0.25)
+    g = mix / max(1.0, float(len(combs)))
     for i in range(n):
-        buf[i] += wet[i] * g
+        src[i] += wet[i] * g
+
+
+def _sf_reverb(
+    buf_l: List[float], buf_r: List[float], mix: float = 0.22, room: float = 0.80,
+    damp: float = 0.35, lite: bool = False,
+) -> None:
+    """True stereo decorrelated Schroeder reverb (prime delay sets offset between L and R
+    for realistic three-dimensional console/hall/cavern width)."""
+    if lite:
+        _sf_reverb_channel(buf_l, (787, 953), (199,), mix, room, damp)
+        _sf_reverb_channel(buf_r, (811, 991), (211,), mix, room, damp)
+    else:
+        _sf_reverb_channel(buf_l, (787, 881, 977, 1091), (199, 131), mix, room, damp)
+        _sf_reverb_channel(buf_r, (811, 907, 1009, 1123), (211, 139), mix, room, damp)
+
+
+def _sf_master(buf_l: List[float], buf_r: List[float], target_peak: float) -> None:
+    """Studio mastering bus: DC-blocking high-pass (~24 Hz), gentle analog soft-knee
+    warmth saturation, matched stereo normalization, and click-free micro fades."""
+    n = len(buf_l)
+    if n < 8:
+        return
+    # 1. DC-blocking 1-pole high-pass (R = 0.995 at 32 kHz -> ~25 Hz corner)
+    for ch in (buf_l, buf_r):
+        prev_x = 0.0
+        prev_y = 0.0
+        for i in range(n):
+            x = ch[i]
+            y = x - prev_x + 0.995 * prev_y
+            ch[i] = y
+            prev_x = x
+            prev_y = y
+    # 2. Musical soft-knee analog glue saturation
+    peak = 0.0
+    for i in range(n):
+        vl = buf_l[i]
+        vr = buf_r[i]
+        vl = vl / (1.0 + 0.16 * abs(vl))
+        vr = vr / (1.0 + 0.16 * abs(vr))
+        buf_l[i] = vl
+        buf_r[i] = vr
+        al = abs(vl)
+        ar = abs(vr)
+        if al > peak:
+            peak = al
+        if ar > peak:
+            peak = ar
+    if peak < 1e-9:
+        return
+    scale = target_peak / peak
+    fi = min(int(0.0012 * _SF_RATE), n // 8)
+    fo = min(int(0.008 * _SF_RATE), n // 4)
+    for i in range(n):
+        g = scale
+        if i < fi:
+            g *= i / fi
+        elif i >= n - fo:
+            g *= (n - i) / fo
+        buf_l[i] *= g
+        buf_r[i] *= g
 
 
 _SF_PRIMS: Dict[str, Callable[..., None]] = {
-    "tone": _sf_tone, "fm": _sf_fm, "pluck": _sf_pluck, "noise": _sf_noise, "pulse": _sf_pulse,
+    "tone": _sf_tone,
+    "fm": _sf_fm,
+    "analog": _sf_analog,
+    "piano": _sf_piano,
+    "pluck": _sf_pluck,
+    "water": _sf_water,
+    "drum": _sf_drum,
+    "noise": _sf_noise,
+    "pulse": _sf_pulse,
+}
+
+_SF_FX: Dict[str, Callable[..., None]] = {
+    "chorus": _sf_chorus,
+    "echo": _sf_echo,
+    "reverb": _sf_reverb,
 }
 
 # Per-event-class peak targets keep every scheme balanced without manual mixing.
@@ -9975,8 +11078,8 @@ def _sf_peak_target(event: str) -> float:
     if event in _SF_QUIET_UI:
         return 0.34
     if event == "theme":
-        return 0.72
-    return 0.52 if event.startswith("ui_") else 0.82
+        return 0.74
+    return 0.54 if event.startswith("ui_") else 0.84
 
 
 # -----------------------------------------------------------------------------
@@ -10405,16 +11508,17 @@ def sound_foundry_duration(theme_key: str, event: str) -> float:
     return max(float(n[2]) + float(n[3]) for n in cue[1])
 
 
-def sound_foundry_render(theme_key: str, event: str) -> List[float]:
-    """Render one cue to peak-balanced float samples; returns [] for unknown events."""
+def sound_foundry_render(theme_key: str, event: str) -> Tuple[List[float], List[float]]:
+    """Render one cue to mastered true-stereo (left, right) float buffers."""
     scheme = _sf_scheme(theme_key)
     cue = scheme["cues"].get(event) if isinstance(event, str) else None
     if not cue:
-        return []
+        return [], []
     room_name, notes = cue
     tail, effects = scheme["rooms"].get(room_name, (0.03, []))
     total = int((max(float(n[2]) + float(n[3]) for n in notes) + float(tail)) * _SF_RATE) + 64
-    buf = [0.0] * total
+    buf_l = [0.0] * total
+    buf_r = [0.0] * total
     for note in notes:
         prim_name, preset = scheme["voices"][note[0]]
         kwargs = dict(preset)
@@ -10422,30 +11526,30 @@ def sound_foundry_render(theme_key: str, event: str) -> List[float]:
             kwargs.update(note[5])
         pitch = note[1]
         freq = _sf_degree_hz(scheme, pitch) if isinstance(pitch, int) else float(pitch)
-        _SF_PRIMS[prim_name](buf, freq, float(note[2]), float(note[3]), float(note[4]), **kwargs)
+        _SF_PRIMS[prim_name](buf_l, buf_r, freq, float(note[2]), float(note[3]), float(note[4]), **kwargs)
     for fx_name, fx_kwargs in effects:
-        (_sf_reverb if fx_name == "reverb" else _sf_echo)(buf, **fx_kwargs)
-    peak = max(max(buf), -min(buf))
-    if peak < 1e-9:
-        return []
-    scale = _sf_peak_target(event) / peak
-    fade = min(int(0.006 * _SF_RATE), total // 4)
-    for k in range(fade):
-        buf[total - 1 - k] *= k / fade
-    return [v * scale for v in buf]
+        fx_fn = _SF_FX.get(fx_name)
+        if fx_fn is not None:
+            fx_fn(buf_l, buf_r, **fx_kwargs)
+    _sf_master(buf_l, buf_r, _sf_peak_target(event))
+    return buf_l, buf_r
 
 
 def sound_foundry_wav(theme_key: str, event: str) -> bytes:
-    """Render one cue to a unity-gain 16-bit mono WAV; b'' for unknown events."""
-    samples = sound_foundry_render(theme_key, event)
-    if not samples:
+    """Render one cue to a mastered unity-gain 16-bit stereo 32 kHz WAV."""
+    buf_l, buf_r = sound_foundry_render(theme_key, event)
+    if not buf_l:
         return b""
-    pcm = array.array("h", (int(max(-32000.0, min(32000.0, v * 32000.0))) for v in samples))
+    pcm = array.array("h")
+    n = len(buf_l)
+    for i in range(n):
+        pcm.append(int(max(-32000.0, min(32000.0, buf_l[i] * 32000.0))))
+        pcm.append(int(max(-32000.0, min(32000.0, buf_r[i] * 32000.0))))
     if sys.byteorder != "little":
         pcm.byteswap()
     out = io.BytesIO()
     with wave.open(out, "wb") as wf:
-        wf.setnchannels(1)
+        wf.setnchannels(2)
         wf.setsampwidth(2)
         wf.setframerate(_SF_RATE)
         wf.writeframes(pcm.tobytes())
@@ -10453,7 +11557,7 @@ def sound_foundry_wav(theme_key: str, event: str) -> bytes:
 
 
 def scale_wav_gain(data: bytes, gain: float) -> bytes:
-    """Return a copy of a 16-bit mono WAV with its PCM scaled by `gain` (0..1.2)."""
+    """Return a copy of a 16-bit PCM WAV (mono or stereo) scaled by `gain` (0..1.2)."""
     if not data or abs(gain - 1.0) < 0.005:
         return data
     with wave.open(io.BytesIO(data), "rb") as rf:
@@ -17236,7 +18340,13 @@ class JobWorker(QThread):
                                     self.settled = True
                                 return
                             continue
-                        self._emit_failed(exc.message, 0.0)
+                        fail_msg = exc.message
+                        if exc.rc == "KudosUpfront" or "upfront" in fail_msg.lower() or "kudos to fulfil" in fail_msg.lower():
+                            fail_msg = (
+                                f"{fail_msg} — Tip: keep steps within free-tier budget (MOSS-S <= 37, "
+                                f"resolution <= 1 MP, Allow slow workers ON) or enable 'Allow kudos downgrade' in Settings."
+                            )
+                        self._emit_failed(fail_msg, 0.0)
                         return
                     except Exception as exc:  # noqa: BLE001
                         self._emit_failed(f"{exc.__class__.__name__}: {exc}", 0.0)
@@ -17247,12 +18357,20 @@ class JobWorker(QThread):
                         self._emit_failed("AI Horde returned no request id", 0.0)
                         return
                     kudos = float(sub.get("kudos") or 0.0)
+                    warn_codes: List[str] = []
+                    for w_item in (sub.get("warnings") or []):
+                        if isinstance(w_item, dict):
+                            wc = str(w_item.get("code") or "")
+                            wm = str(w_item.get("message") or "")
+                            if wc or wm:
+                                warn_codes.append(wc or wm)
+                                STUDIO_LOG.warn("HORDE", f"Job #{jid} API warning [{wc}]: {wm}")
                     STUDIO_LOG.info("HORDE", f"Job #{jid} submitted -> {rid[:10]} ({kudos:.0f} kudos)")
                     self.progress.emit(jid, {
                         "horde_id": rid,
                         "kudos": kudos,
                         "state": STATE_WAITING,
-                        "message": "",
+                        "message": (f"Warning: {', '.join(warn_codes)}" if warn_codes else ""),
                         "outage_attempts": 0,
                         "resumed_from_journal": False,
                     })
