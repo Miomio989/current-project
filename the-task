@@ -1,5 +1,6 @@
 [Important: clean up the remnants of the previous (unrelated) session.]
-You are a professional music composer and producer. Your task is to create 10 of high-quality midi tracks, based on the direction (music style, compositional approach, genre) of the samples from this zip file:
-https://github.com/Miomio989/current-project/raw/refs/heads/main/MIDI%20Files.zip
-Study the style of those tracks, not to copy them directly, but to create the new original tracks that has a similar style, like it was made by the same composer for the same project.
-The web app itself is very plain and simple, with only the simple default-type web audio player (with possibility to save each track by right click context menu) and nothing else.
+You are a 3DCG artist and a senior 3D model creator. Your task is to make a rigged 3D model of a character in T-Pose, based very closely on this reference (the topology example preview is included as thin white lines, consider it WITHOUT making it a part of the textures):
+https://raw.githubusercontent.com/Miomio989/current-project/refs/heads/main/ref.jpg
+For the textures, using vector tools for raster to create raster textures (up to 512x512 in resolution).
+
+For the deliverables, make the zip archive with the resulting files, stored permanently in the output folder. For the web app, make a simple page with just an image preview in jpg format, showing a render of the resulting model, and nothing else.
