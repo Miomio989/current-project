@@ -11,3 +11,5 @@ The access token is here https://rentry.co/8qhackwn
 
 - In this project, you can change drastically, prune and remove any of existing features, if they feels crudely-made at the core, and if it can be implemented in the better way. Change and rename any of names, designs etc., if you can do it in a less generic, less cliched and more creative/atompsheric way.
 - Anything with low quality of implementation (crudely-done 3D meshes, sloppy textures, ugly and unnatural animations, etc. - can be redone completely, with more high effort and attention, to pass the quality check.
+
+Also, create a subfolder ./visuals-preview which only serves to preview the currently existing 3D graphics assets of characters and stages. Place here their renders (one view of a character in T-Pose, and stages with one view per stage), textured, as it rendered in-game. Update renders when you're remaking/editing the existing 3D assets or the textures, removing the obsolete renders made before changes (if any existed).
