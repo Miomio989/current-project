@@ -10,8 +10,7 @@ Also add an entry in the changelog of the Readme at the repo (without editing an
 https://github.com/Miomio989/queens-battleground/
 The access token is here https://rentry.co/8qhackwn
 
-- In this work session, focus on the adding and remaking (improvement/refining) of the music tracks to make it follow professional, senior compositor studio standards, as the production-level synthesized techno music tracks in a high-budget AAA game. Also improve overall SFX.
-
-Be aware, that there are other contributors working on this repository, who may push some changes at any moment. You are focusing on the sound part currently, so there will be no contradicting changes.
+- - In this work session, focus on the improvement/refining of the sceneries (stages), their geometry and design, overall look. Make sure it look cinematic and distinctive, with unqiue level design.
+Be aware, that there are other contributors working on this repository, who may push some changes at any moment. You are focusing on the stages part currently, so there will be no contradicting changes.
 
 The subfolder ./visuals-preview only serves to preview the currently existing 3D graphics assets of characters and stages. Place here their renders (one view of a character in T-Pose, and stages with one view per stage), textured, as it rendered in-game. Update renders when you're remaking/editing the existing 3D assets or the textures, removing the obsolete renders made before changes (if any existed).
