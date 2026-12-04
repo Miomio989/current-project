@@ -9,8 +9,8 @@ Also add an entry in the changelog of the Readme at the repo (without editing an
 https://github.com/Miomio989/queens-battleground/
 The access token is here https://rentry.co/8qhackwn
 
-- In this work session, focus on the existing stages scenery for more polished and refined, cinematic, studio-quality, professionally-done look of the in-game sceneries.
+- In this work session, focus on adding the new playable characters based on the references in the ./concept/new-chars, along with their distinctive and unique combat moves, motion sets, vfx, sfx, etc.
 
-Be aware, that there are other contributors working on this repository, who may push some changes at any moment. You are focusing on the scenery part currently, so there will be no contradicting changes.
+Be aware, that there are other contributors working on this repository, who may push some changes at any moment. You are focusing on the new characters part currently, so there will be no contradicting changes.
 
 The subfolder ./visuals-preview only serves to preview the currently existing 3D graphics assets of characters and stages. Place here their renders (one view of a character in T-Pose, and stages with one view per stage), textured, as it rendered in-game. Update renders when you're remaking/editing the existing 3D assets or the textures, removing the obsolete renders made before changes (if any existed).
