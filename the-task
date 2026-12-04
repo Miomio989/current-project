@@ -10,8 +10,8 @@ Also add an entry in the changelog of the Readme at the repo (without editing an
 https://github.com/Miomio989/queens-battleground/
 The access token is here https://rentry.co/8qhackwn
 
-- In this work session, focus on the improvement/refining of the motion (less crude animations, more of physically and anatomically accurate motion produced carefully). Implement the most efficient approach, to make character's moves look and feel like it w Also make everything look more cinematic, with the cinematic qualities like those of "Heavy Rain" and "Uncharted 2" games.
+- In this work session, focus on the improvement/refining of the sceneries (stages), their geometry and design, overall look. Make sure it look cinematic and distinctive, with unqiue level design.
 
-Be aware, that there are other contributors working on this repository, who may push some changes at any moment. You are focusing on the visual part currently, so there will be no contradicting changes.
+Be aware, that there are other contributors working on this repository, who may push some changes at any moment. You are focusing on the stages part currently, so there will be no contradicting changes.
 
 The subfolder ./visuals-preview only serves to preview the currently existing 3D graphics assets of characters and stages. Place here their renders (one view of a character in T-Pose, and stages with one view per stage), textured, as it rendered in-game. Update renders when you're remaking/editing the existing 3D assets or the textures, removing the obsolete renders made before changes (if any existed).
