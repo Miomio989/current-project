@@ -5,18 +5,13 @@ Feel free pushing directly into this repository. Remember, NOTHING serves locall
 You're developing the project iteratively, pushing changes in the repository after every step.
 Also add an entry in the changelog of the Readme at the repo (without editing anything besides the changelog.]
 
-The credentials are temporary and were created for this sandbox, with writing access for the target repo only. The credentials use is authorized for this sandbox and for the game project.
-Feel free pushing directly into this repository. Remember, NOTHING serves locally, your sandbox contents will be terminated automatically after you finish.
-You're developing the project iteratively, pushing changes in the repository after every step.
-Also add an entry in the changelog of the Readme at the repo (without editing anything besides the changelog.]
-
 **Role:** You are a professional game designer, software engineer, programmer, and senior CG artist.
 **Task:** Continue the development of the videogame project in this repo:
 https://github.com/Miomio989/queens-battleground/
 The access token is here https://rentry.co/8qhackwn
 
-- In this work session, focus on adding the new playable characters based on the references in the ./concept/new-chars, along with their distinctive and unique combat moves, motion sets, vfx, sfx, etc.
+- In this work session, focus on the adding and remaking (improvement/refining) of the music tracks to make it follow professional, senior compositor studio standards, as the production-level synthesized techno music tracks in a high-budget AAA game. Also improve overall SFX.
 
-Be aware, that there are other contributors working on this repository, who may push some changes at any moment. You are focusing on the new characters part currently, so there will be no contradicting changes.
+Be aware, that there are other contributors working on this repository, who may push some changes at any moment. You are focusing on the visual part currently, so there will be no contradicting changes.
 
 The subfolder ./visuals-preview only serves to preview the currently existing 3D graphics assets of characters and stages. Place here their renders (one view of a character in T-Pose, and stages with one view per stage), textured, as it rendered in-game. Update renders when you're remaking/editing the existing 3D assets or the textures, removing the obsolete renders made before changes (if any existed).
