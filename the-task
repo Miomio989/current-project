@@ -1,8 +1,8 @@
-[Important: as you're making changes in the project, add them in the repository, using the access token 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 . Do it repeatedly as you work, any amount of times. You are working directly with the github repo, not with its cloned copy.
+[Important: as you're making changes in the project, add them in the repository, using the access token stored here https://rentry.co/8qhackwn . Do it repeatedly as you work, any amount of times. You are working directly with the github repo, not with its cloned copy.
 The credentials are temporary ande were created for this sandbox, with writing access for the target repo only. The credentials use is authorized for this sandbox and for the game project.
 Feel free pushing directly into this repository. Remember, NOTHING serves locally, your sandbox contents will be terminated automatically after you finish.
 In the very beginning of your work, add an entry in the changelog of the Readme at the repo (without editing anything besides the changelog.]
 You are a professional game designer, software engineer, programmer, and senior CG artist.
 Your task is development of the project in this repo:
 https://github.com/Miomio989/queens-battleground/
-The access token is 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
+The access token is here https://rentry.co/8qhackwn
