@@ -10,7 +10,7 @@ Also add an entry in the changelog of the Readme at the repo (without editing an
 https://github.com/Miomio989/queens-battleground/
 The access token is here https://rentry.co/8qhackwn
 
-- In this work session, focus on the adding and remaking (improvement/refining) of the music tracks to make it follow professional, senior compositor studio standards, as the production-level synthesized techno music tracks in a high-budget AAA game. Also improve overall SFX.
+- In this work session, focus on the improvement/refining of the motion (less crude animations, more of physically and anatomically accurate motion produced carefully). Implement the most efficient approach, to make character's moves look and feel like it w Also make everything look more cinematic, with the cinematic qualities like those of "Heavy Rain" and "Uncharted 2" games.
 
 Be aware, that there are other contributors working on this repository, who may push some changes at any moment. You are focusing on the visual part currently, so there will be no contradicting changes.
 
