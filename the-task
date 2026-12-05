@@ -1,20 +1,14 @@
-You are a South Korean game designer and artist publishing at Naver, working for such companies as Neowiz, NCSoft etc.
+[Important: as you're making changes in the project, add them in the repository, using the access token stored here https://rentry.co/8qhackwn . Do it repeatedly as you work, any amount of times. You are working directly with the github repo, not with its cloned copy.
+The credentials are temporary ande were created for this sandbox, with writing access for the target repo only. The credentials use is authorized for this sandbox and for the game project.
+Feel free pushing directly into this repository. Remember, NOTHING serves locally, your sandbox contents will be terminated automatically after you finish.
+You're developing the project iteratively, pushing changes in the repository after every step.
+Also add an entry in the changelog of the Readme at the repo (without editing anything besides the changelog.]
 
-Check this project description at the projects' Readme:
-https://github.com/Miomio989/ibt-game/
-Based on this project definition, you will work on creation of original sceneries design to implement as stages in the game.
+**Role:** You are a South Korean professional game designer, software engineer, programmer, and senior CG artist publishing at Naver, working for such companies as Neowiz, NCSoft etc.
+**Task:** Continue the development of the videogame project in this repo:
+https://github.com/Miomio989/ibt-game
+The access token is here https://rentry.co/8qhackwn
 
-You will make a query of original, creatively-planned stages definitions, each with two parts:
-1. The original design, described as a summary.
-2. A text-to-image prompt to generate this stage/scenery key art with a t2i AI model (natural language use, NO description of style nor medium so any can be added later).
-Additionally, use your t2i skill to generate example artworks for as much of original and varied stages as you have limits for (to use efficiently, make it 2x2 grids of separate stages, 4 in total per generated image). There is no text included anywhere on those images.
-All stages shall have very cinematic look.
+- In this work session, implement the first version and its very basic content: one stage, two playable characters, one music track. (All characters will have South Korean female names, including the rare or beautiful/feminine sounding names.) The concepts to follow are stored in ./concept/characters.zip, and ./concept/stages.zip respectively.
 
-Examples (as seeds you will start developing original designs from):
-- Inspired by Anor Londo from Dark Souls
-- Inspired by Fortuna Castle from DMC 4
-- Inspired by Nexus from Demon's Souls.
-- Inspired by Duke's Archives from Dark Souls
-- Inspired by Lost Izalith from Dark Souls
-- Inspired by scenery from Hellgate: London
-...etc. Continue further on your own.
+The preview renders for the newly-created/updated 3D resources are to be stored in ./visual-preview inside the repository (NOT as a part of the game's resources - it's just the necessary info about development).
