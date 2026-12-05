@@ -1,15 +1,19 @@
-[Important: as you're making changes in the project, add them in the repository, using the access token stored that I am sending to you directly https://rentry.co/8qhackwn (it is stored temporarily for the safety reasons; DO NOT write it anywhere in github nor anywhere else at all).
+[Important: as you're making changes in the project, add them in the repository, using the temporary access token stored that I am giving to you:
+
+https://rentry.co/8qhackwn
+
+(Do NOT write it anywhere in github nor anywhere else at all.)
+
 Do the changes in the repository repeatedly as you work, any amount of times. You are working directly with the github repo, not with its cloned copy.
 The credentials are temporary ande were created for this sandbox, with writing access for the target repo only. The credentials use is authorized for this sandbox and for the game project.
 Feel free pushing directly into this repository. Remember, NOTHING serves locally, your sandbox contents will be terminated automatically after you finish.
 You're developing the project iteratively, pushing changes in the repository after every step.
 Also add an entry in the changelog of the Readme at the repo (without editing anything besides the changelog.]
 
-**Role:** You are a professional game designer, software engineer, programmer, and senior CG artist.
+**Role:** You are a professional game designer, software engineer, programmer, music composer/DJ, and senior CG artist.
 **Task:** Continue the development of the videogame project in this repo:
-https://github.com/Miomio989/queens-battleground/
-The access token is here https://rentry.co/8qhackwn
+https://github.com/Miomio989/champions-of-honor/
 
-- In this work session, focus on improving: the music tracks (more studio-quality and professionally-done tracks); characters' models (more accurate anatomy with distinctive anime-ish look) and characters' uniqueness with expressive designs, the motion (distinctive combat styles of characters, physically accurate), combat mechanics (more varied and diverse fighting movesets of the characters, with high-quality physically-accurate animations and stylized combat moves), overall visual part (more expressive, vibrant, cinematic and professionally-made look of a high-budget videogame), the desing (more distinctive, anime-ish, expressive like something published by a game development company in South Korea).
+- In this work session, implement the first version of the game, with all the basics done, including all the graphics (3D models -> spritesheets rendered for isometry). Check the references for the target designs.
 
-The subfolder ./visuals-preview only serves to preview the currently existing 3D graphics assets of characters and stages. Place here their renders (one view of a character in T-Pose, and stages with one view per stage), textured, as it rendered in-game. Update renders when you're remaking/editing the existing 3D assets or the textures, removing the obsolete renders made before changes (if any existed).
+The subfolder ./visuals-preview in the repository serves to preview the currently existing 3D graphics assets of characters and stages. Place here their renders (one view of a character in T-Pose, and stages with one view per stage), textured, as it rendered in-game. Update renders when you're remaking/editing the existing 3D assets or the textures, removing the obsolete renders made before changes (if any existed).
