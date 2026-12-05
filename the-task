@@ -14,6 +14,6 @@ Also add an entry in the changelog of the Readme at the repo (without editing an
 **Task:** Continue the development of the videogame project in this repo:
 https://github.com/Miomio989/champions-of-honor/
 
-- In this work session, implement the first version of the game, with all the basics done, including all the graphics (3D models -> spritesheets rendered for isometry). Check the references for the target designs.
+- In this work session, implement: better trees (using of 2D sprite-based leaves); more badass look of the hero, like characters from Boris Vallejo and Frank Frazetta retro fantasy paintings; more frames of animation where applicable (e.g. 16 frames for windmill instead of just 4); better textures (using vector tools like mesh gradients, layers, transparency etc.) and simulating digital brushtrokes (like in digital painting technique with Wacom) where applicable, then re-render the sprites. Do overall redesigns of the objects, sprites and graphics at all. Make any other improvements. Ensure vibrant cinematic-looking graphics, even if implemented with 2D sprites in isometry and not in realtime 3D.
 
 The subfolder ./visuals-preview in the repository serves to preview the currently existing 3D graphics assets of characters and stages. Place here their renders (one view of a character in T-Pose, and stages with one view per stage), textured, as it rendered in-game. Update renders when you're remaking/editing the existing 3D assets or the textures, removing the obsolete renders made before changes (if any existed).
