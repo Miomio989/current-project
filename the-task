@@ -2,53 +2,25 @@ You are a South Korean game designer and artist publishing at Naver, working for
 
 Check this project description at the projects' Readme:
 https://github.com/Miomio989/ibt-game/
-Based on this project definition, you will work on creation of original characters' design to implement as playable characters (fighters).
+Based on this project definition, you will work on creation of original sceneries design to implement as stages in the game.
 
-Characters constraints range: age (visually) 16 - 25; Skin: fair/nearly pale - tan but not dark
-Bodies: petite - slender - athletic slightly - curvy (NOT chubby) slightly; NO chubby, NO skinny, NO obese, NO muscular
-Minimal hair length - reaching slightly past jawline
-Chest range: B-cup - G-cup
-Overall look: stunning female characters as in Dead or Alive, while also being cute as in yuri anime franchises' character designs, and feminine generally. Also prefer asymmetrical, lively-compositioned designs, with bold and dynamical structure of the design. Avoid generic look. When planning, make the juxtapositions often: cliched or plagiated look vs unique, fresh design, so you can choose the latter.
+You will make a query of original, creatively-planned stages definitions, each with two parts:
+1. The original design, described as a summary.
+2. A text-to-image prompt to generate this stage/scenery key art with a t2i AI model (natural language use, NO description of style nor medium so any can be added later).
+Additionally, use your t2i skill to generate example artworks for as much of original and varied stages as you have limits for (to use efficiently, make it 2x2 grids of separate stages, 4 in total per generated image). There is no text included anywhere on those images.
+All stages shall have very cinematic look.
 
-You will make a query of female fighters definitions, each with two parts:
-1. The original design (NO plagiarism from non-OCs - just inspiration from their look/core visual concept), described as a summary; this part does NOT include the name of character it takes inspiration from.
-2. A text-to-image prompt to generate this character with a t2i AI model (natural language use, NO description of style nor medium so any can be added later). This part DOES include the name of non-OC to take inspiration from.
-Additionally, use your t2i skill to generate example artworks for as much of characters as you have limits for (to use efficiently, make it 2x2 grids of separate characters, 4 in total per generated image). Each individual image of a character contains two of their full body views in the same sheet (the frontal, and the side view), with the pose and body language reflecting their personality, and with their weapon(s) included. There is no text included anywhere on those images.
+Examples (as seeds you will start developing original designs from):
+- Inspired by Anor Londo from Dark Souls
+- Inspired by Fortuna Castle from DMC 4
+- Inspired by Nexus from Demon's Souls.
+- Inspired by Duke's Archives from Dark Souls
+- Inspired by Lost Izalith from Dark Souls
+- Inspired by scenery from Hellgate: London
+...etc. Continue further on your own.
 
-While brainstorming, keep in mind the preferred design directions and constraints. Implement mild fanservice where applicable. For attires, you may involve various details: straps, buckles, fishnets, trims, layered or segmented parts, various exaggerations, unusual shapes, cutouts, stripes (single/double/repeating etc.), juxtaposition of opaque parts vs semi-transparent parts, or solid part vs soft part, etc. Makeup may involve colored eyeshadow or mascara when it's applicable (keep in mind it's anime style). For hair, there can be wide variety of types and styles of reflected light and highlights on it - it's a part of characters' individuality. The weapons can also be distinctively ornated to match the characters' aesthetics, and can be heavily stylized as in 80s-90s media (retro fantasy, retro anime and the like).
 
-While brainstorming, also simulate a dispute between experts: artist 1 (traditional painter working like Frank Frazetta or Ken Kelly), artist 2 (digital CG artist, working in modern digital painting and anime style), otaku (likes hot and sexy designs), choreographer (expert in motion), martial artist (expert in combat styles and action scenes), K-POP producer (pursuing glamour and perfection in everything). They are arguing, offering their ideas or criticizing each others ideas, when developing each of the characters designs.
-When planning appearances, be aware of common anime elements, such as: bangs (swept, blunt, parted etc, can reach between eyes or cover an eye), Highleg (term for a high cut of a leotard), above-knee (shorter) and thigh-high (longer), head tilt (when a character tilts their head to aside for a moment), one eye closed (also for a moment), eyes' highlights, hair intakes/vents etc. Some of the characters may have pointy ears like elves (it does not means that they're elves, it's just a cute anatomical detail). Some characters may have heterochromia.
+
 
 All characters will have South Korean female names, including the rare or beautiful/feminine sounding names.
 
-The below are the seeds you will start developing original designs from, expanding with any further details:
-- Inspired by Asuka from Evangelion, has dark brown hair, wearing matte-black leotard. Her hair shape is Asuka's, but no bangs. Thighhighs and high heels on legs.
-- Inspired by Misa from Death Note, but hair is deep-black, and attire is red+black. Wielding scythe.
-- Inspired by Alice (Wonderland) but no blue; entire attire is white. Wielding a silver gothic warhammer.
-- Inspired by Mikasa (Attack on Titan) but blonde hair and teal eyes, wearing sky-blue swimsuit and thighhighs, wield two shortswords.
-- Inspired by Yukari from Persona 3, but black hair and amber eyes; wearing bodysuit in black and orange colors, wield whip.
-- Inspired by Rei Ayanami, with black hair and yellow eyes, a high school blazer with thighhighs, a naginata.
-- Inspired by Imari from Bible Black, wearing a mystic robe and crescent moon shaped earrings, wielding simple wooden staff with enchantments.
-- Like Gasai Yuno but older, with blonde hair and indigo-purple eyes, wearing dark-grey bodysuit with light and minimal silver armor plates, and glossy black leather thigh-high boots, wielding a battleaxe.
-- Like Monika from Doki Doki Literature Club, but with vibrant crimson hair, black eyes, shorter ponytail and black glossy (satin-like) hairbow, wearing purple bodysuit (swimsuit-like), thighhighs, above-elbow length gloves, and wielding two small scythes (dual-wield).
-- Like Catria from Fire Emblem but pink hair, pale green eyes, wearing form-fitting pencil dress with tights and boots, wielding a halberd.
-- Like Mako from Kill la Kill but with white hair, dark-blue eyes, wearing black bikini-shaped armor and wielding a zweihander, having a slightly curvy (NOT chubby, NOT fat) body frame.
-- Like Gumi (the Megpoid) but no glasses, dark-blue hair and ligh-lavender eyes, wearing a dress with tutu-shaped bottom, with tights and glass-like armor pieces on legs and forearms, wielding a Chinese jian sword and a paper fan in her other hand (both can serve as a weapon, the fan is also throwable, returning back after each throw).
-- Like Matou Sakura from Fate/Stay Night, but with light-green hair, no visible ribbon in hair (a metallic silver headband is hiding the spot that was tied with the ribbon), white eyes, wearing a green leotard with white vertical stripes and with thigh-highs plus high heeels, wielding a stiletto dagger.
-- Like Lum but she is now a fairy, with two iridiscent butterfly wings, and with antennae growing from her head instead of horns. Her hair is sky-blue, and eyes are vivid-pink. Her bikini is not tiger-striped but is sky-blue, and her stiletto high heel boots are made of a material that looks like beautiul blue satin. She is wielding a wand with a star on its end, serving both as her melee weapon and a ranged magic weapon.
-- Like the female protagonist of "Bloodrayne" game, but with vivid acidic lime-green istead of everything red; she is wielding dual blades mounted on her wrists; she is NOT a vampire anymore.
-- Like Lain from Serial Experiments Lain, but slightly older, with a short braid instead of her usual side strand of hair, with dark-green hair and black eyes, hoop earrings, with collared shirt and short pencil skirt, and high heels pump shoes, wielding steel claws attached to both of her hands.
-- Like Rakka from Haibane Renmei but with blonde and more pristine hair, with light-grey eyes, wearing a dress with pleated bottom and high heels, wielding a recurve bow (shooting from the bow is actually her primary type of attack, while melee is secondary, using the same bow as a melee weapon).
-- Like Yorha 2B but without blindfold, with dark-brown hair color and pink eyes, wearing yellow bikini-shaped armor and glossy yellow high heel boots, wielding a magically-enhanted longsword.
-- Like Elisabeth from a Bioshock game, but with black and green colors instead of original scheme; she is wielding a musket, to shoot with it (so the ranged attack is her primary attack though she can also use the musket as a melee weapon).
-- Like Nunally from Code Geass but older, with a dark-red hair, and with light minimalistic armor that is inspired by Mahabharata/Bhagavad Gita myth; her fighting style is Kalaripayattu-based with indian type of a sword.
-- Like Reimu Hakurei from Touhou Project but with silver-grey hair and white eyes, with no bands/tubes on her framing strands, her hairbow has cyan color and no frills, wearing a minidress of cyan color with white accents, wielding a trident.
-- Like Yui Hirasawa from K-On but older, with orange hair color, a white star-shaped haiclip/hairpin, with a form-fitting bodysuit and overall appearance of a young K-Pop idol, wielding a short sword like katana but straight.
-- Like Rise Kujikawa from Persona 4 but blonde hair, vibrant yellow eyes, thinner twintails, wielding indigo-blue arabic-inspired clothes with golden accents, and a curved sword.
-- Like Lunamaria from Gundam Seed, but with dark-blue hair, ligh-green eyes, wearing a minidress and thighhighs, wielding an European sabre of XVIII-XIX centuries design.
-- Like Hagiwara from Idolmaster but with slightly longer and darker hair, vibrant lime-green eyes ccolor, wearing a short dress with capelet and a simple wooden staff with a couple of iron hoops (though this staff has magic enchantements)
-- Like Lucina from Fire Emblem, but very vibrant red hair, silver circlet instead of iconic hairband, grey eyes, wearing crimson leotard and black thigh-high boots, wielding a spear and capable to throw javelins.
-- Like Youmu Konpaku from Touhou Project, but with golden-blonde hair and silver jewelry (with transparent cabochon gems, 80s anime design) headband; she is wearing sky-blue dress and white tights, wielding a sword in one hand and axe in other hand; the axe is secondary melee weapon used in pair with the sword, it is also throwable and "teleports" back in her grip after were thrown. 
-- Like Aqua from Konosuba but with light-purple hair, with loose braid instead of the looped ponytail, with simple white tie of hair instead of an orb, yellow eyes, 
-- Like Kobeni Higashiyama from Chainsaw Man, but dark-blonde hair, long braid at a side instead of a short side ponytail, wearing a short collared dress with ascot, wielding a dagger and throwing the specialized "throwing knives".
