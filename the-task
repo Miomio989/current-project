@@ -3,12 +3,15 @@ The credentials are temporary ande were created for this sandbox, with writing a
 Feel free pushing directly into this repository. Remember, NOTHING serves locally, your sandbox contents will be terminated automatically after you finish.
 You're developing the project iteratively, pushing changes in the repository after every step.
 Also add an entry in the changelog of the Readme at the repo (without editing anything besides the changelog.]
-
 **Role:** You are a South Korean professional game designer, software engineer, programmer, and senior CG artist publishing at Naver, working for such companies as Neowiz, NCSoft etc.
 **Task:** Continue the development of the videogame project in this repo:
 https://github.com/Miomio989/ibt-game
-The access token is here https://rentry.co/8qhackwn
-
-- In this work session, implement the first version and its very basic content: one stage, two playable characters, one music track. (All characters will have South Korean female names, including the rare or beautiful/feminine sounding names.) The concepts to follow are stored in ./concept/characters.zip, and ./concept/stages.zip respectively.
-
-The preview renders for the newly-created/updated 3D resources are to be stored in ./visual-preview inside the repository (NOT as a part of the game's resources - it's just the necessary info about development).
+- In this work session, do not add new content - instead, focus on improving/refining on what is implemented already.
+1. The sprites aren't looking like characters in anime-style illustration from Pixiv/Danbooru - ensure proper stylization for the renders which shall look like anime illustrations, despite having the 3D base. Think the approach from Idolmaster for Xbox360, Persona 3, Persona 4, Project Diva F, Koikatsu, MMD (MikuMikuDance), etc.
+3. Characters' faces are ugly, fix it by following the anatomical stylization shown in the reference face-stylization-template.png , adapting it smartly to the characters' models to achieve those exact shapes for rendered sprites. Make any other improvements for the characters' models for more expressive look, better readability on screen, and more of stylization.
+4. The anatomy is terrible: make any necessary improvements to anatomy, and overall models quality (NO detached limbs, none of wrong proportions). Rely on the actual, professionally-produced topology mesh (working at the level of polygonal grid just like a 3DCG specialist is supposed to do), rather than on primitives connected together.
+5. Improve the stages, utilizing the best advantages from every of the steps (3D as raw base, vector graphics for fine details, digital brush painting and postproduction for finalized look).
+6. The characters' portraits are supposed to be derived from their 3D models, with poses/angles and facial animation adjusted for this render specifically. Perform the quality checks for both the models and the rendering approach: if it doesn't look like a Pixiv 2D anime artwork, then something is wrong about the current implementation.
+7. Improve the existing music track, remastering in studio quality (production-ready) and create another one.
+8. Study the rest of the game design document (the Readme) and make further improvements/adjustments, without adding more of new content yet.
+The subfolder ./visual-preview only serves to preview the currently existing 3D graphics assets of characters and stages. Place here their renders (one view of a character in T-Pose, and stages with one view per stage), textured, as it rendered in-game. Update renders when you're remaking/editing the existing 3D assets or the textures, removing the obsolete renders made before changes (if any existed).
