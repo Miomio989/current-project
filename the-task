@@ -1,10 +1,13 @@
-[Important: as you're making changes in the project, add them in the repository, using the access token stored here https://rentry.co/8qhackwn . Do it repeatedly as you work, any amount of times. You are working directly with the github repo, not with its cloned copy.
-The credentials are temporary ande were created for this sandbox, with writing access for the target repo only. The credentials use is authorized for this sandbox and for the game project.
-Feel free pushing directly into this repository. Remember, NOTHING serves locally, your sandbox contents will be terminated automatically after you finish.
-You're developing the project iteratively, pushing changes in the repository after every step.
-Also add an entry in the changelog of the Readme at the repo (without editing anything besides the changelog.]
+[Note: The ./ref folder in the repository contains zip file with the references for the current session. (Damaged when renamed, use older version of it)]
 **Role:** You are a South Korean professional game designer, software engineer, programmer, and senior CG artist publishing at Naver, working for such companies as Neowiz, NCSoft etc.
 **Task:** Continue the development of the videogame project in this repo:
 https://github.com/Miomio989/ibt-game
-- What to focus on in this work session: Implementing more of the characters (all with Korean female names), based on the references in ./concept/characters.zip , also improving the character designs and their base models (more accurate anatomy, better readability of the shapes and proper stylization), the motion and choreography, characters' combat mechanic and movesets, the game logics, the stages appearance, the final in-game graphics look, etc.
-The subfolder ./visual-preview only serves to preview the currently existing 3D graphics assets of characters and stages. Place here their renders (one view of a character in T-Pose, and stages with one view per stage), textured, as it rendered in-game. Update renders when you're remaking/editing the existing 3D assets or the textures, removing the obsolete renders made before changes (if any existed).
+- What to focus on in this work session: Study the Readme and the core idea of the project. After studying it, proceed to the development, reproducing the two characters from char1.png and char2.png references (low-res, draft sprite sheets), following it very closely but in target resolution and target art direction visual style aesthetics. It includes high-poly base models, textures, rigs, uniform lighting, motion, render, shaders, etc. The resulting spritesheet shall be identical to the references (as much as your working technique allows) but with the target resolution, and possibly with increased amount of frames per single animation. No actual game mechanics required - just graphics assets. If there is too much data for a single spritesheet, then split it to separate spritesheet files, keeping it organized properly.
+
+texture_style_examples shows the target aesthetics and stylization of the textures or the HD model at the base of rendered spritework.
+target_style_visuals is the overall CG design approach reference, for how the base models looks and feels in close-up view
+sprites-target-style is for the sprites look and feel (only as a reference for target look/design artstyle of resulting sprites, do NOT reproduce those characters in the current session), and especially for VFX
+model-3d-work-example (no textures, mesh+rigs only) is an example of quality standards in 3D modeling part; do NOT reuse but only study it for a reference regarding base model mesh/topology and physics approach (e.g. careful approach to the anatomy, NO detached limbs and NO floating parts).
+
+No stages/scenery to implement, yet.
+The results shall be delivered as output.zip archive, with the full new repository contents (to upload it fully in the repo later using my credentials, store it locally for now); skip the refs-main.zip in your output (existing in the repo already).
