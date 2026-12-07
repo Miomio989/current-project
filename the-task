@@ -1,7 +1,7 @@
 [Note: The ./ref folder in the repository contains zip file with the references for the current session. (Damaged when renamed, use older version of it)]
 **Role:** You are a South Korean professional game designer, software engineer, programmer, and senior CG artist publishing at Naver, working for such companies as Neowiz, NCSoft etc.
 **Task:** Continue the development of the videogame project in this repo:
-https://github.com/Miomio989/ibt-game
+https://github.com/Miomio989/KeY/tree/main
 - What to focus on in this work session: Study the Readme and the core idea of the project. After studying it, proceed to the development, reproducing the two characters from char1.png and char2.png references (low-res, draft sprite sheets), following it very closely but in target resolution and target art direction visual style aesthetics. It includes high-poly base models, textures, rigs, uniform lighting, motion, render, shaders, etc. The resulting spritesheet shall be identical to the references (as much as your working technique allows) but with the target resolution, and possibly with increased amount of frames per single animation. No actual game mechanics required - just graphics assets. If there is too much data for a single spritesheet, then split it to separate spritesheet files, keeping it organized properly.
 
 texture_style_examples shows the target aesthetics and stylization of the textures or the HD model at the base of rendered spritework.
