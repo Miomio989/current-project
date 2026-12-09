@@ -12,6 +12,6 @@ What to focus on in this work session:
 - Better graphics, improved drastically in every way (production-ready standards, cinematic, refined graphics). The anatomy shall be accurate (no detached limbs, the models aren't made of primitives but created professionally, being CG-ready and production-ready). Make sure motion is following the standards as well.
 - Make it generally look more close to Age of Empires. Give a distinctive, more dark and serious (like in Starcraft: Brood Wars - with sci-fi feel, albeit it's still a historical game with no fiction) atomsphere to the graphics and art direction.
 - The map shall be large like an actual AoE map, though it's just empty sea and the island stays relatively small, somewhere in the middle of the map.
-- Implement more of features (everything covering Stone Age gameplay). More of buildings, types of trees, all kings of assets generally, clubmen as stone age infantry, etc.
+- Implement more of features (everything covering Stone Age gameplay). More of buildings, types of trees, all kinds of assets generally, clubmen as stone age infantry, etc.
 - Implement more of villager-related assets (including: with no tools holding, builder, lumberjack, forager, fisher/hunter - so, everything like in AoE). Implement melee attacking animation of the villager (not spear like for hunter, but a club).
 No game mechanics to implement, yet.
