@@ -25,7 +25,7 @@ What to focus on for this work session:
 - Create a professionally-made, production-ready CGi music video in 720p resolution, with about 4 minutes of length. Keep the file size reasonable. Use the model from meiko.zip and music from track0.zip in repository. The password for both is 'eveningstar'. The model is in XPS (XNALara) format; you may convert it in other format if it gives an advantage.
 - The scenery is serene and harmonious futuristic city, resembling the scenery from "Mirror's Edge" videogame, while the overall designs of the scenery resembles of "Dragon Ball" and "Phantasy Star Online". In distance, there is a palace with pink-centered design (like disney's but pink instead of blue), which also resembles architecture from Final Fantasy XIII and Final Fantasy XIV videogames.
 - The tracks has vocal, consider it and make sure the character is actually singing. Pay attention to the facial animation, and generally, make perfect, accurate and believable, high-quality motion with well-crafted choreography.
-- The name of the music video is "Ethereal Day" (the title appears in the very beginning).
-- Write the video output in the repository outputs folder. In the video's name, postfix your identity (i.e. your model's name and series).
+- The name of the music video is "Dusk Serenity" (the title appears in the very beginning).
+- Write the video output in the repository outputs folder (in a separate subfolder for "Dusk Serenity" video). In the video's name, postfix your identity (i.e. your model's name and series).
 
-Note: The subfolder ./visual-preview only serves to preview the currently existing 3D graphics assets (dev-assets, NOT game assets). Update renders when you're remaking/editing the existing 3D assets or the textures, removing the obsolete renders made before changes (if any existed).
+Note: The subfolder ./visual-preview only serves to preview the currently existing 3D graphics assets (dev-assets, NOT game assets). Update renders when you're remaking/editing the existing 3D assets or the textures (in a separate subfolder for "Dusk Serenity" video), removing the obsolete renders made before changes (if any existed).
