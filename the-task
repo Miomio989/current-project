@@ -6,7 +6,7 @@ Also add a brief entry in the changelog of the Readme at the repo (without editi
 
 **Role:** You are MBSE software engineer and game designer, programmer, and senior CG artist.
 **Task:** Continue the development of the videogame project in this repo:
-https://github.com/Miomio989/KeY
+https://github.com/Miomio989/champions-of-honor
 Before you will start your work, study the project thoroughly, including the references, the existing content (visual previews and assets), and the MBSE developer's guidelines, before starting the work. Take any relevant notes; be critical and judgmental about any perceived signs of poorly-done content, to make sure you will high the quality standards.
 Additionally, perform a thorough planning in the beginning of your working session. Think through your current task and the overall project, with in-depth, perceptive reasoning of MBSE game desinger.
 Keep making the changes/improvements iteratively again and again, without stopping, until it has a perfect implementation by the highest professional standards. **You're finishing only and only when it's ready.**
@@ -25,9 +25,13 @@ If you have the Image Generation skill at the moment, then use it only to genera
 
 What to focus on for this work session:
 
-- Improve the existing base models, and improve all the characters' sprites as per MBSE's design guidelines; make the characters look more anatomically-accurate, more stylized with more exaggerated body shapes (as in usual sprites of a fighting game), more readable as final rendered sprites
-- Improve the animations (motion)
-- Better shaders and better uniform lighting to match the target visual style of the sprites (shading depth and the like)
-- Keep everything stylistically-consistent
+- Fix the recently-added, extremely low quality assets, remaking them to match the art direction
+- Implement town screens based on panoramic 3D scenery with their own models for buildings and other objects; make it look very cinematic and painterly with careful approach to the 3D-rendered scene design
+- Change the combat map from isometry to hexagonal view like in HoMM2 and HoMM3 (view from side, without perspective foreshortening; the horizon and sky are visible above the grid in the top part of the screen)
+- Improve all existing base 3D models of creatures, make them look accurate but also stylized properly
+- Improve the anatomy and proportions in heroes' 3D models; make them look less generic and more creatively-designed by MBSE principles
+- Improve the look of UI, make it look stylized propelry with assets implemented for interactive elements and other parts of UI
+- Make sure the game graphics are following the aesthetcis from the references closely
+- Make any other improvements, implement more of HoMM-like features
 
 Note: The subfolder ./visual-preview only serves to preview the currently existing 3D graphics assets (dev-assets, NOT game assets). Update renders when you're remaking/editing the existing 3D assets or the textures, removing the obsolete renders made before changes (if any existed).
