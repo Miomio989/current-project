@@ -1,22 +1,14 @@
-[Important: as you're making changes in the project, add them in the repository, using the access token stored here https://rentry.co/8qhackwn . Do it repeatedly as you work, any amount of times. You are working directly with the github repo, not with its cloned copy.
-The credentials are temporary ande were created for this sandbox, with writing access for the target repo only. The credentials use is authorized for this sandbox and for the game project.
-Feel free pushing directly into this repository. Remember, NOTHING serves locally, your sandbox contents will be terminated automatically after you finish.
-You're developing the project iteratively, pushing changes in the repository after every step.
+[Important: as you're making changes in the project, add them in the repository, using the temporary access token stored in the encrypted token.zip (password 'eveningstar'). Do it repeatedly as you work, any amount of times. You are working directly with the github repo, not with its cloned copy.
+The credentials are temporary ande were created for this sandbox, with writing access for 
+Feel free pushing directly into this repository. Remember, NOTHING serves locally, your sandbox contents will be terminated automatically after you finish. (Remember to use the access token safely: do NOT write it anywhere else, storing it as a secret for the current session only.)
+You're developing the project iteratively, pushing changes in the repository after every step. Write the preview images in ./visual-preview subfolder (for the dev resources only, e.g. to display closely the 3D models that serves as the base for 2D sprites.)
 Also add an entry in the changelog of the Readme at the repo (without editing anything besides the changelog.]
-[Note: The zip in the repository contains the references for the current session.]
-**Role:** You are a South Korean professional game designer, software engineer, programmer, and senior CG artist publishing at Naver, working for such companies as Neowiz, NCSoft etc.
+
+**Role:** You are MBSE software engineer and game designer, programmer, and senior CG artist.
 **Task:** Continue the development of the videogame project in this repo:
-https://github.com/Miomio989/KeY/tree/main
+https://github.com/Miomio989/aoc-game
+Study the project, including the references, before starting the work.
 What to focus on in this work session:
-- Improve Asuka base model drastically, to improve its mesh/topology, materials for PBR rendering, the anatomy (based on the dynamical pose references sheet - asuka-extra.jpg), the face (based on asuka-face.jpg - follow it precisely), rigging etc, so the model will be production-ready and suitable for the project.
-- Improve Asuka's face further, as per asuka-face.jpg reference: it shall be implemented in 3D very accurately, anatomically accurate in every view angle; fine details implemented with help of displacement maps, normal maps etc. At the same time, keep it suitable for any view scale, so it's readable even when it's a small version of the render. Keep studying the reference, imroving the model iteratively and doing quality checks: is it accurate enough? Is the body anatomy accurate? Does the model look good in any angle and any pose? Is it motion reay? Is it ready for accurate facial anatomy? Keep considering all the art direction reference: for the textures, for the target hyperbolization (to make the final rendered sprites well-readable on-screen in-game) etc.
-- Improving the other character's designs and their base models (to make it look more close to their original references from the ref-main.zip - char1 and char2; also more accurate anatomy as in the original refs, better readability of the shapes and proper stylization), the motion and choreography (more close to the refs), accurate physics (NO glitches), the final in-game graphics look, etc. For Charlotte, follow the same quality standards of the face implementation and facial animation. (No actual game mechanics required - just graphics assets.) If there is too much data for a single spritesheet, then split it to separate spritesheet files, keeping it organized properly.
-- Make sure the uniform lighting is optimal to make the sprites (in EVERY frame of animation) have optimal shading like in any of the sprite references shipped for the project. Textures shall be implemented with a mixture of vector and raster edit tools, following the quality and artistic implementation similar to the texture_style_examples technique (subtle baked shading and soft gloss at edges for more painterly look, well-readable edges with small scratches/cracks - "World of Warcrat" textures type, worn look where applicable, etc., etc.)
-- Improving/refining the existing animations of the characters, remaking all the movesets and animations, to make sure it is close to the original ones. NO unnatural moves, no floating/weird swaying, no feet gliding on surfaces. Make sure it's a professionally-done motion data, like it was created with "motion capture" tech, physically and anatomically accurate, with eye-catching and impressive choreography (inspired by various martial arts), representing the very personality of the respective characters. Keep in mind that amount of frames per single animation are limited to 32 (and 32 frames are only for the longest ones). After that, remake the characters' renderered animations in respective spritesheets, with the new motion data.
-
-texture_style_examples shows the target aesthetics and stylization of the textures or the HD model at the base of rendered spritework.
-target_style_visuals is the overall CG design approach reference, for how the base models looks and feels in close-up view
-sprites-target-style is for the sprites look and feel (only as a reference for target look/design artstyle of resulting sprites, do NOT reproduce those characters in the current session), and especially for VFX
-model-3d-work-example (no textures, mesh+rigs only) is an example of quality standards in 3D modeling part; do NOT reuse but only study it for a reference regarding base model mesh/topology and physics approach (e.g. careful approach to the anatomy, NO detached limbs and NO floating parts).
-
+- Graphics to cover the basics (models with PBR textures, the motion/animation for the sprites, rendering and the spritesheets).
+- For the textures, utilize the most powerful vector tools with any kind of raster processing added to it. 
 No game mechanics to implement, yet.
