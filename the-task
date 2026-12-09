@@ -6,9 +6,10 @@ Also add an entry in the changelog of the Readme at the repo (without editing an
 
 **Role:** You are MBSE software engineer and game designer, programmer, and senior CG artist.
 **Task:** Continue the development of the videogame project in this repo:
-https://github.com/Miomio989/aoc-game
+https://github.com/Miomio989/forsaken-kingdom/tree/main
 Study the project, including the references, before starting the work.
 What to focus on in this work session:
-- Graphics to cover the basics (models with PBR textures, the motion/animation for the sprites, rendering and the spritesheets).
-- For the textures, utilize the most powerful vector tools with any kind of raster processing added to it. 
+- Assets to cover the basics: the textures (exactly like in the references but crafted from scratch, non-lowres, non-pixelated, perfectly capturing the aesthetics), level geometry (Quake III Arena style).
+- For the textures, utilize the most efficient and advanced powerful vector tools, along with any kind of raster processing added to it. 
+- Early version, explorable with first person view and basic controls.
 No game mechanics to implement, yet.
