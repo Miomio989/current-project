@@ -6,7 +6,7 @@ Also add a brief entry in the changelog of the Readme at the repo (without editi
 
 **Role:** You are MBSE software engineer and game designer, programmer, and senior CG artist.
 **Task:** Continue the development of the videogame project in this repo:
-https://github.com/Miomio989/aoc-game/
+https://github.com/Miomio989/forsaken-kingdom
 Before you will start your work, study the project thoroughly, including the references, the existing content (visual previews and assets), and the MBSE developer's guidelines, before starting the work. Take any relevant notes; be critical and judgmental about any perceived signs of poorly-done content, to make sure you will high the quality standards.
 Additionally, perform a thorough planning in the beginning of your working session. Think through your current task and the overall project, with in-depth, perceptive reasoning of MBSE game desinger.
 Keep making the changes/improvements iteratively again and again, without stopping, until it has a perfect implementation by the highest professional standards. **You're finishing only and only when it's ready.**
@@ -25,9 +25,11 @@ If you have the Image Generation skill at the moment, then use it only to genera
 
 What to focus on for this work session:
 
-- Better implementation of gameplay mechanics (Stone Age only)
-- Better and more fully-implemented units graphics; better animation and more anatomically accurate
-- Improve the other graphics and overall assets, keeping it close to the Age of Empires game as source of inspiration
-- Any other improvements
+- Improve and expand/rework the existing level
+- Implement a lighting system, like in Duke 3D/Shadow Warrior/Blood
+- Fix the glitch in the crossbow sprite: it is too high on the screen, but must look exactly like the equipped weapon in a FPS game
+- Change the graphics of equipped weapons: they are not centered like in Doom II, but are slightly at a right side (like in Duke 3D)
+- Improve/rework every other graphics asset
+- Make sure the game is well-optimized for real-time rendering of the level's 3D geometry
 
 Note: The subfolder ./visual-preview only serves to preview the currently existing 3D graphics assets (dev-assets, NOT game assets). Update renders when you're remaking/editing the existing 3D assets or the textures, removing the obsolete renders made before changes (if any existed).
