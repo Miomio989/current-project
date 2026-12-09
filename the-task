@@ -4,6 +4,7 @@ Feel free pushing directly into this repository. Remember, NOTHING serves locall
 You're developing the project iteratively, pushing changes in the repository after every step. Write the preview images in ./visual-preview subfolder (for the dev resources only, e.g. to display closely the 3D models that serves as the base for 2D sprites.)
 Also add an entry in the changelog of the Readme at the repo (without editing anything besides the changelog.]
 
+[The web app is only for the summary of the work done, written briefly in plain text. Do NOT put anything else in the web app.]
 **Role:** You are MBSE software engineer and game designer, programmer, and senior CG artist.
 **Task:** Continue the development of the videogame project in this repo:
 https://github.com/Miomio989/forsaken-kingdom/tree/main
