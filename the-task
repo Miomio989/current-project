@@ -9,7 +9,9 @@ Also add an entry in the changelog of the Readme at the repo (without editing an
 https://github.com/Miomio989/forsaken-kingdom/tree/main
 Study the project, including the references, before starting the work.
 What to focus on in this work session:
-- Assets to cover the basics: the textures (exactly like in the references but crafted from scratch, non-lowres, non-pixelated, perfectly capturing the aesthetics), level geometry (Quake III Arena style).
-- For the textures, utilize the most efficient and advanced powerful vector tools, along with any kind of raster processing added to it. 
-- Early version, explorable with first person view and basic controls.
-No game mechanics to implement, yet.
+- Implement the three types of on-screen weapon based on the weapons.jpg reference from ./reference/sprites.zip: the staff, the wand, and the crossbow. Include the VFX. DO NOT reuse the sprites from the reference sheet: instead, remake it in the required resolution and aesthetics (3D model at base, with animations and VFX applied, with PBR rendering, normal maps etc, -> then, the newly-crafted weapons sprites for the game).
+- Implement the sprites of static objects in the level, constructing the assets from scratch based on the references, and add them into the level.
+- Improve the existing assets: the textures (exactly like in the references but crafted from scratch, non-lowres, non-pixelated, perfectly capturing the aesthetics), level geometry (Quake III Arena style). For the textures, utilize the most efficient and advanced powerful vector tools, along with any kind of raster processing added to it. Make sure the aesthetics and art direction are cohesive across the assets, as the parts of the same project.
+- Improve the controls to make them closer to Doom II game.
+No game mechanics to implement, yet - just player's movement.
+The subfolder ./visual-preview only serves to preview the currently existing 3D models at the base of game assets (only those that are dev resources and not a part of game resources), and the key views of the level. Update renders when you're remaking/editing the existing 3D assets or the textures, removing the obsolete renders made before changes (if any existed).
