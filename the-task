@@ -28,10 +28,9 @@ What to focus on for this work session:
 - Fix the previews logic: this folder shall ONLY have renders of the models (NOT sprites, the base models themselves shown for development purposes) and in-game graphics examples. No spritesheets (those are game resources).
 - Improve the player character's model (anatomy, motion etc).
 - Fix the error in character's design: leotard, not a skirt-like item.
-- Implement more of content.
+- Follow the design examples from concept-key-art.zip.
+- Implement more of content, for more finalized state of an early version of a MMORPG (no online features yet) with a small but explorable map.
 - Improve overall quality of graphics, raising it to the "Diablo II" graphics standards.
 - Make any other improvements.
 
 Note: The subfolder ./visual-preview only serves to preview the currently existing 3D graphics assets (dev-assets, NOT game assets). Update renders when you're remaking/editing the existing 3D assets or the textures, removing the obsolete renders made before changes (if any existed).
-
-
