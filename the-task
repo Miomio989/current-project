@@ -6,7 +6,7 @@ Also add a brief entry in the changelog of the Readme at the repo (without editi
 
 **Role:** You are MBSE software engineer and game designer, programmer, and senior CG artist.
 **Task:** Continue the development of the videogame project in this repo:
-https://github.com/Miomio989/vota-game/
+https://github.com/Miomio989/Lemonauts
 Before you will start your work, study the project thoroughly, including the references, the existing content (visual previews and assets), and the MBSE developer's guidelines, before starting the work. Take any relevant notes; be critical and judgmental about any perceived signs of poorly-done content, to make sure you will high the quality standards.
 Additionally, perform a thorough planning in the beginning of your working session. Think through your current task and the overall project, with in-depth, perceptive reasoning of MBSE game desinger.
 Keep making the changes/improvements iteratively again and again, without stopping, until it has a perfect implementation by the highest professional standards. **You're finishing only and only when it's ready.**
@@ -25,12 +25,11 @@ Use this tool https://github.com/Miomio989/APainty/tree/main and be very thoroug
 If you have the Image Generation skill at the moment, then use it only to generate concept artworks during the development, using very specific and carefully planned creative (non-generic) prompts; for the actual game's resources, avoid using the graphics made with Generator. However, you can still use the Generator with image inputs, to edit or adjust something, or to derive a concept art (key art) from an existing reference; the editing of existing graphics with the Generator is allowed as well. Since you're limited with 10 image generation requests, use the workaround: requesting a grid (2x2, 3x3 or more) of different separate images. The same is applied for AI image editing or any work with image inputs: merge the multiple inputs into grids or collage, specify what to do with each of them, and then split the output image back. Overall, avoid the AI slop; the manually-crafted content is always preferred.
 
 What to focus on for this work session:
-- Fix the previews logic: this folder shall ONLY have renders of the models (NOT sprites, the base models themselves shown for development purposes) and in-game graphics examples. No spritesheets (those are game resources).
-- Improve the player character's model (anatomy, motion etc).
-- Fix the error in character's design: leotard, not a skirt-like item.
-- Follow the design examples from concept-key-art.zip.
-- Implement more of content, for more finalized state of an early version of a MMORPG (no online features yet) with a small but explorable map.
-- Improve overall quality of graphics, raising it to the "Diablo II" graphics standards.
-- Make any other improvements.
+- Prepare key arts (concept arts) creatively, not to use in-game, but to derive the further designs from
+- Implement the first version of the isometrical game
+- Focus on perfectly-implemented, polished, finalized graphics assets
+- Keep in mind that it is a colony sim game, resembling the gameplay of Rimworld and Dwarf Fortress; implement just one small map where the game starts - no outside world simulation yet
 
 Note: The subfolder ./visual-preview only serves to preview the currently existing 3D graphics assets (dev-assets, NOT game assets). Update renders when you're remaking/editing the existing 3D assets or the textures, removing the obsolete renders made before changes (if any existed).
+
+
