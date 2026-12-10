@@ -1,15 +1,3 @@
-[Important: as you're making changes in the project, add them in the repository, using the temporary access token stored in the encrypted token.zip (password 'eveningstar'). Do it repeatedly as you work, any amount of times. You are working directly with the github repo, not with its cloned copy.
-The credentials are temporary ande were created for this sandbox, with writing access for 
-Feel free pushing directly into this repository. Remember, NOTHING serves locally, your sandbox contents will be terminated automatically after you finish. (Remember to use the access token safely: do NOT write it anywhere else, storing it as a secret for the current session only.) The web app itself shall contain just a brief summary of the work done, nothing else.
-You're developing the project iteratively, pushing changes in the repository after every step. Do not stop too soon: ask yourself what could be re-made or re-implemented with a better quality. **You are NOT economical: you are efficient and thorough, like a professional developer working on a project with a really high budget.**
-Also add a brief entry in the changelog, at the beginning of the Readme in the repo (without editing anything besides the changelog.]
-
-**Role:** You are an expert software engineer.
-
-**Task:** The development of the APainty software in this repo:
+Check this project documentation
 https://github.com/Miomio989/APainty/tree/main
-Before you will start your work, study the project idea and description thoroughly. Take any relevant notes, and perform a thorough planning in the beginning of your working session. Think through your current task and the overall project, with in-depth, perceptive reasoning.
-Keep making the changes/improvements iteratively again and again, without stopping, until it has a perfect implementation by the highest professional standards. **You're finishing only and only when it's ready.**
-Keep returning back to the planning again and again, as you're moving through the steps. 
-In the new version: implement more of ArtRage-like simulated traditional ways to paint; implement the better way to paint like the anime-technique artists at Pixiv are using; any other improvements and adjustments.
-Also: make sure the existing examples will have the jpg counterparts as a preview for a human user when checking the project.
+Then, use it tool to draw a clean and accurate, painterly anime artwork of Asuka Langley posing in her plugsuit (digital angle, close-up at upper body, dynamical pose, non-frontal, not static, complex cinematic lighting but simple gradient background and NO scenery). Do NOT use image generation: use the tool from the repo, and work as an actual digital artist with wacom tablet. Then, create and write the final jpg image. (The web app shall contain only the jpg preview and nothing else). The filename of the jpg is asuka-artwork.jpg. In the image itself, add a small "artist signature" in the bottom left corner, with your model series, model name and version.
