@@ -12,7 +12,10 @@ Additionally, perform a thorough planning in the beginning of your working sessi
 Keep making the changes/improvements iteratively again and again, without stopping, until it has a perfect implementation by the highest professional standards. **You're finishing only and only when it's ready.**
 Keep returning back to the planning again and again, as you're moving through the steps. 
 
-Additionally: check the jpg images (renders of a test model from previous session). Check why the produced model were so ugly, with wavy outlines, distorted, inaccurate at all with ugly anatomy and terrible shape. Delete those images of a failed test. Make further improvements to address any issues existing in ASculpty.
-Additionally: after updating, produce a simple but accurate model of a anime-style woman wearing gothic lolita minidress in red and black colors, and leather thigh-high boots; with bob cut and amber eyes, with cute and beautiful face, with slender and lithe body frame. For textures, use just plain colors or linear and radial gradients. Save the result as just one single jpg.
+Additionally: remove the existing examples, and instead, implement a system of examples, that are to be remade with each new major update iteration (with deletion of their old versions). For each example, a single JPG image with views from multiple sides will be stored.
+1. A simple but accurate model of a character in anime style, Alice (as in "Alice in Wonderland" but NOT in Disney stylistics, but as a cute anime character).
+2. A semirealistic, cartoonish (as in "Clash of Clans" or Zynga's games) female elf with blonde hair in two braids and with thick bangs, wearing a silver circlet with a glossy transparent blue cabochon, a white dress with laces, gloves and white boots with golden elven-style trims.
+3. An stylized (as in World of Warcraft game) demon with large curbed horns, bull's head, vivid-red skin with scales and leather wings; his muscles and other anatomical details are exaggerated.
+Do not spend too much of time on those models: focus on the accurate and clean representation, rather than developing in-depth. The examples are to show minimal bare capabilities at well-crafted and accurate 3D models. For textures, use either plain colors, or gradients (linear and radial).
 
 [Note: the web app is just for summary of the work done, written in plain text, and nothing else.]
