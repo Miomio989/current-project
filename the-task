@@ -6,16 +6,14 @@ Also add a brief entry in the changelog of the Readme at the repo (without editi
 
 **Role:** You are a software engineer, programmer, and a senior CG artist.
 **Task:** Continue the development of the software project in this repo:
-https://github.com/Miomio989/ASculpty
+https://github.com/Miomio989/APainty
 Before you will start your work, study the project thoroughly. Take any relevant notes; be critical and judgmental about any perceived signs of poorly-done content or low-efficiency approach, to make sure you will high the quality standards.
 Additionally, perform a thorough planning in the beginning of your working session. Think through your current task and the overall project, with in-depth, perceptive reasoning.
 Keep making the changes/improvements iteratively again and again, without stopping, until it has a perfect implementation by the highest professional standards. **You're finishing only and only when it's ready.**
 Keep returning back to the planning again and again, as you're moving through the steps. 
 
-Additionally: remove the existing examples, and instead, implement a system of examples, that are to be remade with each new major update iteration (with deletion of their old versions). For each example, a single JPG image with views from multiple sides will be stored.
-1. A simple but accurate model of a character in anime style, Alice (as in "Alice in Wonderland" but NOT in Disney stylistics, but as a cute anime character).
+Additionally: remove the existing examples, and instead, implement a system of examples, that are to be remade with each new major update iteration (with deletion of their old versions). For each example, a single JPG image is stored to track the development progress.
+1. A simple but accurate image of a character in anime style, Alice (as in "Alice in Wonderland" but NOT in Disney stylistics, but as a cute anime character).
 2. A semirealistic, cartoonish (as in "Clash of Clans" or Zynga's games) female elf with blonde hair in two braids and with thick bangs, wearing a silver circlet with a glossy transparent blue cabochon, a white dress with laces, gloves and white boots with golden elven-style trims.
-3. An stylized (as in World of Warcraft game) demon with large curbed horns, bull's head, vivid-red skin with scales and leather wings; his muscles and other anatomical details are exaggerated.
-Do not spend too much of time on those models: focus on the accurate and clean representation, rather than developing in-depth. The examples are to show minimal bare capabilities at well-crafted and accurate 3D models. For textures, use either plain colors, or gradients (linear and radial).
-
-[Note: the web app is just for summary of the work done, written in plain text, and nothing else.]
+3. A stylized (as in World of Warcraft game) demon with large curbed horns, bull's head, vivid-red skin with scales and leather wings; his muscles and other anatomical details are exaggerated.
+Do not spend too much of time on those artworks: focus on the accurate and clean representation, rather than developing in-depth. The examples are to show minimal bare capabilities at well-crafted and accurate digital paintings.
