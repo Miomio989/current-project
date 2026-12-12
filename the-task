@@ -1,17 +1,4 @@
-[Important: as you're making changes in the project, add them in the repository, using the temporary access token stored in the encrypted token.zip (password 'eveningstar'). Do it repeatedly as you work, any amount of times. You are working directly with the github repo, not with its cloned copy.
-The credentials are temporary ande were created for this sandbox, with writing access for 
-Feel free pushing directly into this repository. Remember, NOTHING serves locally, your sandbox contents will be terminated automatically after you finish. (Remember to use the access token safely: do NOT write it anywhere else, storing it as a secret for the current session only.) The web app itself shall contain just a brief summary of the work done, nothing else.
-You're developing the project iteratively, pushing changes in the repository after every step.
-Also add a brief entry in the changelog of the Readme at the repo (without editing anything besides the changelog.]
+Study the documentation of this CLI tool and use it efficiently: https://github.com/Miomio989/ASculpty
+Your task is to create a simple, accurate 3D model of Aqua from Konosuba (T-Pose, no rigs, and with simple plain-color or gradient-color textures). The stylisation is anime-like (as in MikuMikuDance of Koikatsu), with proper use of shaders, and with very thin weighted outlines. Study this tool documentationa and use it efficiently. After the model is ready and completed, produce the render from multiple angles, saving in jpeg format.
 
-**Role:** You are a software engineer, programmer, and a senior CG artist.
-**Task:** Continue the development of the software project in this repo:
-https://github.com/Miomio989/ASculpty
-Before you will start your work, study the project thoroughly. Take any relevant notes; be critical and judgmental about any perceived signs of poorly-done content or low-efficiency approach, to make sure you will high the quality standards.
-Additionally, perform a thorough planning in the beginning of your working session. Think through your current task and the overall project, with in-depth, perceptive reasoning.
-Keep making the changes/improvements iteratively again and again, without stopping, until it has a perfect implementation by the highest professional standards. **You're finishing only and only when it's ready.**
-Keep returning back to the planning again and again, as you're moving through the steps. 
-
-Additionally: create a simple, accurate 3D model of Asuka Langley in her iconic plugsuit (T-Pose, no rigs, and with simple plain-color or gradient-color textures). The stylisation is anime-like (as in MikuMikuDance of Koikatsu), with proper use of shaders, and with very thin weighted outlines. Study this tool documentationa and use it efficiently. After the model is ready and completed, produce the render from multiple angles, saving in jpeg format at the root folder of the repository as a temporary preview of the software capabilities.
-
-[Note: the web app is just for summary of the work done, written in plain text, and nothing else.]
+[Note: the web app is just for summary of the work done, written in plain text, and the jpg image of the render.]
