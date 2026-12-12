@@ -11,4 +11,7 @@ Before you will start your work, study the project thoroughly. Take any relevant
 Additionally, perform a thorough planning in the beginning of your working session. Think through your current task and the overall project, with in-depth, perceptive reasoning.
 Keep making the changes/improvements iteratively again and again, without stopping, until it has a perfect implementation by the highest professional standards. **You're finishing only and only when it's ready.**
 Keep returning back to the planning again and again, as you're moving through the steps. 
+
+Additionally: create a simple, accurate 3D model of Asuka Langley in her iconic plugsuit (T-Pose, no rigs, and with simple plain-color or gradient-color textures). The stylisation is anime-like (as in MikuMikuDance of Koikatsu), with proper use of shaders, and with very thin weighted outlines. Study this tool documentationa and use it efficiently. After the model is ready and completed, produce the render from multiple angles, saving in jpeg format at the root folder of the repository as a temporary preview of the software capabilities.
+
 [Note: the web app is just for summary of the work done, written in plain text, and nothing else.]
