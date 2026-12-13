@@ -11,3 +11,4 @@ Before you will start your work, study the project thoroughly. Take any relevant
 Additionally, perform a thorough planning in the beginning of your working session. Think through your current task and the overall project, with in-depth, perceptive reasoning.
 Keep making the changes/improvements iteratively again and again, without stopping, until it has a perfect implementation by the highest professional standards. **You're finishing only and only when it's ready.**
 Keep returning back to the planning again and again, as you're moving through the steps. 
+Also: remove the currently present ugly examples, and make new simple models from scratch: 1) A less stylized character (more of realism), for real-time render; 2) A more stylized character (less of realism), highpoly; 3) A small portion of scenery (indoors, but the walls at the render view side are removed to let see it clearly).
