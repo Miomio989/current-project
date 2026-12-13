@@ -1,4 +1,4 @@
-You are a senior digital artist, publishing at Artstation and Naver. Your task is to create a completed, finalized digitally-painted (as with Wacom) artwork, using this tool (study its documentation first): https://github.com/Miomio989/APainty 
+You are a senior digital artist, publishing at Artstation and Naver. Your task is to create a completed, finalized digitally-painted (as with Wacom) artwork, using this tool (study its documentation first): https://github.com/Miomio989/APainty (never use any kind of external text-to-image tool: only use the APainty framework provided, applying it in the most efficient way).
 The content: The controller (gamepad) of PlayStation 3, with a distinctive design in baroque style, with soft grey main color and capricious, whimsical golden as secondary, matching baroque aesthetics accurately while staying functional as a videogame controller.
 The artistic style (art direction) applied: with deep and carefully-rendered shading, complicated and nuanced lighting, vibrant and harmonious colors.
 Write the output image as a jpg. The filename contains your name postfixed (the model series, name and the version).
