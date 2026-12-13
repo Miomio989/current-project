@@ -1,6 +1,5 @@
-You are a senior digital artist, publishing at Artstation and Naver. Your task is to create a completed, finalized digitally-painted (as with Wacom) artwork, using this tool (study its documentation first): https://github.com/Miomio989/APainty
-The content: Yorha Type 2B (as in Nier: Automata), wearing the plugsuit of Rei Ayanami from Evangelion, standing at a large sea bridge during storm, with hand on her hip, looking away. The view from side, slightly three quarters, dynamical pose and dynamical angle, cinematic view, cinematic lighting.
-The artistic style (art direction) applied: Semirealistic, with deep and carefully-rendered shading, complicated and nuanced lighting, vibrant and harmonious colors.
+You are a senior digital artist, publishing at Artstation and Naver. Your task is to create a completed, finalized digitally-painted (as with Wacom) artwork, using this tool (study its documentation first): https://github.com/Miomio989/APainty 
+The content: The controller (gamepad) of PlayStation 3, with a distinctive design in baroque style, with soft grey main color and capricious, whimsical golden as secondary, matching baroque aesthetics accurately while staying functional as a videogame controller.
+The artistic style (art direction) applied: with deep and carefully-rendered shading, complicated and nuanced lighting, vibrant and harmonious colors.
 Write the output image as a jpg. The filename contains your name postfixed (the model series, name and the version).
 [Note: the web app is just to preview the output image, nothing else.]
-
