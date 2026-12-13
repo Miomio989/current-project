@@ -25,6 +25,8 @@ If you have the Image Generation skill at the moment, then use it only to genera
 
 What to focus on for this work session:
 - Implement the graphics of enemies, as in the examples from ./reference/enemy-designs.zip (do NOT reused those sheets in the game - those are only visual references; you have to implement everything from scratch, following the project's art direction!)
+- Improve the existing textures, utilizing the best and most efficient practices with APainty.
+- Improve the level design (the scenery), raising it to the standards of "Quake III Arena" maps (but keeping within the current art direction). Make sure it has a finalized look with glitches or incorrectly applied textures. Implement simple but efficient lighting system of the "Build Engine" type (as in Duke 3D, Blood, etc.)
 - Make any other improvementes and keep developing the project.
 
 Note: The subfolder ./visual-preview only serves to preview the currently existing 3D graphics assets (dev-assets, NOT game assets). Update renders when you're remaking/editing the existing 3D assets or the textures, removing the obsolete renders made before changes (if any existed).
