@@ -24,8 +24,9 @@ Use this tool https://github.com/Miomio989/APainty/tree/main and be very thoroug
 If you have the Image Generation skill at the moment, then use it only to generate concept artworks during the development, using very specific and carefully planned creative (non-generic) prompts; for the actual game's resources, avoid using the graphics made with Generator. However, you can still use the Generator with image inputs, to edit or adjust something, or to derive a concept art (key art) from an existing reference; the editing of existing graphics with the Generator is allowed as well. Since you're limited with 10 image generation requests, use the workaround: requesting a grid (2x2, 3x3 or more) of different separate images. The same is applied for AI image editing or any work with image inputs: merge the multiple inputs into grids or collage, specify what to do with each of them, and then split the output image back. Overall, avoid the AI slop; the manually-crafted content is always preferred.
 
 What to focus on for this work session:
-- Implement the graphics of enemies, as in the examples from ./reference/enemy-designs.zip (do NOT reused those sheets in the game - those are only visual references; you have to implement everything from scratch, following the project's art direction!)
-- Improve the existing textures, utilizing the best and most efficient practices with APainty.
+- Implement the enemies, as in the examples from ./reference/enemy-designs.zip (do NOT reused those sheets in the game - those are only visual references; you have to implement everything from scratch, following the project's art direction!)
+- Improve the existing enemy sprites
+- Improve existing textures, utilizing the best and most efficient practices with APainty.
 - Improve the level design (the scenery), raising it to the standards of "Quake III Arena" maps (but keeping within the current art direction). Make sure it has a finalized look with glitches or incorrectly applied textures. Implement simple but efficient lighting system of the "Build Engine" type (as in Duke 3D, Blood, etc.)
 - Make any other improvementes and keep developing the project.
 
