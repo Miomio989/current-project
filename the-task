@@ -11,6 +11,7 @@ Before you will start your work, study the project thoroughly, including the ref
 Additionally, perform a thorough planning in the beginning of your working session. Think through your current task and the overall project, with in-depth, perceptive reasoning of MBSE game desinger.
 Keep making the changes/improvements iteratively again and again, without stopping, until it has a perfect implementation by the highest professional standards. **You're finishing only and only when it's ready.**
 Keep returning back to the planning again and again, as you're moving through the steps. Before doing anything, you're planning critically, writing down all the relevant juxtapositions: generic vs creative, amateurish vs professional, cheap-looking vs high-quality content, shallow approach vs in-depth development, oversimplified way vs efficient way, etc.
+As you're working, keep repeated pushes to the repository, to prevent losing of the results of your work.
 
 **Preferred tools:**
 - For 2D graphics creation: Rely on the most advanced ways to work with vector graphics (bezier curves, mesh gradients, layers, transparency etc). Stay aware of the color theory, 3D volumetric shapes, composition, space/depth and proportions, lighting, shading, stylisation (as per the current project's art direction), final look of the asset, etc. Raster work is the next immediate stage, added where applicable as digital brush work (NEVER as brush-like filter, but as the actual digital painting process made with Wacom tablet).
