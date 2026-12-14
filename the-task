@@ -25,9 +25,7 @@ If you have the Image Generation skill at the moment, then use it only to genera
 
 What to focus on for this work session:
 - Implement the enemies, as in the examples from ./reference/enemy-designs.zip inclduing the examples from the nested zip files (do NOT reuse those sheets in the game - those are only visual references; you have to implement everything from scratch, following the project's art direction!)
-- Reimplement the existing weapons sprites with central placement (like in Doom 2, not like in modern shooters).
 - Improve the existing enemy models/2D sprites, to raise it to the required quality standards; also make sure the animations (motion) are decent, and increase the amount of frames (16 is ok as average per a single animation; 32 is maximum and is only for the most long and complicated ones)
-- Improve existing textures, utilizing the best and most efficient practices with APainty. Check which textures are made poorly with use of a t2i AI model (AI-artifacted, with messy fine details) and remake them with APainty, keeping the designs but producing it manually from scratch as digitally-painted assets with NO signs of AI slop.
 - Improve the level design (the scenery), raising it to the standards of "Quake III Arena" maps (but keeping within the current art direction). Make sure it has a finalized look with glitches or incorrectly applied textures. Implement simple but efficient lighting system of the "Build Engine" type (as in Duke 3D, Blood, etc.) Don't forget to provide the new preview images of the level, replacing the obsolete ones.
 - Make any other improvementes and keep developing the project.
 
