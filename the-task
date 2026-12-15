@@ -1,1 +1,26 @@
+You are a senior software egineer, programmer, developer, and UI/UX designer.
+Your task is to develop NodeWay. It is an app in Python 3.10.0 (PyQt6) which is a Node-based text editor (text processor) and LLM client, whose purpose is to compose a full text, based on the nodes present in it.
+It generally resembles ComfyUI, but:
+- It is primarily for text
+- It is NOT just for work with images: it can be for work with an LLM model, or for no AI at all
+- It does NOT have logics for a locally-hosted neural model backends, only the APIs
+
+There are multiple types of nodes:
+- Text Input. It has a form for user to write text, it can have an output which is that text; it can also output to multiple nodes. It can be labeled.
+- Image Input, to put here an image either picked from the drive, or pasted from clipboard.
+- Combine. It can receive any amount of inputs, and produce an output, merging the content of its nodes while keeping their order. Every entry of it will display its connected node label; a prefix and postfix for an individual entry can also be set in here.
+- LLM Request. It has two inputs (the system message, the user's message) though can send a request with just one of those. The output that it produces, is the output of the LLM (thinking can be received as secondary output). It can also have everything related to the LLM API (chat completion) and request parameters. In can also have an image input optionally (for a Vision-capable LLM).
+- XML Parser. It can parse the input text consisting of XML blocks to extract content from individual blocks; it can be also set to use just the 1st level of XML tags (no nested). It can also have pre-set output label prepared, to have the content of specific XML block in it (in case the tags with such name were found; the opening/closing of the symbols aren't considered here).
+- Image Generation (a placeholder, unused, logics not implemented, but can handle a text input and image output; an output image can be displayed fullscreen, copied into clipboard or saved into ./images).
+- Text Display. It contains the text output, displayed, with a button to copy it into clipboard.
+- "Run" button, to start executing the currently set workflow.
+Additionally, presets of node systems for this software can be saved in a subfolder of the same folder where .py is.
+It also does have a side panel, "Workflow Library". Workflows can be saved/loaded same as in ComfyUI, stored in a subfolder.
+It also have "lite mode": a tab with no node editor, with just some inputs and outputs - those that were marked in the node editor as "Available in Lite Mode". It does the same as the node editor in its current state, displaying it in light-weight mode optimized for clear on-screen view.
+It also have a tab "Chat", unused so far. So there are three main tabs: Editor, Lite, Chat.
+For the UI theme, keep it neutral grey (NOT warm and NOT cold, but with vibrant accents), old-school (as in 2000s UIs) and non-flat.
+For the UI, SVG assets can be implemented where applicable (for icons, or some of interactive elements when it is better than implement their graphics via code).
+It has errors logging implemented for everything, including API works.
+
+Place the resulting software (repository) inside a zip archive, github-ready (so I can push the zip's content in a new blank repo); also can run it locally from nw.py. The license is MIT.
 
