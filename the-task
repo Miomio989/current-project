@@ -17,7 +17,6 @@ There are multiple types of nodes:
 - Display image. Previews the image without saving it (still can be saved manually).
 - Save image. Both displays and saves an image in a dedicated subfolder. 
 - XML Parser. It can parse the input text consisting of XML blocks to extract content from individual blocks; it can be also set to use just the 1st level of XML tags (no nested). It can also have pre-set output label prepared, to have the content of specific XML block in it (in case the tags with such name were found; the opening/closing of the symbols aren't considered here).
-- Image Generation (a placeholder, unused, logics not implemented, but can handle a text input and image output; an output image can be displayed fullscreen, copied into clipboard or saved into ./images).
 - Size pick node: consisting of all possible 1-mp resolutions for each aspect ratio recommended for Krea 2 and Anima. It has width and heights outputs with numbers, to pass into Image request, and a quick option to switch width/height.
 - Text Display. It contains the text output, displayed, with a button to copy it into clipboard.
 - "Run" button, to start executing the currently set workflow.
@@ -36,8 +35,9 @@ https://github.com/LeiLeiMio393/NodeWay
 
 What to add:
 
-- Any improvements; refine existing features and make sure the app is optimized properly
-- Any fixes if there are possible errors; ensure stable work
-- Better navigation between workflows saved; folders to organize workflows.
-- Add a node "Write ST card", where the user can create a SillyTavern-compatible card by writing various pieces of text data in the metadata of image, according to the ST's cards format (possibly skipping some of parts, keeping those blank) and saving the resulting image with metadata.
-- Add a node "Read ST card", where the user can load an existing car and use various parts of its text definitions as text outputs.
+- Implement LoRA node, to connect loras optionally to the Stable Horde request node (check the maximum amount of LoRAs allowed for Stable Horde). A LoRA node can also have a field for trigger words, that can be written in here (optionally) and will be postfixed to the prompt sent to the Horde.
+- Remove the "image generation" node with no functionality
+- Check if the samplers for each of t2i models are optimal, also implement fetching the list of samplers and optional choosing of it instead of default sampler
+- For the LLM request node, add an optional "prefill" form; its content will be sent to the LLM as an assistant message in the end (to continue sampling from, if the prefilling is allowed for the model at API ).
+- Add a "text completion" type of an LLM request node (same but with the sampling parameters unique for text completion mode, as the opposite to chat completion).
+- Any other improvements
