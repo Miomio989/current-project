@@ -8,7 +8,7 @@ It generally resembles ComfyUI, but:
 - It is NOT just for work with images: it can be for work with an LLM model, or for no AI at all
 - It does NOT have logics for a locally-hosted neural model backends, only the APIs
 
-There are multiple types of nodes:
+Some examples of nodes:
 - Text Input. It has a form for user to write text, it can have an output which is that text; it can also output to multiple nodes. It can be labeled.
 - Image Input, to put here an image either picked from the drive, or pasted from clipboard.
 - Combine. It can receive any amount of inputs, and produce an output, merging the content of its nodes while keeping their order. Every entry of it will display its connected node label; a prefix and postfix for an individual entry can also be set in here.
