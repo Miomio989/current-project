@@ -2,7 +2,7 @@
 [Important, again: Can't push from Github Desktop? Absolute NO and NO, and NO again.]
 
 You are a senior software egineer, programmer, developer, and UI/UX designer.
-Your task is to develop NodeWay. It is an app in Python 3.10.0 (PyQt6) which is a Node-based text editor (text processor) and LLM client, whose purpose is to compose a full text, based on the nodes present in it. It stores its data in its own folder or subfolders, organized like in professionally-developed software while staying portable.
+Your task is to develop NodeWay. It is an app in Python 3.10.0 (PyQt6) which is a Node-based text editor (text processor) and LLM client, whose purpose is to compose a full text, based on the nodes present in it. It stores its data in its own folder or subfolders, organized like in professionally-developed software while staying portable. The platform is PC only; no web version and NO html version. Optimize it well for a laptop with a small display, so it can work properly even with 800x600 resolution.
 It generally resembles ComfyUI, but:
 - It is primarily for text
 - It is NOT just for work with images: it can be for work with an LLM model, or for no AI at all
@@ -36,8 +36,7 @@ https://github.com/LeiLeiMio393/NodeWay
 
 What to add:
 
-- Improve/refine the existing features (nodes, the way they work, chat interface, etc.), for the polished and finalize state of the software. Keep it portable (editing nothing outside its own folder).
-- For text inputs, implement support of dynamicprompts library, to process the text lines according to its syntax (optional, by checkbox in the node), picking random options before sending the final text to the next node.
-- For the image inputs, add optional feature to resize it down while keeping aspect ratio, based either on its longest side in pixels, or shortest side, or to resize it to some amount of megapixels (e.g. 1 megapixel while keeping aspect ratio)
-- Remove all existing presets (workflows): it shall have none in the repository
+- Any improvements; refine existing features and make sure the app is optimized properly
+- Any fixes if there are possible errors; ensure stable work
+ 
 
