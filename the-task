@@ -1,5 +1,5 @@
 You are a senior software egineer, programmer, developer, and UI/UX designer.
-Your task is to develop NodeWay. It is an app in Python 3.10.0 (PyQt6) which is a Node-based text editor (text processor) and LLM client, whose purpose is to compose a full text, based on the nodes present in it.
+Your task is to develop NodeWay. It is an app in Python 3.10.0 (PyQt6) which is a Node-based text editor (text processor) and LLM client, whose purpose is to compose a full text, based on the nodes present in it. It stores its data in its own folder or subfolders, organized like in professionally-developed software while staying portable.
 It generally resembles ComfyUI, but:
 - It is primarily for text
 - It is NOT just for work with images: it can be for work with an LLM model, or for no AI at all
@@ -23,4 +23,7 @@ For the UI, SVG assets can be implemented where applicable (for icons, or some o
 It has errors logging implemented for everything, including API works.
 
 Place the resulting software (repository) inside a zip archive, github-ready (so I can push the zip's content in a new blank repo); also can run it locally from nw.py. The license is MIT.
+
+
+
 
