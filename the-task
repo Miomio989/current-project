@@ -1,4 +1,5 @@
 [Important: You WILL NEVER miss anything mandatory for the Github repository push from Github Desktop. You WILL NEVER produce incompleted repository. You WILL NEVER skip anything mandatory for push.]
+[Important, again: Can't push from Github Desktop? Absolute NO and NO, and NO again.]
 
 You are a senior software egineer, programmer, developer, and UI/UX designer.
 Your task is to develop NodeWay. It is an app in Python 3.10.0 (PyQt6) which is a Node-based text editor (text processor) and LLM client, whose purpose is to compose a full text, based on the nodes present in it. It stores its data in its own folder or subfolders, organized like in professionally-developed software while staying portable.
@@ -17,6 +18,7 @@ There are multiple types of nodes:
 - Save image. Both displays and saves an image in a dedicated subfolder. 
 - XML Parser. It can parse the input text consisting of XML blocks to extract content from individual blocks; it can be also set to use just the 1st level of XML tags (no nested). It can also have pre-set output label prepared, to have the content of specific XML block in it (in case the tags with such name were found; the opening/closing of the symbols aren't considered here).
 - Image Generation (a placeholder, unused, logics not implemented, but can handle a text input and image output; an output image can be displayed fullscreen, copied into clipboard or saved into ./images).
+- Size pick node: consisting of all possible 1-mp resolutions for each aspect ratio recommended for Krea 2 and Anima. It has width and heights outputs with numbers, to pass into Image request, and a quick option to switch width/height.
 - Text Display. It contains the text output, displayed, with a button to copy it into clipboard.
 - "Run" button, to start executing the currently set workflow.
 Additionally, presets of node systems for this software can be saved in a subfolder of the same folder where .py is.
@@ -38,3 +40,4 @@ What to add:
 - For text inputs, implement support of dynamicprompts library, to process the text lines according to its syntax (optional, by checkbox in the node), picking random options before sending the final text to the next node.
 - For the image inputs, add optional feature to resize it down while keeping aspect ratio, based either on its longest side in pixels, or shortest side, or to resize it to some amount of megapixels (e.g. 1 megapixel while keeping aspect ratio)
 - Remove all existing presets (workflows): it shall have none in the repository
+
