@@ -35,3 +35,6 @@ https://github.com/LeiLeiMio393/NodeWay
 What to add:
 
 - Improve/refine the existing features (nodes, the way they work, chat interface, etc.), for the polished and finalize state of the software. Keep it portable (editing nothing outside its own folder).
+- For text inputs, implement support of dynamicprompts library, to process the text lines according to its syntax (optional, by checkbox in the node), picking random options before sending the final text to the next node.
+- For the image inputs, add optional feature to resize it down while keeping aspect ratio, based either on its longest side in pixels, or shortest side, or to resize it to some amount of megapixels (e.g. 1 megapixel while keeping aspect ratio)
+- Remove all existing presets (workflows): it shall have none in the repository
