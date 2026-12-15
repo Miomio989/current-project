@@ -22,8 +22,13 @@ For the UI theme, keep it neutral grey (NOT warm and NOT cold, but with vibrant 
 For the UI, SVG assets can be implemented where applicable (for icons, or some of interactive elements when it is better than implement their graphics via code).
 It has errors logging implemented for everything, including API works.
 
-Place the resulting software (repository) inside a zip archive, github-ready (so I can push the zip's content in a new blank repo); also can run it locally from nw.py. The license is MIT.
+Place the resulting software (repository) inside a zip archive, github-ready (so I can push the zip's content in a new blank repo); also can run it locally from nw.py. The license is MIT. The zip's name is "NodeWay.zip".
 
+The version to continue from:
+https://github.com/LeiLeiMio393/NodeWay
 
-
-
+What to add:
+- Images generation, with two t2i nodes using one of two models: Anima Turbo, Krea 2 Turbo, using Stable Horde; with the default parameters recommended (for kudos-free generation) and possibility to edit parameters optionally, plus any other relevant parameters (such as 'replace unsafe words', 'share with LAION' etc.) The negative prompt input is optional.
+- Key for Stable Horde stored in settings
+- For the LLMs, only the Custom OpenAI compatible API format is supported; plus, add fetching of model list (optional) and choosing a model from a dropdown menu
+- Implement a basic chat that takes the output from the node editors LLM input (sent to a 'Return chat response' node, to add the final AI response into the current chat), and node that is not for just text data, but for the entire current chat history that can serve as an input for extra pass with LLM (multi-turn, with assistant and user roles). The system message is separate here, as always. It is also possible to postfix a post-history message here, either as user's mesage added, or with system role. Make sure the chat's UI itself is use-able, with features implemented: in-chat messages editing, retry, swipes, etc.
