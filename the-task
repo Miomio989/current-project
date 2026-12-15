@@ -38,5 +38,6 @@ What to add:
 
 - Any improvements; refine existing features and make sure the app is optimized properly
 - Any fixes if there are possible errors; ensure stable work
- 
-
+- Better navigation between workflows saved; folders to organize workflows.
+- Add a node "Write ST card", where the user can create a SillyTavern-compatible card by writing various pieces of text data in the metadata of image, according to the ST's cards format (possibly skipping some of parts, keeping those blank) and saving the resulting image with metadata.
+- Add a node "Read ST card", where the user can load an existing car and use various parts of its text definitions as text outputs.
