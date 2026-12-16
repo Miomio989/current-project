@@ -4,9 +4,9 @@ Your task is the development of "Euphoria Fighter", a 2D fighting videogame in P
 The art direction: anime aesthetics (like in artworks from pixiv and danbooru), not generic but slightly inspired by "Death Note" visual style, while the art direction is also inspired by "Castlevania" modern games (starting from PS2 ones).
 Setting: Modern-day, inspired by "Vampire: The Masquerade - Bloodline" (but no vampires anywhere, just the overall mood of it) and "Devil May Cry 3", "Devil May Cry 4", "Bayonetta".
 The current implementation features just three characters:
-- Airi: a high school student with a side ponytail (NOT generic ponytail, but a sidetail!), wielding an elegant silver shortsword
-- Mimi: a high school student with a different uniform, her hair is short but with long sidelocks descending to her chest in front; wielding a naginata
-- Lysanne: light-grey hair, short but with a waist-length ponytail tied in a large dark-brown hairbow; greyish-teal eyes. Wearing a white dress with brown ascot, wielding a longsword.
+- Airi: a high school student with a side ponytail (NOT generic ponytail, but a sidetail!), wielding an elegant silver shortsword (not realy medieval, but with feel of XIX and even XX centuries in its shape, while being practically the shortsword type of a weapon)
+- Mimi: a high school student with a different uniform, her hair is short but with long sidelocks descending to her chest in front; wielding a naginata (modern-looking, like some XX-XIX century military melee weapon, though has a shape of naginata)
+- Lysanne: light-grey hair, short but with a waist-length ponytail tied in a large brown hairbow. Wearing a white dress with brown ascot, wielding a longsword consistent with her design.
 https://github.com/LeiLeiMio393/EuFi/blob/main/Concept.zip Check the images from this archive for the visual references; follow the references closely like key arts for the project.
 A stage (scenery):
 - A very ancient-looking, epic-looking underground stone dungeon with inspiration from Chinese and Buddhist mythology and aesthetics in its design (through a non-obvious way).
