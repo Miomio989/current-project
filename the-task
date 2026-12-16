@@ -8,7 +8,7 @@ It generally resembles ComfyUI, but:
 - It is NOT just for work with images: it can be for work with an LLM model, or for no AI at all
 - It does NOT have logics for a locally-hosted neural model backends, only the APIs
 
-Some examples of nodes:
+There are multiple types of nodes:
 - Text Input. It has a form for user to write text, it can have an output which is that text; it can also output to multiple nodes. It can be labeled.
 - Image Input, to put here an image either picked from the drive, or pasted from clipboard.
 - Combine. It can receive any amount of inputs, and produce an output, merging the content of its nodes while keeping their order. Every entry of it will display its connected node label; a prefix and postfix for an individual entry can also be set in here.
@@ -36,8 +36,10 @@ https://github.com/LeiLeiMio393/NodeWay
 What to add:
 
 - Implement LoRA node, to connect loras optionally to the Stable Horde request node (check the maximum amount of LoRAs allowed for Stable Horde). A LoRA node can also have a field for trigger words, that can be written in here (optionally) and will be postfixed to the prompt sent to the Horde.
-- Remove the "image generation" node with no functionality
+- Check why image generation parameters are missing option "allow NSFW", add it (enabled by default) and add anything else what is missing (since you failed in it earlier, you likely failed somewhere else and deserve no trust, so you have to check and recheck and recheck at least ten times, and after that you MUST still doing sanity checks, searches, planning, and even more of rechecks and searches)
 - Check if the samplers for each of t2i models are optimal, also implement fetching the list of samplers and optional choosing of it instead of default sampler
 - For the LLM request node, add an optional "prefill" form; its content will be sent to the LLM as an assistant message in the end (to continue sampling from, if the prefilling is allowed for the model at API ).
 - Add a "text completion" type of an LLM request node (same but with the sampling parameters unique for text completion mode, as the opposite to chat completion).
+- Change the node-adding right click context menu to the radial menu like in the Sims (the first one) game: groups of nodes first, then after clicking on one, another circle of options to choose from, to place a new node. Make sure this feature feels refined enough to replicate user-friendly feel from Sims 1 game.
+- Check if the implemented features are implemented correctly and will work as intended (or as they should work)
 - Any other improvements
