@@ -35,11 +35,12 @@ https://github.com/LeiLeiMio393/NodeWay
 
 What to add:
 
-- Return back the Sims-style radial context menus with nodes group, removed in the previous update for unknown reason.
-- A panel for tasks, hidden by default (ComfyUI style), instead o a pop-up 
+- Keep improving the Sims-style radial context menus, for best user experience
+- A panel for tasks, hidden by default (ComfyUI style), instead of a pop-up (it is here already, but has to be improved for better user experience) 
 - Better gallery for the recently generated images (can be present in here whether were saved or not, but unsaved ones are stored temporarily). Implement it a tab, not a pop-up.
 - Better chat: fully implemented, but no contradictions to the nodes-based part behind it
+- Implement four pre-made workflow examples: 1. A workflow to compose a prompt with a task for an LLM, consisting of four separate parts to form a structured instruction: The AI's role and identity, the AI's current project with its constant definitions, the current/non-persistent details and tasks to complete for this session only, and a persistent memo by the end (what is mandatory or what is to avoid when working) 2. Where user enters a "seed" text description (short description of overall concept), generate four of varied and distinctive Anima prompts based on that (specifying that it shall have only the subjects, not artistic style pre-defined in prompts) using an LLM, wrapped in xml tags <image1>, <image2> etc, then extract each of the prompts (no negative prompts here), postfix a wildcard for artist style in beginning of each, then generate four different images subsequentally and preview each; 3. Upload an image, prepare its description as a Krea 2 prompt using a VLM (extracting the prompt from an XML block for that), and then generate an image with Krea 2 (no negative prompt); 4. Analyze two images with a VLM, taking the artstyle (medium, art direction etc.) from one, and the content (regardless of the style) from the second, then generating an image with style from first and content from latter using Krea 2.
+- Improve the resolutions selector to make it more intuitive and visual-oriented
+- Implement pre-made wildcard "artist.txt" with the top 100 booru tags for anime-style artists existing at booru (such as huke, ama mitsuki etc; the artists with high amount of NSFW works can also be present in that list)
 - Check if the implemented features are implemented correctly and will work as intended (or as they should work)
 - Any other improvements
-
-
