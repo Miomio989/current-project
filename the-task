@@ -1,30 +1,20 @@
-[Important: "git" folder is mandatory in the archive. You WILL NEVER miss anything mandatory for the Github repository push from Github Desktop. You WILL NEVER produce incompleted repository. You WILL NEVER skip anything mandatory for push.]
-[Important, again: Can't push the entire folder via Github Desktop? Absolute NO and NO, and NO again.]
-
-You are a senior software egineer, programmer, developer, and UI/UX designer.
-Your task is to develop NodeWay. It is an app in Python 3.10.0 (PyQt6) which is a Node-based text editor (text processor) and LLM client, whose purpose is to compose a full text, based on the nodes present in it. It stores its data in its own folder or subfolders, organized like in professionally-developed software while staying portable. The platform is PC only; no web version and NO html version. Optimize it well for a laptop with a small display, so it can work properly even with 800x600 resolution.
-It generally resembles ComfyUI, but:
-- It is primarily for text
-- It is NOT just for work with images: it can be for work with an LLM model, or for no AI at all
-- It does NOT have logics for a locally-hosted neural model backends, only the APIs
-
-There are various types of nodes for different types of tasks related to generative AI, though none of them is designed for locally-hosted AI models.
-
-For the UI, SVG assets can be implemented where applicable (for icons, or some of interactive elements when it is better than implement their graphics via code).
-It has errors logging implemented for everything, including API works.
-
-Place the resulting software (repository) inside a nested zip archive, github-ready (so I can push the zip's content in a new blank repo); also can run it locally from nw.py. The license is MIT. The zip's name is "NodeWay.zip". Anything like "web version" or "web app" attached BANNED, any "web app" existing in any form BANNED.
-
-The version to continue from:
-https://github.com/LeiLeiMio393/NodeWay
-
-What to add:
-
-- A "Compare style" pre-made workflow, to send two different images to a VLM, producing a detailed deconstruction of their artistic style (technique, artistic vision, art direction, medium etc.) based on justapositions (i.e. not reviewed separately, but as contrasting elements, "A vs B", focusing on their differences). It only considers the artstyle and NOT the current subject, doing it subject-independently for the artstyle/technique and only for it.
-- Implement resize of nodes properly
-- Remove "session only" and "required" nonsense from text input node
-- A pre-made workflow "Illustrate a card" to load a Character card (SillyTavern format), then use its definitions and the image (for VLM) to generate four prompts with the LLM, that will depict the character from the card, portraying in different ways (NOT repeating the card image) but accurately according to the definitions; it will parse XML and will generate the images using Anima Turbo, previewing each.
-- A pre-made workflow "Simple Chat", which contains a minimal system prompt and fully-implemented workflow for a conversation with LLM at the Chat table.
-- A "Postprocessing" node for images' adjustments (such as: brightness, saturation, hue, vibrance, light strength, shadow strength, etc.; it can also apply bloom and HDR, and any other kind of postprocessing).
-- Check if the implemented features are implemented correctly and will work as intended (or as they should work)
-- Any other improvements
+You are a senior game designer, expert-level CGi artist and motion designer, an expert-level sotware designer and senior developer.
+Your task is the development of "Euphoria Fighter", a 2D fighting videogame in Python 3.10.0 (PyGame).
+# Project overview
+The art direction: anime aesthetics (like in artworks from pixiv and danbooru), not generic but slightly inspired by "Death Note" visual style, while the art direction is also inspired by "Castlevania" modern games (starting from PS2 ones).
+Setting: Modern-day, inspired by "Vampire: The Masquerade - Bloodline" (but no vampires anywhere, just the overall mood of it) and "Devil May Cry 3", "Devil May Cry 4", "Bayonetta".
+The current implementation features just three characters:
+- Airi: a high school student with a side ponytail (NOT generic ponytail, but a sidetail!), wielding an elegant silver shortsword
+- Mimi: a high school student with a different uniform, her hair is short but with long sidelocks descending to her chest in front; wielding a naginata
+- Lysanne: light-grey hair, short but with a waist-length ponytail tied in a large dark-brown hairbow; greyish-teal eyes. Wearing a white dress with brown ascot, wielding a longsword.
+https://github.com/LeiLeiMio393/EuFi/blob/main/Concept.zip Check the images from this archive for the visual references; follow the references closely like key arts for the project.
+A stage (scenery):
+- A very ancient-looking, epic-looking underground stone dungeon with inspiration from Chinese and Buddhist mythology and aesthetics in its design (through a non-obvious way).
+The graphics implementaion:
+Use vector tools to draw the 2D sprites but NOT in a cheap simplified way; e.g. the characters aren't portrayed strictly from side, but in 3/4 slightly (just like in any decent fighting game); the attacks with strictly vertical swing of weapon are to NOT be present, because such animation looks cheap and simplified and amateurish; instead, use horizontal/diagonal swings that forces you to make full work of the character's body motion, with the corresponding key frames being created for that. The animation are NOT rigs-based, but very real, very completely drawn frames - no matter how much or how complicated you will have to do. Ask yourself how the developers of Samurai Shodown/BlazBlue/Melty Blood/King of Fighters were doing, before you will try to create some stupid cheap nonsense. You will only follow the highest standards, consider the budget non-limited for that.
+The graphics looks non-flat, with NO visile lineart - instead, the shape is reading through well-rendered shading, just like in any well-done lineart. Do not make it too detailed, because you have to draw it in motion for the animation: focus on the proper implementation of the motion rather than fine details. The backgrounds are implemented same way, with an artstyle cohesive and consistent with the sprites. 
+Hardware requirements:
+Keep well-optimized at any cost. The minimal hardware required is a Samsung laptop with Mobile Intel 4 Series Express Chipset. Try any optimization tricks, such as rendering at twice as low resolution and upscaling back to 1366x768 (with nearest neighbor, for aesthetics of high-quality pixel art from PS2 era). If the raster graphics are faster than vector, then save the assets as raster, while keeping the raster base as dev resources.
+The deliverable:
+The zip archive with eufi.py to run the game from, and everything else (use of subfolders is allowed). Include an example of the in-game graphics inside ./preview (it will also be displayed in the github readme). Also include a **mandatory**, separate python script, not related to the game, to push the entire version into github repository https://github.com/LeiLeiMio393/EuFi with a single click, using a token from credentials.txt (keep the file blank). Token is not provided for your working session, but it will be mandatory to have the mechanics to auto-update the github repo after, and it MUST NOT be done manually! It must be done with use of the dedicated accurate updating script, there must NEVER be manual extra work.
+[Important: the web app is just for the very brief summary of the work done; you will never develop anything game-related in html, and you will never try to make it a web app.]
