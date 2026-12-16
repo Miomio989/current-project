@@ -1,5 +1,5 @@
-[Important: You WILL NEVER miss anything mandatory for the Github repository push from Github Desktop. You WILL NEVER produce incompleted repository. You WILL NEVER skip anything mandatory for push.]
-[Important, again: Can't push from Github Desktop? Absolute NO and NO, and NO again.]
+[Important: "git" folder is mandatory in the archive. You WILL NEVER miss anything mandatory for the Github repository push from Github Desktop. You WILL NEVER produce incompleted repository. You WILL NEVER skip anything mandatory for push.]
+[Important, again: Can't push the entire folder via Github Desktop? Absolute NO and NO, and NO again.]
 
 You are a senior software egineer, programmer, developer, and UI/UX designer.
 Your task is to develop NodeWay. It is an app in Python 3.10.0 (PyQt6) which is a Node-based text editor (text processor) and LLM client, whose purpose is to compose a full text, based on the nodes present in it. It stores its data in its own folder or subfolders, organized like in professionally-developed software while staying portable. The platform is PC only; no web version and NO html version. Optimize it well for a laptop with a small display, so it can work properly even with 800x600 resolution.
@@ -8,12 +8,12 @@ It generally resembles ComfyUI, but:
 - It is NOT just for work with images: it can be for work with an LLM model, or for no AI at all
 - It does NOT have logics for a locally-hosted neural model backends, only the APIs
 
-There are multiple types of nodes:
+Some examples for the types of nodes:
 - Text Input. It has a form for user to write text, it can have an output which is that text; it can also output to multiple nodes. It can be labeled.
 - Image Input, to put here an image either picked from the drive, or pasted from clipboard.
 - Combine. It can receive any amount of inputs, and produce an output, merging the content of its nodes while keeping their order. Every entry of it will display its connected node label; a prefix and postfix for an individual entry can also be set in here.
 - LLM Request. It has two inputs (the system message, the user's message) though can send a request with just one of those. The output that it produces, is the output of the LLM (thinking can be received as secondary output). It can also have everything related to the LLM API (chat completion) and request parameters. In can also have an image input optionally (for a Vision-capable LLM).
-- Image request. (two nodes for two models: anima, krea 2, using Stable Horde). Can serve as an image input.
+- Image request. (nodes for the models: anima, krea 2, using Stable Horde). Can serve as an image input.
 - Display image. Previews the image without saving it (still can be saved manually).
 - Save image. Both displays and saves an image in a dedicated subfolder. 
 - XML Parser. It can parse the input text consisting of XML blocks to extract content from individual blocks; it can be also set to use just the 1st level of XML tags (no nested). It can also have pre-set output label prepared, to have the content of specific XML block in it (in case the tags with such name were found; the opening/closing of the symbols aren't considered here).
@@ -35,11 +35,15 @@ https://github.com/LeiLeiMio393/NodeWay
 
 What to add:
 
-- Implement LoRA node, to connect loras optionally to the Stable Horde request node (check the maximum amount of LoRAs allowed for Stable Horde). A LoRA node can also have a field for trigger words, that can be written in here (optionally) and will be postfixed to the prompt sent to the Horde.
-- Check why image generation parameters are missing option "allow NSFW", add it (enabled by default) and add anything else what is missing (since you failed in it earlier, you likely failed somewhere else and deserve no trust, so you have to check and recheck and recheck at least ten times, and after that you MUST still doing sanity checks, searches, planning, and even more of rechecks and searches)
-- Check if the samplers for each of t2i models are optimal, also implement fetching the list of samplers and optional choosing of it instead of default sampler
-- For the LLM request node, add an optional "prefill" form; its content will be sent to the LLM as an assistant message in the end (to continue sampling from, if the prefilling is allowed for the model at API ).
-- Add a "text completion" type of an LLM request node (same but with the sampling parameters unique for text completion mode, as the opposite to chat completion).
-- Change the node-adding right click context menu to the radial menu like in the Sims (the first one) game: groups of nodes first, then after clicking on one, another circle of options to choose from, to place a new node. Make sure this feature feels refined enough to replicate user-friendly feel from Sims 1 game.
+- Better gallery for the recently generated images (can be present in here whether were saved or not, but unsaved ones are stored temporarily)
+- An option to write generated image's metadata (same as in Automatic1111 or ComfyUI)
+- A node to read metadata if existing, displaying it and possibly with passing Prompt and Negative Prompt to a node
+- A node to remove a metadata from an existing image (outputting same image but with metadata purged)
+- Add MOSS-SFT to the two already supported models (make sure it does use the recommended parameters for kudos-free generation)
+- Better handling for the concurrent tasks (because an LLM/Horde task takes some time), and the history of tasks (same as in ComfyUI)
+- Better chat: fully implemented, but no contradictions to the nodes-based part behind it
+- Make sure that image can be pasted from clipboard for the image inputs, and can be copied from preview instead of saving (placed in the clipboard fully, not any resized down version)
+- Fix the glitch when the entry point orange circle is being visible when another node is placed over its position; fix any other glitches no matter how small ones
+- For the LLMs, implement an option to add more of images inputs (up to five), and to specify whether they are placed before user's message or after
 - Check if the implemented features are implemented correctly and will work as intended (or as they should work)
 - Any other improvements
