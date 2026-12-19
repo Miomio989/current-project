@@ -3847,6 +3847,13 @@ Every decision should contribute to that objective.
 
 ## What to do in the current session:
 
-- Remake the project to improve the quality, following the MBSE standards.
-The current issues: overly-detailed graphics (for characters' sprites, prioritize accuracy/readability and editability over intricate details); flat-looking stages (prioritize spatial sense over details); the poorly-implemented sprites (vector rigs instead of animated raster sprites); terrible animations (slow, robotic, ugly); the character designs are not following the references, while they are must be based on the references. Remake everything entirely and completely from scratch.
-This version shall have: three characters, two stages, no combat yet, no gameplay mechanics yet. The character names shall be Korean, the feminine and "beautiful" or "rare" names.
+- TOP PRIORITY: **THE MANDATORY INSTRUCTION TO USE RASTER WERE VIOLATED!!!** FIX IMMEDIATELY. THE GRAPHICS MUST BE REMAD EFROM SCRATCH, USING RASTER AND NOT VECTOR, NO RIGS ANYWHERE, NO RIG BASED ANIMATION. REMAKE FULLY COMPLETELY IMMEDIATELY. THE MANDATORY INSTRUCTION TO USE RASTER WERE VIOLATED!!! **THE MANDATORY INSTRUCTION TO USE RASTER WERE VIOLATED!!! THE MANDATORY INSTRUCTION TO USE RASTER WERE VIOLATED!!!**
+- Readme of the repository must include two examples of graphics.
+- Remake ugly sprites and terribly motion, fix everything, remaking from scratch entirely. FIX THE UGLINESS. Remove everything causing poorly-done graphics!!!
+- Keep studying references, planning, brainstorming, checking before doing anything. Repeat checking references again and again, before any new step. Do the reference studying more than actual development.
+- Limbs as separate objects : BAN. Single-sprite weapon on a canvas: BAN. RIG ANIMATION: BAN.
+- Get rid of everything causing you to violate the mandatory demands. Dispose of what makes you fail to comply. Follow the quality standards. Repeat the checks a lot of times. Study the references many times.
+- Reinforcement: FIX EVERYTHING! **THE MANDATORY INSTRUCTION TO USE RASTER WERE VIOLATED!!! THE MANDATORY INSTRUCTION TO USE RASTER WERE VIOLATED!!!** **THE MANDATORY INSTRUCTION TO USE RASTER WERE VIOLATED!!! THE MANDATORY INSTRUCTION TO USE RASTER WERE VIOLATED!!!****THE MANDATORY INSTRUCTION TO USE RASTER WERE VIOLATED!!! THE MANDATORY INSTRUCTION TO USE RASTER WERE VIOLATED!!!** **THE MANDATORY INSTRUCTION TO USE RASTER WERE VIOLATED!!! THE MANDATORY INSTRUCTION TO USE RASTER WERE VIOLATED!!!** Fix EVERYTHING.
+
+
+
